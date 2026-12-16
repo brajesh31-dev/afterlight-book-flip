@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/drawing-canvas",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A browser-native drawing pad with shape tools, history, and local PNG/SVG export.",
+  "license": "MIT",
+  "exports": {".":"./index.js","./ink":"./ink.js","./style.css":"./style.css"},
+  "files": ["index.js","ink.js","style.css","README.md","LICENSE"]
+}
