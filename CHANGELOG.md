@@ -1,5 +1,11 @@
 # Changelog
 
+## Real Time Clock — Gallery addition
+
+- Added two live browser-native time zones over original orbital art.
+- Added editable time zones, 12/24-hour display and a seconds switch.
+- Added a standalone package and tests for boundary timing and daylight saving.
+
 ## Radar Pulse Ping — Gallery addition
 
 - Added a standalone two-halo status signal with replay, pause, pace and reduced-motion support.
