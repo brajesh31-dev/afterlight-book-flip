@@ -1,0 +1,23 @@
+name: Reader bug
+description: Report a reproducible issue in the showcase, viewer, or local document loading.
+title: "[Reader] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device, and reader surface
+      placeholder: "Chromium 146 on Windows; full reader"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps and expected result
+      description: Use the sample edition if possible. Include gesture, layout and current page counter.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Optional fixture
+      description: Only include files or screenshots you are allowed to share. Never attach private PDFs or tokens.
