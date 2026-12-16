@@ -1,0 +1,64 @@
+name: Afterlight Pages
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: afterlight-pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install pinned renderer and run unit checks
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm audit --audit-level=high
+          npm test
+          npm run prepare:demo
+      - name: Verify the browser reader and local PDF import
+        run: |
+          npm install --prefix "$RUNNER_TEMP/afterlight-browser" --ignore-scripts --no-audit --no-fund playwright@1.66.0
+          "$RUNNER_TEMP/afterlight-browser/node_modules/.bin/playwright" install --with-deps chromium
+          python3 -m http.server 8080 --bind 127.0.0.1 >/tmp/afterlight-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/browser.cjs
+      - name: Assemble the public exact revision
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p site/artwork site/packages
+          cp index.html full.html style.css app.mjs pdf-reader.mjs llms.txt LICENSE THIRD_PARTY_NOTICES.md site/
+          cp -r book-flip vendor site/
+          cp -r artwork/pages site/artwork/
+          npm pack ./book-flip --ignore-scripts --pack-destination site/packages
+          mv site/packages/brajesh31-dev-afterlight-book-flip-1.0.0.tgz site/packages/afterlight-book-flip-1.0.0.tgz
+          (cd site/packages && sha256sum *.tgz > SHA256SUMS)
+          printf '%s\n' "$GITHUB_SHA" >site/revision.txt
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: site
+  deploy:
+    needs: verify
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: publish
