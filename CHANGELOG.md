@@ -1,5 +1,10 @@
 # Changelog
 
+## Folder Stack Reveal — Gallery addition
+
+- Added paper folders with staggered image tiles and measured chip rows.
+- Added hover, tap, keyboard, reduced-motion behavior, and a standalone archive.
+
 ## Drawing Canvas — Gallery addition
 
 - Added a whiteboard with pen, eraser, shapes, undo/redo, optional local backup and PNG/SVG export.
