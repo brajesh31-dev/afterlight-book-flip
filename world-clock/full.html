@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Two live time zones over an orbital night horizon. Change locations, clock format, or seconds.">
+<title>Real Time Clock | Afterlight</title>
+<link rel="stylesheet" href="../style.css?v=clock-05">
+<header class="peel-top wrap"><div><p class="kicker">Afterlight / Time component 05</p><h1>Real Time Clock</h1></div><a class="button" href="../index.html#world-clock">Back to showcase</a></header>
+<main class="wrap" data-clock-demo>
+<div class="clock-stage" aria-label="Two live world clocks against an orbital night horizon">
+  <div class="clock-face"><p class="clock-title">Simple World Clock</p>
+    <div class="clock-pair">
+      <afterlight-clock zone="Atlantic/Canary" label="Canary, Atlantic"></afterlight-clock>
+      <afterlight-clock zone="Asia/Dubai" label="Dubai"></afterlight-clock>
+    </div>
+  </div>
+</div>
+<div class="catalog clock-controls">
+  <label>Left clock <select data-clock-zone><option value="Atlantic/Canary" selected>Canary, Atlantic</option><option value="Asia/Dubai">Dubai</option><option value="Asia/Kolkata">India</option><option value="Europe/London">London</option><option value="America/New_York">New York</option><option value="Asia/Tokyo">Tokyo</option><option value="UTC">UTC</option></select></label>
+  <label>Right clock <select data-clock-zone><option value="Atlantic/Canary">Canary, Atlantic</option><option value="Asia/Dubai" selected>Dubai</option><option value="Asia/Kolkata">India</option><option value="Europe/London">London</option><option value="America/New_York">New York</option><option value="Asia/Tokyo">Tokyo</option><option value="UTC">UTC</option></select></label>
+  <label>Format <select data-clock-format><option value="12">12-hour</option><option value="24">24-hour</option></select></label>
+  <label class="clock-seconds"><input type="checkbox" data-clock-seconds checked> Seconds</label>
+</div>
+</main>
+<script type="module" src="./demo.js"></script>
+</html>
