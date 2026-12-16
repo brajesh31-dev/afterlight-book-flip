@@ -1,0 +1,78 @@
+name: Afterlight collection release
+on:
+  workflow_dispatch:
+    inputs:
+      verified_sha:
+        description: Full main SHA already verified by Pages and CodeQL
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: afterlight-collection-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'brajesh31-dev/afterlight-book-flip' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    permissions:
+      contents: write
+      actions: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@brajesh31-dev'
+      - name: Require the Pages and CodeQL gates for the exact release source
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERIFIED_SHA: ${{ inputs.verified_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$VERIFIED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$VERIFIED_SHA" == "$GITHUB_SHA" ]]
+          [[ "$GITHUB_SHA" == "$(git rev-parse HEAD)" ]]
+          [[ "$GITHUB_SHA" == "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" ]]
+          [[ "$VERIFIED_SHA" == "$(curl -fsSL --retry 3 "https://brajesh31-dev.github.io/afterlight-book-flip/revision.txt?sha=$VERIFIED_SHA")" ]]
+          gh api -X GET "repos/$GITHUB_REPOSITORY/actions/runs" -f "head_sha=$VERIFIED_SHA" -F per_page=50 > "$RUNNER_TEMP/afterlight-runs.json"
+          jq -e '[.workflow_runs[] | select(.name=="Afterlight Pages" and .path==".github/workflows/pages.yml")] | first | .conclusion == "success"' "$RUNNER_TEMP/afterlight-runs.json" >/dev/null
+          jq -e '[.workflow_runs[] | select((.path|contains("github-code-scanning/codeql")) and .head_branch=="main")] | first | .conclusion == "success"' "$RUNNER_TEMP/afterlight-runs.json" >/dev/null
+      - name: Assemble and smoke-test all 10 archives
+        run: |
+          npm test
+          node scripts/build-collection.mjs "$RUNNER_TEMP/afterlight-release"
+          (cd "$RUNNER_TEMP/afterlight-release" && sha256sum -c SHA256SUMS)
+          git archive --format=zip --prefix=afterlight-v1.0.0/ --output="$RUNNER_TEMP/afterlight-release/afterlight-starter-v1.0.0.zip" HEAD
+          (cd "$RUNNER_TEMP/afterlight-release" && sha256sum afterlight-starter-v1.0.0.zip >> SHA256SUMS)
+      - name: Publish and verify named GitHub Packages only
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/publish-collection.py "$RUNNER_TEMP/afterlight-release"
+      - name: Create the release and upload immutable downloads
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/afterlight-release"
+          tag=v1.0.0
+          if gh release view "$tag" -R "$GITHUB_REPOSITORY" --json tagName,url >/dev/null 2>&1; then
+            [[ "$GITHUB_SHA" == "$(gh api "repos/$GITHUB_REPOSITORY/commits/$tag" --jq .sha)" ]]
+            gh release view "$tag" -R "$GITHUB_REPOSITORY" --json tagName,url
+            exit 0
+          fi
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" >/dev/null 2>&1; then
+            echo 'Existing tag intentionally left intact.'
+            exit 1
+          fi
+          packs=(*.tgz)
+          [[ "${#packs[@]}" == 10 ]]
+          gh release create "$tag" "${packs[@]}" PACKAGES.json SHA256SUMS afterlight-starter-v1.0.0.zip             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Afterlight Collection v1.0.0"             --notes-file "$GITHUB_WORKSPACE/docs/COLLECTION-RELEASE.md"
