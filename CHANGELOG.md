@@ -1,5 +1,10 @@
 # Changelog
 
+## Radar Pulse Ping — Gallery addition
+
+- Added a standalone two-halo status signal with replay, pause, pace and reduced-motion support.
+- Pinned Peelable Card demo asset URLs so returning browsers load the revised print styling.
+
 ## Peelable Card 1.0.1 — Specimen edition
 
 - Reworked the paired stage, fine cloth texture and print typography.
