@@ -14,3 +14,5 @@
 - [Real Time Clock API](world-clock/README.md)
 - [Counter preview](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html)
 - [Counter API](counter/README.md)
+- [Drawing Canvas preview](https://brajesh31-dev.github.io/afterlight-book-flip/drawing-canvas/full.html)
+- [Drawing Canvas API](drawing-canvas/README.md)
