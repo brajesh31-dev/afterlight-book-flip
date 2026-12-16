@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/scroll-stack",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scroll-responsive image stacking with a moving typographic ribbon.",
+  "license": "MIT",
+  "exports": {".":"./index.js","./style.css":"./style.css"},
+  "files": ["index.js","style.css","README.md","LICENSE"]
+}
