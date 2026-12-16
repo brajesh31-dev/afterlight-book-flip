@@ -1,5 +1,11 @@
 # Changelog
 
+## Peelable Card — Gallery addition
+
+- Added two layered field prints with position-driven paper curl and underlying photographs.
+- Added drag, keyboard, touch, restore, and native reduced-motion handling.
+- Added an animated showcase, manual full-screen preview, and a separate component archive.
+
 ## Hover Portfolio Hero — Gallery addition
 
 - Added four original image reveals, a keyboard-enabled title list and mobile snap navigation.
