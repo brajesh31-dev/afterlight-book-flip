@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/radar-ping",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A browser-native status marker with layered concentric pulse animation.",
+  "license": "MIT",
+  "exports": {".":"./index.js","./style.css":"./style.css"},
+  "files": ["index.js","style.css","README.md","LICENSE"]
+}
