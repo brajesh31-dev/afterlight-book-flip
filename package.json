@@ -1,0 +1,8 @@
+{
+  "name":"afterlight-book-flip-demo",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"test":"node --test test/engine.test.mjs","prepare:demo":"node scripts/copy-renderer.mjs","serve":"python3 -m http.server 8080"},
+  "devDependencies":{"pdfjs-dist":"6.5.438"}
+}
