@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Open an original 22-page magazine in a browser-native 3D book, or read your own PDF locally.">
+<title>Afterlight / 3D Book Flip</title>
+<link rel="stylesheet" href="./style.css">
+<header class="intro wrap">
+  <div><p class="kicker">Afterlight / Reading component 01</p><h1>3D Book Flip</h1><p>Turn the pages of an original 22-page field edition, or open your own PDF.</p></div>
+  <a class="button solid" href="./full.html">Show Preview <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
+</header>
+<main class="wrap">
+ <article class="card" aria-label="Afterlight live book showcase">
+  <div class="reader"><afterlight-book autoplay aria-label="Afterlight field edition"></afterlight-book></div>
+  <div class="tools">
+   <label class="file"><input id="upload" type="file" accept="application/pdf,image/jpeg,image/png,image/webp,image/avif,image/gif" multiple><span>Open PDF or images</span></label>
+   <button id="reset" type="button">Sample edition</button>
+   <button id="replay" type="button">Replay showcase</button>
+   <label class="layout">View <select id="layout"><option value="auto">Auto</option><option value="spread">Spread</option><option value="single">Single page</option></select></label>
+   <p id="status" class="status" role="status">Click, drag, or use the arrow keys. Local files stay in your browser.</p>
+  </div>
+  <div class="catalog">
+    <a class="button" href="https://github.com/brajesh31-dev/afterlight-book-flip">Source &amp; docs</a>
+    <a class="button" href="./full.html">Full preview</a>
+    <button type="button" data-copy="npm install https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-book-flip-1.0.0.tgz">Copy install</button>
+    <p class="copy-status" id="copy-status" role="status"></p>
+  </div>
+ </article>
+</main>
+<footer class="wrap">Afterlight · Field edition 2026 · Original artwork and browser-native motion.</footer>
+<script type="module" src="./app.mjs"></script>
+</html>
