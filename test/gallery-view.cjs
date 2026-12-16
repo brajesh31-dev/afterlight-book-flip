@@ -21,3 +21,21 @@ module.exports=async function centerGallery(page,selector,shadowSelector){
     return document.visibilityState==='visible'&&intersection/r.height>.55;
   },selector,{timeout:8000});
 };
+
+/** Use the shipped component on its dedicated page without deep-gallery reflow. */
+module.exports.armAutoplay=async function armAutoplay(page,selector,options={}){
+  await page.bringToFront();
+  await page.locator(selector).first().waitFor();
+  await page.mouse.move(1,1);
+  await page.evaluate(({selector,options})=>{
+    const old=document.querySelector(selector);
+    const node=old.cloneNode(true);
+    node.removeAttribute('storage-key');
+    node.setAttribute('autoplay','');
+    if(options.loop)node.setAttribute('loop','');
+    if('items' in old)node.items=old.items;
+    if('slides' in old)node.slides=old.slides;
+    if('projects' in old){node.opening=old.opening;node.projects=old.projects;}
+    old.replaceWith(node);
+  },{selector,options});
+};
