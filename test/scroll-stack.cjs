@@ -1,0 +1,41 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const assert=require('node:assert/strict');
+const centerGallery=require('./gallery-view.cjs');
+const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
+ try{
+  const page=await browser.newPage({viewport:{width:1280,height:850}});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base+'/scroll-stack/full.html');
+  const stack=page.locator('afterlight-scrollstack'),stage=stack.getByRole('region',{name:'Field photographs'});
+  const position=()=>stack.evaluate(e=>e.index);
+  await stack.getByRole('button',{name:'Show image 1',exact:true}).waitFor();
+  assert.equal(await stack.evaluate(e=>e.slides.length),9);
+  assert.equal(await position(),0);
+  assert.equal(await stack.evaluate(e=>Promise.all([...e.shadowRoot.querySelectorAll('img')].map(i=>i.decode())).then(()=>true)),true);
+  await stack.getByRole('button',{name:'Show image 4',exact:true}).click();assert.equal(await position(),3);
+  assert.equal(await stack.getByRole('button',{name:'Show image 4',exact:true}).getAttribute('aria-current'),'true');
+  await stage.press('ArrowRight');assert.equal(await position(),4);
+  await stage.press('Home');assert.equal(await position(),0);
+  await stage.hover();await page.mouse.wheel(0,110);
+  await page.waitForFunction(()=>document.querySelector('afterlight-scrollstack').index===1);
+  await page.getByRole('button',{name:'Previous',exact:true}).click();assert.equal(await position(),0);
+  await page.getByRole('button',{name:'Next',exact:true}).click();assert.equal(await position(),1);
+  assert.deepEqual(errors,[]);
+  const gallery=await browser.newPage({viewport:{width:1280,height:850}});
+  await gallery.goto(base+'/index.html#scroll-stack');
+  const g=gallery.locator('#scroll-stack afterlight-scrollstack');
+  await gallery.waitForFunction(()=>{const s=document.querySelector('#scroll-stack afterlight-scrollstack')?.shadowRoot?.querySelector('.scene');return s&&getComputedStyle(s).position==='relative';});
+  await centerGallery(gallery,'#scroll-stack afterlight-scrollstack','.scene');
+  await gallery.waitForFunction(()=>document.querySelector('#scroll-stack afterlight-scrollstack').index>0);
+  const phone=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
+  await phone.goto(base+'/scroll-stack/full.html');
+  const p=phone.locator('afterlight-scrollstack');
+  await p.getByRole('button',{name:'Show image 5',exact:true}).tap();
+  assert.equal(await p.evaluate(e=>e.index),4);
+  assert.equal(await p.evaluate(e=>e.shadowRoot.querySelector('.photo[data-depth="0"]').getAnimations().length),0);
+  assert.equal(await phone.evaluate(()=>document.documentElement.scrollWidth),390);
+  console.log('ScrollStack: nine images, markers, scroll, keyboard, autoplay, touch and reduced motion verified.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
