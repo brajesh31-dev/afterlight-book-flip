@@ -145,11 +145,11 @@ export class AfterlightPeel extends (globalThis.HTMLElement ?? class {}) {
   #paint(){
     const w=this.#stage.clientWidth,h=this.#stage.clientHeight;
     if(!w||!h)return;
-    const p=this.#value, left=1.215-1.34*p,right=.977-1.055*p;
+    const p=this.#value, right=.977-1.055*p, left=right+(.26+.16*Math.sin(Math.PI*p)*Math.exp(-2*p))*(1-p);
     const at=clamp((left-1)/(left-right)), l=Math.min(left,1), r=right;
     const px=at*w,py=l*h,qx=w,qy=r*h;
     this.#cover.style.clipPath=p>.985?'polygon(0 0,100% 0,100% 0,0 0)':`polygon(0 0,100% 0,100% ${Math.max(0,r)*100}%,${at*100}% ${Math.max(0,l)*100}%,0 ${Math.max(0,l)*100}%)`;
-    const rollHeight=5+p*52, len=Math.hypot(qx-px,qy-py),angle=Math.atan2(qy-py,qx-px)*180/Math.PI;
+    const rollHeight=4+Math.pow(p,.70)*59, len=Math.hypot(qx-px,qy-py),angle=Math.atan2(qy-py,qx-px)*180/Math.PI;
     Object.assign(this.#curl.style,{left:px+'px',top:(py-rollHeight*.67)+'px',width:(len+Math.min(12,p*32))+'px',height:rollHeight+'px',transform:`rotate(${angle}deg)`,opacity:String(p>.88?clamp((1-p)/.12):1)});
   }
 }
