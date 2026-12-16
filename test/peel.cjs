@@ -43,10 +43,12 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await wait(()=>document.querySelector('afterlight-peel').progress===0);
   await print.press('Enter'); assert.equal((await state()).opened,true);
   await reset.press('Escape'); assert.equal((await state()).opened,false);
-  await page.goto(base+'/index.html#peelable-card');
-  const show=page.locator('#peelable-card afterlight-peel').first();
+  // An untouched page keeps the pointer from the drag test out of the autoplay stage.
+  const autoplayPage=await browser.newPage({viewport:{width:1280,height:850}});
+  await autoplayPage.goto(base+'/index.html#peelable-card');
+  const show=autoplayPage.locator('#peelable-card afterlight-peel').first();
   await show.scrollIntoViewIfNeeded();
-  await wait(()=>document.querySelector('#peelable-card afterlight-peel').progress>.15);
+  await autoplayPage.waitForFunction(()=>document.querySelector('#peelable-card afterlight-peel').progress>.15,{},{timeout:9000});
   assert.equal(await show.evaluate(c=>c.opened),false);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await mobile.goto(base+'/peelable-card/full.html');
