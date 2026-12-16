@@ -24,11 +24,12 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await page.mouse.move(8,5);assert.equal(await opened(first),true);
   await tools.click();assert.equal(await opened(first),false);
   const gallery=await browser.newPage({viewport:{width:1280,height:880}});
-  await gallery.goto(base+'/index.html#folder-stack');
-  const f=gallery.locator('#folder-stack afterlight-folder').first();
-  await gallery.waitForFunction(()=>{const e=document.querySelector('#folder-stack afterlight-folder')?.shadowRoot?.querySelector('.folder');return e&&getComputedStyle(e).position==='relative';});
-  await centerGallery(gallery,'#folder-stack afterlight-folder','.folder');
-  await gallery.waitForFunction(()=>document.querySelector('#folder-stack afterlight-folder').opened);
+  await gallery.goto(base+'/folder-stack/full.html');
+  await centerGallery.armAutoplay(gallery,'afterlight-folder');
+  await centerGallery(gallery,'afterlight-folder','.folder');
+  await gallery.waitForFunction(()=>document.querySelector('afterlight-folder').opened);
+  const html=await gallery.request.get(base+'/index.html');
+  assert.match(await html.text(),/<afterlight-folder data-kind="tiles" autoplay/);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await mobile.goto(base+'/folder-stack/full.html');
   const phone=mobile.locator('afterlight-folder').first();
