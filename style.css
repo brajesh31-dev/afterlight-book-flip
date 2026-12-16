@@ -53,3 +53,10 @@ footer.wrap{color:var(--soft);font-size:12px;margin-top:18px;margin-bottom:40px}
 .clock-controls select{max-width:min(45vw,165px)}
 .clock-seconds input{accent-color:#8f3c47;width:1rem;height:1rem}
 @media(max-width:660px){.clock-stage{border-radius:15px}#world-clock .clock-stage{margin:0 7px 7px}}
+
+.counter-stage{container-type:inline-size;display:grid;place-items:center;min-height:clamp(350px,58.3vw,693px);border-radius:22px;background:linear-gradient(180deg,#0085ed,#b3daf7);background:linear-gradient(180deg,color(display-p3 0 .5 1),color(display-p3 .7 .85 1));color:#fff;font-family:Arial,system-ui,sans-serif}
+.counter-stage afterlight-counter{--counter-size:clamp(76px,13.75cqw,220px);--counter-weight:700;--counter-spacing:-.04em}
+#counter .counter-stage{margin:0 14px 14px}
+.counter-controls label{display:flex;align-items:center;gap:5px;font-size:.8rem}
+.counter-controls input{box-sizing:border-box;width:88px;border:1px solid #d9d1c4;border-radius:7px;background:#fffcf6;color:#201b18;padding:.55rem .35rem;font:inherit}
+@media(max-width:660px){.counter-stage{border-radius:15px}#counter .counter-stage{margin:0 7px 7px}}
