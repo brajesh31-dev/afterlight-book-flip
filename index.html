@@ -36,8 +36,22 @@
     <p class="copy-status" id="hero-copy-status" role="status"></p>
   </div>
  </article>
+ <article class="card hero-card" id="peelable-card" aria-labelledby="peel-title">
+  <header class="hero-head"><p class="kicker">Afterlight / Print component 03</p><h2 id="peel-title">Peelable Card</h2><p>Move up from a corner, drag, or tap to reveal the photograph beneath each print.</p></header>
+  <div class="peel-stage">
+   <afterlight-peel autoplay title="Copper Oak" collection="Forest archive" subtitle="Quercus" plate="Plate I" caption="After rain" cover="./peelable-card/art/oak-print.webp" photo="./peelable-card/art/oak-photo.webp" photo-alt="An amber oak leaf holding raindrops on dark green moss" href="./peelable-card/full.html#oak"></afterlight-peel>
+   <afterlight-peel autoplay delay="1200" title="Chanterelle" collection="Forest archive" subtitle="Cantharellus" plate="Plate II" caption="Understory" cover="./peelable-card/art/fungi-print.webp" photo="./peelable-card/art/fungi-photo.webp" photo-alt="Golden mushrooms among dense woodland moss" href="./peelable-card/full.html#fungi"></afterlight-peel>
+  </div>
+  <div class="catalog">
+   <a class="button" href="./peelable-card/full.html">Full preview</a>
+   <a class="button" href="https://github.com/brajesh31-dev/afterlight-book-flip/tree/main/peelable-card">Source &amp; docs</a>
+   <button type="button" data-copy-peel>Copy install</button>
+   <p class="copy-status" id="peel-copy-status" role="status"></p>
+  </div>
+ </article>
 </main>
 <footer class="wrap">Afterlight · Field edition 2026 · Original artwork and browser-native motion.</footer>
 <script type="module" src="./app.mjs"></script>
 <script type="module" src="./hover-hero/demo.js"></script>
 </html>
+<script type="module" src="./peelable-card/demo.js"></script>
