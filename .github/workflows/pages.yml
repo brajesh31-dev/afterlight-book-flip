@@ -48,7 +48,8 @@ jobs:
           npm pack ./hover-hero --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-hover-hero-1.0.0.tgz site/packages/afterlight-hover-hero-1.0.0.tgz
           npm pack ./peelable-card --ignore-scripts --pack-destination site/packages
-          mv site/packages/brajesh31-dev-peelable-card-1.0.0.tgz site/packages/afterlight-peelable-card-1.0.0.tgz
+          mv site/packages/brajesh31-dev-peelable-card-1.0.1.tgz site/packages/afterlight-peelable-card-1.0.1.tgz
+          cp artwork/archives/afterlight-peelable-card-1.0.0.tgz site/packages/
           (cd site/packages && sha256sum *.tgz > SHA256SUMS)
           printf '%s\n' "$GITHUB_SHA" >site/revision.txt
       - uses: actions/upload-pages-artifact@v5
