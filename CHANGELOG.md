@@ -1,5 +1,11 @@
 # Changelog
 
+## Hover Portfolio Hero — Gallery addition
+
+- Added four original image reveals, a keyboard-enabled title list and mobile snap navigation.
+- Added a manual full-screen view, an autoplay showcase and a separately installable archive.
+- Preserved the Book Flip component and original archive.
+
 ## 1.0.0 — Flagship
 
 - Added the original 22-page Afterlight edition with single covers and paired spreads.
