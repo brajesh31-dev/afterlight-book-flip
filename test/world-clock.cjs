@@ -1,0 +1,42 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const assert=require('node:assert/strict');
+const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
+const time=(label)=>label?.replace(/[\u202f\u00a0]/g,' ');
+(async()=>{
+ const {makeClockFormatter}=await import('../world-clock/format.js');
+ const format=(options,instant)=>time(makeClockFormatter(options).format(new Date(instant)));
+ assert.equal(format({zone:'Asia/Kolkata',hour24:true},'2026-12-16T21:30:00Z'),'03:00:00');
+ assert.equal(format({zone:'Asia/Dubai',hour24:true},'2026-12-16T20:00:00Z'),'00:00:00');
+ assert.equal(format({zone:'America/New_York',seconds:false},'2026-03-08T06:59:00Z'),'1:59 AM');
+ assert.equal(format({zone:'America/New_York',seconds:false},'2026-03-08T07:00:00Z'),'3:00 AM');
+ assert.equal(format({zone:'Not/A-zone',seconds:false},'2026-12-16T21:30:00Z'),'9:30 PM');
+ const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
+ try{
+  const page=await browser.newPage({viewport:{width:1280,height:850}});
+  const start=new Date('2026-12-16T21:30:40.000Z');
+  await page.clock.install({time:start});
+  await page.clock.pauseAt(new Date(start.getTime()+50));
+  await page.goto(base+'/world-clock/full.html');
+  const scene=page.locator('.clock-stage'), clocks=scene.locator('afterlight-clock');
+  await clocks.nth(0).locator('time').waitFor();
+  assert.equal(time(await clocks.nth(0).locator('time').textContent()),'9:30:40 PM');
+  assert.equal(time(await clocks.nth(1).locator('time').textContent()),'1:30:40 AM');
+  await page.clock.runFor(1010);
+  assert.equal(time(await clocks.nth(0).locator('time').textContent()),'9:30:41 PM');
+  assert.match(await scene.evaluate(e=>getComputedStyle(e).backgroundImage),/orbit\.webp/);
+  const art=await page.request.get(base+'/world-clock/art/orbit.webp');
+  assert.equal(art.status(),200);
+  assert.ok((await art.body()).length>10000);
+  await page.getByLabel('Left clock').selectOption('Asia/Kolkata');
+  await page.getByLabel('Format').selectOption('24');
+  assert.equal(await clocks.nth(0).locator('time').textContent(),'03:00:41');
+  assert.equal(await clocks.nth(1).locator('time').textContent(),'01:30:41');
+  await page.getByRole('checkbox',{name:'Seconds'}).uncheck();
+  assert.equal(await clocks.nth(0).locator('time').textContent(),'03:00');
+  const gallery=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true});
+  await gallery.goto(base+'/index.html#world-clock');
+  await gallery.locator('#world-clock afterlight-clock').first().locator('time').waitFor();
+  assert.equal(await gallery.evaluate(()=>document.documentElement.scrollWidth),390);
+  console.log('World Clock: one-second tick, midnight, seasonal DST, half-hour zone, invalid-zone fallback, both controls and mobile layout passed.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
