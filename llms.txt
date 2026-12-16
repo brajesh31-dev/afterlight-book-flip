@@ -8,3 +8,5 @@
 - [Hover Portfolio Hero API](hover-hero/README.md)
 - [Peelable Card preview](https://brajesh31-dev.github.io/afterlight-book-flip/peelable-card/full.html)
 - [Peelable Card API](peelable-card/README.md)
+- [Radar Pulse Ping preview](https://brajesh31-dev.github.io/afterlight-book-flip/radar-ping/full.html)
+- [Radar Pulse Ping API](radar-ping/README.md)
