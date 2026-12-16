@@ -1,5 +1,6 @@
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const assert=require('node:assert/strict');
+const centerGallery=require('./gallery-view.cjs');
 const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
 (async()=>{
  const {sanitize,svg}=await import('../drawing-canvas/ink.js');
@@ -47,8 +48,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await home.goto(base+'/index.html#drawing-canvas');
   const auto=home.locator('#drawing-canvas afterlight-drawing');
   await home.waitForFunction(()=>{const pad=document.querySelector('#drawing-canvas afterlight-drawing')?.shadowRoot?.querySelector('.pad');return pad && getComputedStyle(pad).position==='relative';});
-  await auto.scrollIntoViewIfNeeded();
-  await auto.evaluate(e=>e.scrollIntoView({block:'center'}));
+  await centerGallery(home,'#drawing-canvas afterlight-drawing','.pad');
   await home.waitForFunction(()=>{const canvas=document.querySelector('#drawing-canvas afterlight-drawing')?.shadowRoot?.querySelector('canvas');return canvas && canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data.some((v,i)=>i%4===3 && v>0);});
   assert.equal(await auto.evaluate(x=>x.strokeCount),0);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
