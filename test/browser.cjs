@@ -1,0 +1,47 @@
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const base=process.env.AFTERLIGHT_BASE||'http://localhost:8080';
+function pdf(){
+ const objects=['<< /Type /Catalog /Pages 2 0 R >>','<< /Type /Pages /Count 2 /Kids [3 0 R 4 0 R] >>','<< /Type /Page /Parent 2 0 R /MediaBox [0 0 230 310] /Contents 5 0 R >>','<< /Type /Page /Parent 2 0 R /MediaBox [0 0 230 310] /Contents 6 0 R >>',...['1 0.6 0.4 rg 20 20 190 270 re f','0.3 0.4 0.8 rg 20 20 190 270 re f'].map(s=>'<< /Length '+s.length+' >>\nstream\n'+s+'\nendstream')];
+ let s='%PDF-1.4\n',positions=[];
+ objects.forEach((body,i)=>{positions.push(s.length);s+=(i+1)+' 0 obj\n'+body+'\nendobj\n'});
+ const offset=s.length;s+='xref\n0 7\n0000000000 65535 f \n'+positions.map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<< /Size 7 /Root 1 0 R >>\nstartxref\n'+offset+'\n%%EOF\n';
+ return Buffer.from(s);
+}
+(async()=>{const b=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});try{
+ const p=await b.newPage({viewport:{width:1280,height:1000}}), errors=[];
+ p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'/');const cover=p.locator('.counter');
+ await p.waitForFunction(()=>document.querySelector('afterlight-book').shadowRoot?.querySelector('.next')?.disabled===false);
+ assert.equal(await cover.textContent(),'1 / 22');
+ assert.ok(await p.locator('.paper.left').getAttribute('data-empty')!==null);
+ await p.waitForFunction(()=>document.querySelector('afterlight-book').spread===1);
+ assert.equal(await cover.textContent(),'2–3 / 22');
+ await p.getByRole('link',{name:'Show Preview'}).click();
+ await p.waitForFunction(()=>document.querySelector('afterlight-book').shadowRoot?.querySelector('.next')?.disabled===false);
+ assert.equal(await cover.textContent(),'1 / 22');
+ const box=await p.locator('.book').boundingBox();
+ await p.mouse.move(box.x+box.width*.95,box.y+box.height*.73);
+ await p.mouse.down();await p.mouse.move(box.x+box.width*.66,box.y+box.height*.72,{steps:7});
+ assert.ok(await p.locator('.piece').first().evaluate(e=>getComputedStyle(e.parentElement).display!=='none'));
+ await p.mouse.move(box.x+box.width*.43,box.y+box.height*.72,{steps:7});await p.mouse.up();
+ await p.waitForFunction(()=>document.querySelector('afterlight-book').spread===1);
+ await p.locator('.book').press('End');assert.equal(await cover.textContent(),'22 / 22');
+ assert.ok(await p.getByRole('button',{name:'Next page'}).isDisabled());
+ assert.ok(await p.locator('.paper.right').getAttribute('data-empty')!==null);
+ await p.locator('.book').press('ArrowLeft');await p.waitForFunction(()=>document.querySelector('afterlight-book').spread===10);
+ assert.equal(await cover.textContent(),'20–21 / 22');
+ await p.locator('#upload').setInputFiles({name:'sample.pdf',mimeType:'application/pdf',buffer:pdf()});
+ await p.getByText('Opened 2 local pages. Nothing was uploaded.',{exact:true}).waitFor({timeout:12000});
+ await p.waitForFunction(()=>!document.querySelector('afterlight-book').shadowRoot.querySelector('.next').disabled);
+ assert.equal(await cover.textContent(),'1 / 2');
+ await p.getByRole('button',{name:'Next page'}).click();await p.waitForFunction(()=>document.querySelector('afterlight-book').spread===1);
+ assert.equal(await cover.textContent(),'2 / 2');
+ assert.deepEqual(errors,[]);
+ const m=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce',isMobile:true,hasTouch:true});
+ await m.goto(base+'/');await m.waitForFunction(()=>document.querySelector('afterlight-book').shadowRoot?.querySelector('.next')?.disabled===false);
+ assert.equal(await m.evaluate(()=>document.documentElement.scrollWidth),390);
+ assert.equal(await m.locator('.book').getAttribute('data-single'),'');
+ await m.getByRole('button',{name:'Next page'}).tap();assert.equal(await m.locator('.counter').textContent(),'2 / 22');
+ console.log('PASS automatic cover to spread, manual full preview, real drag/curl, keyboard, back cover, local PDF and mobile reduced motion');
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1});
