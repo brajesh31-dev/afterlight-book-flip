@@ -1,5 +1,6 @@
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const assert=require('node:assert/strict');
+const centerGallery=require('./gallery-view.cjs');
 const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
@@ -22,7 +23,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   const gallery=await browser.newPage({viewport:{width:1280,height:850}});
   await gallery.goto(base+'/index.html#counter');
   const demo=gallery.locator('#counter afterlight-counter');
-  await demo.scrollIntoViewIfNeeded();
+  await centerGallery(gallery,'#counter afterlight-counter');
   await gallery.waitForFunction(()=>document.querySelector('#counter afterlight-counter').value===100);
   await gallery.waitForFunction(()=>document.querySelector('#counter afterlight-counter').value<75);
   await gallery.getByRole('button',{name:'Replay',exact:true}).click();
