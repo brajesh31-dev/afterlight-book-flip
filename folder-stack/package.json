@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/folder-stack",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A playful folder disclosure for image tiles, symbols and text chips.",
+  "license": "MIT",
+  "exports": {".":"./index.js","./style.css":"./style.css"},
+  "files": ["index.js","style.css","README.md","LICENSE"]
+}
