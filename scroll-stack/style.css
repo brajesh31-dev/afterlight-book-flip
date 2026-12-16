@@ -1,0 +1,23 @@
+:host{display:block;--stack-stage:clamp(440px,58vw,693px);--stack-card:clamp(155px,21cqw,315px);--stack-bg:#fafafa;--stack-ink:#111;--stack-radius:2px;--stack-ribbon:clamp(55px,8.2cqw,124px)}
+:host([trigger=sticky]){min-height:var(--scroll-reach,160vh)}
+:host([trigger=sticky]) .scene{position:sticky;top:0}
+.scene{position:relative;isolation:isolate;container-type:inline-size;display:grid;place-items:center;min-height:var(--stack-stage);background:var(--stack-bg);color:var(--stack-ink);overflow:hidden;border-radius:22px;outline:0}
+.scene:focus-visible{outline:2px solid #4168ba;outline-offset:-4px}
+.ribbon{position:absolute;inset:auto auto auto 50%;display:flex;align-items:center;gap:5cqw;width:max-content;white-space:nowrap;pointer-events:none;font:500 var(--stack-ribbon)/1.02 Arial,system-ui,sans-serif;letter-spacing:-.077em;transform:translateX(calc(-33% + var(--slide-offset,0px)));transition:transform 680ms cubic-bezier(.2,.65,.25,1)}
+.mark{font-size:.54em;letter-spacing:0}
+.cards{position:absolute;inset:0;pointer-events:none}
+.photo{position:absolute;top:50%;left:50%;width:var(--stack-card);aspect-ratio:4/5;border-radius:var(--stack-radius);overflow:hidden;background:#e0dfda;box-shadow:0 8px 18px #231e1b18;transform:translate(-50%,-50%) rotate(.7deg);transition:transform 600ms cubic-bezier(.18,.75,.3,1),opacity 300ms ease;pointer-events:none}
+.photo[data-depth="0"]:is(a){pointer-events:auto}
+.photo[data-depth="1"]{transform:translate(-51%,-50%) rotate(-3deg) scale(.988)}
+.photo[data-depth="2"]{transform:translate(-49%,-51%) rotate(3.8deg) scale(.973)}
+.photo[data-depth="hidden"]{opacity:0;visibility:hidden}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.markers{position:absolute;z-index:80;top:17px;left:18px;display:grid;gap:0}
+.dot{display:grid;align-items:center;justify-items:start;min-width:40px;height:13px;padding:0 3px;background:none;border:0;border-radius:3px;cursor:pointer}
+.dot::after{content:"";width:13px;height:2px;display:block;background:#cac9c6;transition:width 260ms ease,background 260ms ease}
+.dot[aria-current=true]::after{width:27px;background:#141414}
+.dot:hover::after{background:#535353}
+.dot:focus-visible,.photo:focus-visible{outline:2px solid #4266ad;outline-offset:1px}
+.live{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;margin:0}
+@media(max-width:660px){.scene{border-radius:15px}.markers{left:10px;top:12px}.dot{height:19px}}
+@media(prefers-reduced-motion:reduce){.photo,.ribbon,.dot::after{transition:none}}
