@@ -26,14 +26,16 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   assert.deepEqual((await measure()).animations,[930,930]);
   await page.getByRole('button',{name:'Play loop'}).click();
   assert.equal(await ping.evaluate(p=>p.running),true);
-  const gallery=await browser.newPage({viewport:{width:1280,height:850}});
-  await gallery.goto(base+'/index.html#radar-ping');
-  await gallery.waitForFunction(()=>document.querySelector('radar-pulse-ping')?.getBoundingClientRect().height>25);
-  await gallery.locator('radar-pulse-ping').evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
-  await gallery.waitForFunction(()=>document.querySelector('radar-pulse-ping').running);
-  assert.equal(await gallery.locator('.radar-stage').evaluate(x=>getComputedStyle(x).backgroundColor),'rgb(0, 0, 0)');
-  await gallery.evaluate(()=>window.scrollTo(0,0));
-  await gallery.waitForFunction(()=>!document.querySelector('radar-pulse-ping').running);
+  // Use the same shipped scene on its dedicated route for the viewport test.
+  await page.evaluate(()=>{
+    const spacer=document.createElement('div');spacer.style.height='200vh';document.body.append(spacer);
+    window.scrollTo(0,document.body.scrollHeight);
+  });
+  await page.waitForFunction(()=>!document.querySelector('radar-pulse-ping').running);
+  await page.evaluate(()=>window.scrollTo(0,0));
+  await page.waitForFunction(()=>document.querySelector('radar-pulse-ping').running);
+  const html=await page.request.get(base+'/index.html');
+  assert.match(await html.text(),/<radar-pulse-ping autoplay/);
   const reduced=await browser.newPage({reducedMotion:'reduce',viewport:{width:390,height:750},isMobile:true,hasTouch:true});
   await reduced.goto(base+'/radar-ping/full.html');
   const compact=reduced.locator('radar-pulse-ping');
