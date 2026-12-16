@@ -1,5 +1,10 @@
 # Changelog
 
+## Drawing Canvas — Gallery addition
+
+- Added a whiteboard with pen, eraser, shapes, undo/redo, optional local backup and PNG/SVG export.
+- Added touch and keyboard drawing, plus a non-persistent sketch demonstration.
+
 ## Counter — Gallery addition
 
 - Added a dependency-free numeric animation with editable range, delay, duration, and easing.
