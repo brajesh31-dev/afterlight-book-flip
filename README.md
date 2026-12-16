@@ -28,6 +28,7 @@
 | Radar Pulse Ping | [Play the signal](https://brajesh31-dev.github.io/afterlight-book-flip/radar-ping/full.html) | [Radar Ping](./radar-ping/) |
 | Real Time Clock | [Compare time zones](https://brajesh31-dev.github.io/afterlight-book-flip/world-clock/full.html) | [World Clock](./world-clock/) |
 | Counter | [Play the counter](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html) | [Counter](./counter/) |
+| Drawing Canvas | [Open the sketch pad](https://brajesh31-dev.github.io/afterlight-book-flip/drawing-canvas/full.html) | [Drawing Canvas](./drawing-canvas/) |
 
 Hover Portfolio Hero adds an editorial project list, four photographic reveals, keyboard navigation and native vertical snap on small screens. It has a dependency-free [versioned archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-hover-hero-1.0.0.tgz) separate from the reader.
 
@@ -38,6 +39,8 @@ Radar Pulse Ping is a blue marker with layered expanding halos, an adjustable pa
 Real Time Clock shows two real-time zones over an original orbital scene and supplies a [standalone clock archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-world-clock-1.0.0.tgz).
 
 Counter supplies a configurable numeric animation and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-counter-1.0.0.tgz).
+
+Drawing Canvas adds pen, eraser, shapes, local history and export, available as a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-drawing-canvas-1.0.0.tgz).
 
 ## Try the reader
 
