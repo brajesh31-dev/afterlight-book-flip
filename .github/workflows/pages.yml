@@ -35,17 +35,20 @@ jobs:
           trap 'kill "$pid"' EXIT
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/browser.cjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/hero.cjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/peel.cjs
       - name: Assemble the public exact revision
         if: github.ref == 'refs/heads/main'
         run: |
           mkdir -p site/artwork site/packages
           cp index.html full.html style.css app.mjs pdf-reader.mjs llms.txt LICENSE THIRD_PARTY_NOTICES.md site/
-          cp -r book-flip hover-hero vendor site/
+          cp -r book-flip hover-hero peelable-card vendor site/
           cp -r artwork/pages site/artwork/
           npm pack ./book-flip --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-afterlight-book-flip-1.0.0.tgz site/packages/afterlight-book-flip-1.0.0.tgz
           npm pack ./hover-hero --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-hover-hero-1.0.0.tgz site/packages/afterlight-hover-hero-1.0.0.tgz
+          npm pack ./peelable-card --ignore-scripts --pack-destination site/packages
+          mv site/packages/brajesh31-dev-peelable-card-1.0.0.tgz site/packages/afterlight-peelable-card-1.0.0.tgz
           (cd site/packages && sha256sum *.tgz > SHA256SUMS)
           printf '%s\n' "$GITHUB_SHA" >site/revision.txt
       - uses: actions/upload-pages-artifact@v5
