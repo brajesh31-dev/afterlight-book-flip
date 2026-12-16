@@ -8,7 +8,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base+'/peelable-card/full.html');
   const card=page.locator('afterlight-peel').first();
-  const print=card.getByRole('button',{name:'Peel print: Copper Oak'});
+  const print=card.getByRole('button',{name:'Peel print: Actias luna'});
   const bounds=await print.boundingBox();
   assert.ok(bounds.width>240);
   const state=()=>card.evaluate(c=>({opened:c.opened,progress:c.progress}));
@@ -38,7 +38,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   assert.equal((await state()).opened,true);
   const reset=card.getByRole('button',{name:'Restore print'});
   assert.equal(await reset.count(),1);
-  assert.equal(await card.getByRole('link',{name:'View field notes'}).getAttribute('href'),base+'/peelable-card/full.html#oak');
+  assert.equal(await card.getByRole('link',{name:'View field notes'}).getAttribute('href'),base+'/peelable-card/full.html#luna');
   await reset.click();
   await wait(()=>document.querySelector('afterlight-peel').progress===0);
   await print.press('Enter'); assert.equal((await state()).opened,true);
@@ -51,7 +51,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await mobile.goto(base+'/peelable-card/full.html');
   const touch=mobile.locator('afterlight-peel').first();
-  await touch.getByRole('button',{name:'Peel print: Copper Oak'}).tap();
+  await touch.getByRole('button',{name:'Peel print: Actias luna'}).tap();
   assert.equal(await touch.evaluate(c=>c.progress),1);
   await touch.getByRole('button',{name:'Restore print'}).tap();
   assert.equal(await touch.evaluate(c=>c.progress),0);
