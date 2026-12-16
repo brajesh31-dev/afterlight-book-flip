@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afterlight / Full Book Preview</title>
+<link rel="stylesheet" href="./style.css">
+<body class="fullpage">
+<header class="fullbar"><a href="./index.html">← Back to showcase</a><span class="kicker">Afterlight / Field edition</span></header>
+<main>
+ <afterlight-book full aria-label="Full-screen book preview"></afterlight-book>
+ <div class="tools">
+  <label class="file"><input id="upload" type="file" accept="application/pdf,image/jpeg,image/png,image/webp,image/avif,image/gif" multiple><span>Open PDF or images</span></label>
+  <button type="button" id="reset">Sample edition</button>
+  <label class="layout">View <select id="layout"><option value="auto">Auto</option><option value="spread">Spread</option><option value="single">Single page</option></select></label>
+  <p id="status" class="status" role="status">Manual reader. Local files stay in your browser.</p>
+ </div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
