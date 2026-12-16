@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Animate any number between two values with adjustable duration, delay and easing.">
+<title>Counter | Afterlight</title>
+<link rel="stylesheet" href="../style.css?v=counter-06">
+<header class="peel-top wrap"><div><p class="kicker">Afterlight / Number component 06</p><h1>Counter</h1></div><a class="button" href="../index.html#counter">Back to showcase</a></header>
+<main class="wrap" data-counter-demo>
+  <div class="counter-stage"><afterlight-counter autoplay from="0" to="100"></afterlight-counter></div>
+  <form class="catalog counter-controls">
+    <label>From <input type="number" name="from" value="0" min="-1000000000000" max="1000000000000" required></label>
+    <label>To <input type="number" name="to" value="100" min="-1000000000000" max="1000000000000" required></label>
+    <label>Duration (ms) <input type="number" name="duration" value="1200" min="0" max="10000" required></label>
+    <label>Delay (ms) <input type="number" name="delay" value="0" min="0" max="5000" required></label>
+    <label>Easing <select name="easing"><option value="out">Ease out</option><option value="linear">Linear</option><option value="inout">Ease in and out</option></select></label>
+    <button type="submit">Run counter</button><p class="status" data-counter-status role="status"></p>
+  </form>
+</main>
+<script type="module" src="./demo.js"></script>
+</html>
