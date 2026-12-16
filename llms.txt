@@ -1,0 +1,6 @@
+# Afterlight Book Flip
+> A browser-native 3D book component and separate local PDF reader demo.
+- [Live showcase](https://brajesh31-dev.github.io/afterlight-book-flip/)
+- [Full preview](https://brajesh31-dev.github.io/afterlight-book-flip/full.html)
+- [Component API](book-flip/README.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
