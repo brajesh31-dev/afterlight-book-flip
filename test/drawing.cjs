@@ -45,11 +45,13 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await board.getByRole('button',{name:'Clear canvas'}).click();assert.equal(await count(),0);
   await board.getByRole('button',{name:'Undo'}).click();assert.equal(await count(),3);
   const home=await browser.newPage({viewport:{width:1280,height:880}});
-  await home.goto(base+'/index.html#drawing-canvas');
-  const auto=home.locator('#drawing-canvas afterlight-drawing');
-  await home.waitForFunction(()=>{const pad=document.querySelector('#drawing-canvas afterlight-drawing')?.shadowRoot?.querySelector('.pad');return pad && getComputedStyle(pad).position==='relative';});
-  await centerGallery(home,'#drawing-canvas afterlight-drawing','.pad');
-  await home.waitForFunction(()=>{const canvas=document.querySelector('#drawing-canvas afterlight-drawing')?.shadowRoot?.querySelector('canvas');return canvas && canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data.some((v,i)=>i%4===3 && v>0);});
+  await home.goto(base+'/drawing-canvas/full.html');
+  await centerGallery.armAutoplay(home,'afterlight-drawing');
+  const auto=home.locator('afterlight-drawing');
+  await centerGallery(home,'afterlight-drawing','.pad');
+  await home.waitForFunction(()=>{const canvas=document.querySelector('afterlight-drawing')?.shadowRoot?.querySelector('canvas');return canvas && canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data.some((v,i)=>i%4===3 && v>0);});
+  const html=await home.request.get(base+'/index.html');
+  assert.match(await html.text(),/<afterlight-drawing autoplay/);
   assert.equal(await auto.evaluate(x=>x.strokeCount),0);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await mobile.goto(base+'/drawing-canvas/full.html');
