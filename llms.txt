@@ -12,3 +12,5 @@
 - [Radar Pulse Ping API](radar-ping/README.md)
 - [Real Time Clock preview](https://brajesh31-dev.github.io/afterlight-book-flip/world-clock/full.html)
 - [Real Time Clock API](world-clock/README.md)
+- [Counter preview](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html)
+- [Counter API](counter/README.md)
