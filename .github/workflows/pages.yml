@@ -41,12 +41,13 @@ jobs:
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/counter.cjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/drawing.cjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/folder.cjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/scroll-stack.cjs
       - name: Assemble the public exact revision
         if: github.ref == 'refs/heads/main'
         run: |
           mkdir -p site/artwork site/packages
           cp index.html full.html style.css app.mjs pdf-reader.mjs llms.txt LICENSE THIRD_PARTY_NOTICES.md site/
-          cp -r book-flip hover-hero peelable-card radar-ping world-clock counter drawing-canvas folder-stack vendor site/
+          cp -r book-flip hover-hero peelable-card radar-ping world-clock counter drawing-canvas folder-stack scroll-stack vendor site/
           cp -r artwork/pages site/artwork/
           npm pack ./book-flip --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-afterlight-book-flip-1.0.0.tgz site/packages/afterlight-book-flip-1.0.0.tgz
@@ -65,6 +66,8 @@ jobs:
           mv site/packages/brajesh31-dev-drawing-canvas-1.0.0.tgz site/packages/afterlight-drawing-canvas-1.0.0.tgz
           npm pack ./folder-stack --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-folder-stack-1.0.0.tgz site/packages/afterlight-folder-stack-1.0.0.tgz
+          npm pack ./scroll-stack --ignore-scripts --pack-destination site/packages
+          mv site/packages/brajesh31-dev-scroll-stack-1.0.0.tgz site/packages/afterlight-scroll-stack-1.0.0.tgz
           (cd site/packages && sha256sum *.tgz > SHA256SUMS)
           printf '%s\n' "$GITHUB_SHA" >site/revision.txt
       - uses: actions/upload-pages-artifact@v5
