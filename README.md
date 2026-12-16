@@ -29,6 +29,7 @@
 | Real Time Clock | [Compare time zones](https://brajesh31-dev.github.io/afterlight-book-flip/world-clock/full.html) | [World Clock](./world-clock/) |
 | Counter | [Play the counter](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html) | [Counter](./counter/) |
 | Drawing Canvas | [Open the sketch pad](https://brajesh31-dev.github.io/afterlight-book-flip/drawing-canvas/full.html) | [Drawing Canvas](./drawing-canvas/) |
+| Folder Stack Reveal | [Open the folders](https://brajesh31-dev.github.io/afterlight-book-flip/folder-stack/full.html) | [Folder Stack](./folder-stack/) |
 
 Hover Portfolio Hero adds an editorial project list, four photographic reveals, keyboard navigation and native vertical snap on small screens. It has a dependency-free [versioned archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-hover-hero-1.0.0.tgz) separate from the reader.
 
@@ -41,6 +42,8 @@ Real Time Clock shows two real-time zones over an original orbital scene and sup
 Counter supplies a configurable numeric animation and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-counter-1.0.0.tgz).
 
 Drawing Canvas adds pen, eraser, shapes, local history and export, available as a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-drawing-canvas-1.0.0.tgz).
+
+Folder Stack Reveal supplies two interactive folder variants and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-folder-stack-1.0.0.tgz).
 
 ## Try the reader
 
