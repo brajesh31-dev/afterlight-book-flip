@@ -1,0 +1,24 @@
+:host{display:block;container-type:inline-size;color:white;--hero-fade:620ms;--hero-ease:cubic-bezier(.22,.61,.36,1);--hero-height:clamp(460px,65vw,700px)}
+.stage{position:relative;isolation:isolate;overflow:hidden;min-height:var(--hero-height);background:#202624}
+.images,.layer,.shade{position:absolute;inset:0;width:100%;height:100%}
+.images,.shade{pointer-events:none}
+.layer{display:block;object-fit:cover;object-position:center;opacity:0;transition:opacity var(--hero-fade) var(--hero-ease);color:transparent}
+.layer.active{opacity:1}
+.shade{background:linear-gradient(0deg,rgba(11,15,12,.76),transparent 79%),linear-gradient(90deg,rgba(11,15,12,.40),transparent 65%)}
+.titles{position:absolute;bottom:clamp(18px,2.6cqw,38px);left:clamp(20px,3.1cqw,44px);display:grid;gap:.15em;justify-items:start;}
+.project,.slide-copy{color:inherit;font:inherit;text-decoration:none;padding:0;border:0;background:none;display:flex;align-items:baseline;gap:.75em;text-align:left;transition:opacity 240ms ease;cursor:pointer}
+.project:focus-visible,.slide-copy:focus-visible,.scroll:focus-visible{outline:2px solid white;outline-offset:5px}
+.name{font-family:"Iowan Old Style","Baskerville","Times New Roman",serif;font-weight:400;font-size:clamp(2.5rem,5.5cqw,5.8rem);letter-spacing:-.065em;line-height:1.01;}
+.meta{font:500 clamp(.75rem,1.16cqw,1rem)/1.15 system-ui,sans-serif;letter-spacing:0}
+.titles.engaged .project:not(.current){opacity:.56}
+.scroll{display:none}
+@media(max-width:620px){
+  :host{--hero-height:clamp(415px,70svh,640px)}
+  .titles{display:none}
+  .scroll{display:block;position:absolute;inset:0;overflow-y:auto;scrollbar-width:none;scroll-snap-type:y mandatory;overscroll-behavior-y:contain}
+  .scroll::-webkit-scrollbar{display:none}
+  .slide{box-sizing:border-box;height:100%;padding:24px;display:flex;justify-content:end;align-items:start;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;gap:.65rem}
+  .slide-copy{display:grid;gap:.65rem}
+  .name{font-size:clamp(2.85rem,11.8cqw,5.65rem)}
+}
+@media(prefers-reduced-motion:reduce){.layer,.project{transition:none}}
