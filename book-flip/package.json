@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/afterlight-book-flip",
+  "version": "1.0.0",
+  "description": "Interactive 3D reader with articulated page curl, gesture input and reduced motion",
+  "type": "module",
+  "exports": {".": "./index.js", "./style.css":"./style.css", "./engine":"./engine.mjs"},
+  "files":["index.js","style.css","engine.mjs","README.md","LICENSE"],
+  "license":"MIT",
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/afterlight-book-flip.git","directory":"book-flip"},
+  "publishConfig":{"registry":"https://npm.pkg.github.com"}
+}
