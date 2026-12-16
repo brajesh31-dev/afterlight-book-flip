@@ -71,3 +71,6 @@ footer.wrap{color:var(--soft);font-size:12px;margin-top:18px;margin-bottom:40px}
 #folder-stack .folder-stage{margin:0 14px 14px}
 @media(max-width:780px){.folder-stage{gap:70px;padding-inline:28px}}
 @media(max-width:600px){.folder-stage{grid-template-columns:minmax(0,220px);gap:142px;padding:210px 35px 70px;border-radius:15px}.folder-stage afterlight-folder:first-child,.folder-stage afterlight-folder:last-child{transform:none}#folder-stack .folder-stage{margin:0 7px 7px}}
+
+#scroll-stack afterlight-scrollstack{margin:0 14px 14px}
+@media(max-width:660px){#scroll-stack afterlight-scrollstack{margin:0 7px 7px}}
