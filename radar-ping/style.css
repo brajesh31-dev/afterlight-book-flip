@@ -1,0 +1,8 @@
+:host{display:inline-grid;place-items:center;vertical-align:middle;--ping-size:64px;--ping-core:#09f;--ping-halo:#28a6fa}
+button{position:relative;isolation:isolate;display:grid;place-items:center;box-sizing:border-box;width:var(--ping-size);height:var(--ping-size);padding:0;border:0;border-radius:50%;color:var(--ping-core);background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:focus-visible{outline:2px solid currentColor;outline-offset:7px}
+span{position:absolute;inset:0;display:block;border-radius:inherit;pointer-events:none}
+.near,.far{background:var(--ping-halo)}
+.near{transform:scale(1.46);opacity:.5}
+.far{transform:scale(2.24);opacity:.11}
+.core{background:var(--ping-core)}
