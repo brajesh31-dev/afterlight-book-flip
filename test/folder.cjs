@@ -1,0 +1,41 @@
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const assert=require('node:assert/strict');
+const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
+ try{
+  const page=await browser.newPage({viewport:{width:1280,height:850}});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base+'/folder-stack/full.html');
+  const folders=page.locator('afterlight-folder'),first=folders.first(),last=folders.last();
+  const tools=first.getByRole('button',{name:/My Tool Stack/i}),skills=last.getByRole('button',{name:/My Skills/i});
+  const opened=el=>el.evaluate(x=>x.opened);
+  await tools.waitFor();assert.equal(await opened(first),false);
+  assert.equal(await first.evaluate(e=>e.items.length),7);
+  await tools.hover();assert.equal(await opened(first),true);
+  await page.mouse.move(6,5);assert.equal(await opened(first),false);
+  await skills.press('Enter');assert.equal(await opened(last),true);
+  assert.equal(await skills.getAttribute('aria-expanded'),'true');
+  assert.equal(await last.getByRole('listitem').count(),7);
+  await skills.press('Escape');assert.equal(await opened(last),false);
+  await first.evaluate(e=>e.setAttribute('trigger','click'));await tools.hover();assert.equal(await opened(first),false);
+  await tools.click();assert.equal(await opened(first),true);
+  await page.mouse.move(8,5);assert.equal(await opened(first),true);
+  await tools.click();assert.equal(await opened(first),false);
+  const gallery=await browser.newPage({viewport:{width:1280,height:880}});
+  await gallery.goto(base+'/index.html#folder-stack');
+  const f=gallery.locator('#folder-stack afterlight-folder').first();
+  await gallery.waitForFunction(()=>{const e=document.querySelector('#folder-stack afterlight-folder')?.shadowRoot?.querySelector('.folder');return e&&getComputedStyle(e).position==='relative';});
+  await f.scrollIntoViewIfNeeded();
+  await gallery.waitForFunction(()=>document.querySelector('#folder-stack afterlight-folder').opened);
+  const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
+  await mobile.goto(base+'/folder-stack/full.html');
+  const phone=mobile.locator('afterlight-folder').first();
+  await phone.getByRole('button',{name:/My Tool Stack/i}).tap();
+  assert.equal(await opened(phone),true);
+  assert.equal(await phone.evaluate(e=>getComputedStyle(e.shadowRoot.querySelector('.piece')).transitionDuration),'0s');
+  assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth),390);
+  assert.deepEqual(errors,[]);
+  console.log('Folder Stack: both variants, hover, click pin, keyboard dismissal, touch, autoplay and reduced motion verified.');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
