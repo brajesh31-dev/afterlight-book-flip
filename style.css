@@ -60,3 +60,7 @@ footer.wrap{color:var(--soft);font-size:12px;margin-top:18px;margin-bottom:40px}
 .counter-controls label{display:flex;align-items:center;gap:5px;font-size:.8rem}
 .counter-controls input{box-sizing:border-box;width:88px;border:1px solid #d9d1c4;border-radius:7px;background:#fffcf6;color:#201b18;padding:.55rem .35rem;font:inherit}
 @media(max-width:660px){.counter-stage{border-radius:15px}#counter .counter-stage{margin:0 7px 7px}}
+
+.drawing-stage{background:#fff;border-radius:22px;padding:clamp(18px,5.8vw,60px) clamp(13px,5.9vw,66px)}
+#drawing-canvas .drawing-stage{margin:0 14px 14px}
+@media(max-width:660px){.drawing-stage{border-radius:15px}#drawing-canvas .drawing-stage{margin:0 7px 7px}}
