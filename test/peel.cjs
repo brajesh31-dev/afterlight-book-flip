@@ -1,5 +1,6 @@
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const assert=require('node:assert/strict');
+const centerGallery=require('./gallery-view.cjs');
 const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
@@ -47,7 +48,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   const autoplayPage=await browser.newPage({viewport:{width:1280,height:850}});
   await autoplayPage.goto(base+'/index.html#peelable-card');
   const show=autoplayPage.locator('#peelable-card afterlight-peel').first();
-  await show.scrollIntoViewIfNeeded();
+  await centerGallery(autoplayPage,'#peelable-card afterlight-peel','.plate');
   await autoplayPage.waitForFunction(()=>document.querySelector('#peelable-card afterlight-peel').progress>.15,{},{timeout:9000});
   assert.equal(await show.evaluate(c=>c.opened),false);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
