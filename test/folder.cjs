@@ -1,5 +1,6 @@
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const assert=require('node:assert/strict');
+const centerGallery=require('./gallery-view.cjs');
 const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$/,'');
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.AFTERLIGHT_CHROMIUM,args:['--no-sandbox']});
@@ -26,7 +27,7 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await gallery.goto(base+'/index.html#folder-stack');
   const f=gallery.locator('#folder-stack afterlight-folder').first();
   await gallery.waitForFunction(()=>{const e=document.querySelector('#folder-stack afterlight-folder')?.shadowRoot?.querySelector('.folder');return e&&getComputedStyle(e).position==='relative';});
-  await f.scrollIntoViewIfNeeded();
+  await centerGallery(gallery,'#folder-stack afterlight-folder','.folder');
   await gallery.waitForFunction(()=>document.querySelector('#folder-stack afterlight-folder').opened);
   const mobile=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await mobile.goto(base+'/folder-stack/full.html');
