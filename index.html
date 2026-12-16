@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Open an original 22-page magazine in a browser-native 3D book, or read your own PDF locally.">
 <title>Afterlight / 3D Book Flip</title>
-<link rel="stylesheet" href="./style.css?v=radar-04">
+<link rel="stylesheet" href="./style.css?v=clock-05">
 <header class="intro wrap">
   <div><p class="kicker">Afterlight / Reading component 01</p><h1>3D Book Flip</h1><p>Turn the pages of an original 22-page field edition, or open your own PDF.</p></div>
   <a class="button solid" href="./full.html">Show Preview <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
@@ -59,6 +59,29 @@
    <p class="copy-status" id="radar-copy-status" role="status"></p>
   </div>
  </article>
+ <article class="card hero-card" id="world-clock" aria-labelledby="world-clock-title" data-clock-demo>
+  <header class="hero-head"><p class="kicker">Afterlight / Time component 05</p><h2 id="world-clock-title">Real Time Clock</h2><p>Two live clocks, with adjustable time zones, seconds and 12/24-hour display.</p></header>
+  <div class="clock-stage" aria-label="Two live world clocks against an orbital night horizon">
+  <div class="clock-face"><p class="clock-title">Simple World Clock</p>
+    <div class="clock-pair">
+      <afterlight-clock zone="Atlantic/Canary" label="Canary, Atlantic"></afterlight-clock>
+      <afterlight-clock zone="Asia/Dubai" label="Dubai"></afterlight-clock>
+    </div>
+  </div>
+</div>
+  <div class="catalog clock-controls">
+  <label>Left clock <select data-clock-zone><option value="Atlantic/Canary" selected>Canary, Atlantic</option><option value="Asia/Dubai">Dubai</option><option value="Asia/Kolkata">India</option><option value="Europe/London">London</option><option value="America/New_York">New York</option><option value="Asia/Tokyo">Tokyo</option><option value="UTC">UTC</option></select></label>
+  <label>Right clock <select data-clock-zone><option value="Atlantic/Canary">Canary, Atlantic</option><option value="Asia/Dubai" selected>Dubai</option><option value="Asia/Kolkata">India</option><option value="Europe/London">London</option><option value="America/New_York">New York</option><option value="Asia/Tokyo">Tokyo</option><option value="UTC">UTC</option></select></label>
+  <label>Format <select data-clock-format><option value="12">12-hour</option><option value="24">24-hour</option></select></label>
+  <label class="clock-seconds"><input type="checkbox" data-clock-seconds checked> Seconds</label>
+</div>
+  <div class="catalog">
+   <a class="button" href="./world-clock/full.html">Full preview</a>
+   <a class="button" href="https://github.com/brajesh31-dev/afterlight-book-flip/tree/main/world-clock">Source &amp; docs</a>
+   <button type="button" data-copy-clock>Copy install</button>
+   <p class="copy-status" id="clock-copy-status" role="status"></p>
+  </div>
+ </article>
 </main>
 <footer class="wrap">Afterlight · Field edition 2026 · Original artwork and browser-native motion.</footer>
 <script type="module" src="./app.mjs"></script>
@@ -66,3 +89,4 @@
 </html>
 <script type="module" src="./peelable-card/demo.js?v=1.0.1"></script>
 <script type="module" src="./radar-ping/demo.js"></script>
+<script type="module" src="./world-clock/demo.js"></script>
