@@ -10,12 +10,22 @@
 
 ## Contents
 
+- [Component gallery](#component-gallery)
 - [Try the reader](#try-the-reader)
 - [What the reader does](#what-the-reader-does)
 - [Install the component](#install-the-component)
 - [Architecture](#architecture)
 - [Local development](#local-development)
 - [Quality and project policies](#quality-and-project-policies)
+
+## Component gallery
+
+| Component | Full preview | Source |
+|---|---|---|
+| 3D Book Flip | [Read the field edition](https://brajesh31-dev.github.io/afterlight-book-flip/full.html) | [Book Flip](./book-flip/) |
+| Hover Portfolio Hero | [Explore Field Studies](https://brajesh31-dev.github.io/afterlight-book-flip/hover-hero/full.html) | [Hover Hero](./hover-hero/) |
+
+Hover Portfolio Hero adds an editorial project list, four photographic reveals, keyboard navigation and native vertical snap on small screens. It has a dependency-free [versioned archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-hover-hero-1.0.0.tgz) separate from the reader.
 
 ## Try the reader
 
