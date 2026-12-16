@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Afterlight Discussions
+    url: https://github.com/brajesh31-dev/afterlight-book-flip/discussions
+    about: Ask a usage question or discuss improvements.
+  - name: Report a security issue privately
+    url: https://github.com/brajesh31-dev/afterlight-book-flip/security/advisories/new
+    about: Do not include vulnerabilities or sensitive documents in a public issue.
