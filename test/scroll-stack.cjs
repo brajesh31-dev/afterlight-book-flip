@@ -24,11 +24,12 @@ const base=(process.env.AFTERLIGHT_BASE || 'http://127.0.0.1:8080').replace(/\/$
   await page.getByRole('button',{name:'Next',exact:true}).click();assert.equal(await position(),1);
   assert.deepEqual(errors,[]);
   const gallery=await browser.newPage({viewport:{width:1280,height:850}});
-  await gallery.goto(base+'/index.html#scroll-stack');
-  const g=gallery.locator('#scroll-stack afterlight-scrollstack');
-  await gallery.waitForFunction(()=>{const s=document.querySelector('#scroll-stack afterlight-scrollstack')?.shadowRoot?.querySelector('.scene');return s&&getComputedStyle(s).position==='relative';});
-  await centerGallery(gallery,'#scroll-stack afterlight-scrollstack','.scene');
-  await gallery.waitForFunction(()=>document.querySelector('#scroll-stack afterlight-scrollstack').index>0);
+  await gallery.goto(base+'/scroll-stack/full.html');
+  await centerGallery.armAutoplay(gallery,'afterlight-scrollstack');
+  await centerGallery(gallery,'afterlight-scrollstack','.scene');
+  await gallery.waitForFunction(()=>document.querySelector('afterlight-scrollstack').index>0);
+  const html=await gallery.request.get(base+'/index.html');
+  assert.match(await html.text(),/<afterlight-scrollstack autoplay/);
   const phone=await browser.newPage({viewport:{width:390,height:750},isMobile:true,hasTouch:true,reducedMotion:'reduce'});
   await phone.goto(base+'/scroll-stack/full.html');
   const p=phone.locator('afterlight-scrollstack');
