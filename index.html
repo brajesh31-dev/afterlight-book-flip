@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Open an original 22-page magazine in a browser-native 3D book, or read your own PDF locally.">
 <title>Afterlight / 3D Book Flip</title>
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=radar-04">
 <header class="intro wrap">
   <div><p class="kicker">Afterlight / Reading component 01</p><h1>3D Book Flip</h1><p>Turn the pages of an original 22-page field edition, or open your own PDF.</p></div>
   <a class="button solid" href="./full.html">Show Preview <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6"/></svg></a>
@@ -49,9 +49,20 @@
    <p class="copy-status" id="peel-copy-status" role="status"></p>
   </div>
  </article>
+ <article class="card hero-card" id="radar-ping" aria-labelledby="radar-title" data-radar-demo>
+  <header class="hero-head"><p class="kicker">Afterlight / Signal component 04</p><h2 id="radar-title">Radar Pulse Ping</h2><p>Two blue halos pulse from a steady center. Click the dot to replay.</p></header>
+  <div class="radar-stage"><radar-pulse-ping autoplay></radar-pulse-ping></div>
+  <div class="catalog">
+   <a class="button" href="./radar-ping/full.html">Full preview</a>
+   <a class="button" href="https://github.com/brajesh31-dev/afterlight-book-flip/tree/main/radar-ping">Source &amp; docs</a>
+   <button type="button" data-copy-radar>Copy install</button>
+   <p class="copy-status" id="radar-copy-status" role="status"></p>
+  </div>
+ </article>
 </main>
 <footer class="wrap">Afterlight · Field edition 2026 · Original artwork and browser-native motion.</footer>
 <script type="module" src="./app.mjs"></script>
 <script type="module" src="./hover-hero/demo.js"></script>
 </html>
-<script type="module" src="./peelable-card/demo.js"></script>
+<script type="module" src="./peelable-card/demo.js?v=1.0.1"></script>
+<script type="module" src="./radar-ping/demo.js"></script>
