@@ -16,3 +16,5 @@
 - [Counter API](counter/README.md)
 - [Drawing Canvas preview](https://brajesh31-dev.github.io/afterlight-book-flip/drawing-canvas/full.html)
 - [Drawing Canvas API](drawing-canvas/README.md)
+- [Folder Stack Reveal preview](https://brajesh31-dev.github.io/afterlight-book-flip/folder-stack/full.html)
+- [Folder Stack Reveal API](folder-stack/README.md)
