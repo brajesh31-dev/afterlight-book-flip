@@ -1,5 +1,12 @@
 # Changelog
 
+## Peelable Card 1.0.1 — Specimen edition
+
+- Reworked the paired stage, fine cloth texture and print typography.
+- Added original luna moth and compass jellyfish watercolor plates and photographic reveals.
+- Refined the corner lift into the exposed paper roll without changing the interaction contract.
+- Kept the 1.0.0 archive available at its original URL.
+
 ## Peelable Card — Gallery addition
 
 - Added two layered field prints with position-driven paper curl and underlying photographs.
