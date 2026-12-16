@@ -1,5 +1,10 @@
 # Changelog
 
+## ScrollStack Gallery — Gallery addition
+
+- Added a nine-photo stack with named progress marks, rolling typography, and wheel, swipe and keyboard controls.
+- Added optional sticky, scroll-past and timed playback modes, plus a standalone archive.
+
 ## Folder Stack Reveal — Gallery addition
 
 - Added paper folders with staggered image tiles and measured chip rows.
