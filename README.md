@@ -30,6 +30,7 @@
 | Counter | [Play the counter](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html) | [Counter](./counter/) |
 | Drawing Canvas | [Open the sketch pad](https://brajesh31-dev.github.io/afterlight-book-flip/drawing-canvas/full.html) | [Drawing Canvas](./drawing-canvas/) |
 | Folder Stack Reveal | [Open the folders](https://brajesh31-dev.github.io/afterlight-book-flip/folder-stack/full.html) | [Folder Stack](./folder-stack/) |
+| ScrollStack Gallery | [Explore the photo stack](https://brajesh31-dev.github.io/afterlight-book-flip/scroll-stack/full.html) | [ScrollStack](./scroll-stack/) |
 
 Hover Portfolio Hero adds an editorial project list, four photographic reveals, keyboard navigation and native vertical snap on small screens. It has a dependency-free [versioned archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-hover-hero-1.0.0.tgz) separate from the reader.
 
@@ -44,6 +45,10 @@ Counter supplies a configurable numeric animation and a [standalone archive](htt
 Drawing Canvas adds pen, eraser, shapes, local history and export, available as a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-drawing-canvas-1.0.0.tgz).
 
 Folder Stack Reveal supplies two interactive folder variants and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-folder-stack-1.0.0.tgz).
+
+ScrollStack Gallery provides scroll-driven photo stacking with a moving ribbon and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-scroll-stack-1.0.0.tgz).
+
+The [collection and package guide](docs/COLLECTION-RELEASE.md) lists standalone names, the umbrella install, and the source starter.
 
 ## Try the reader
 
