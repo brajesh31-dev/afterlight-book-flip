@@ -1,28 +1,79 @@
-# Afterlight • 3D Book Flip
+<p align="center"><img src="docs/afterlight-banner.webp" alt="Afterlight Book Flip: an original 22-page print edition on a dark reading stage" width="1200"></p>
 
-An original 22-page editorial book you can turn, drag, read by keyboard, or replace with your own local PDF. Built as a native Web Component without a framework.
+# Afterlight Book Flip
 
-[Live showcase](https://brajesh31-dev.github.io/afterlight-book-flip/) · [Full manual reader](https://brajesh31-dev.github.io/afterlight-book-flip/full.html) · [Component API](book-flip/README.md)
+> A browser-native 3D book reader with an articulated paper curl, a real spine, and an original 22-page editorial edition.
 
-## Reading sequence
+[Live showcase](https://brajesh31-dev.github.io/afterlight-book-flip/) · [Full reader](https://brajesh31-dev.github.io/afterlight-book-flip/full.html) · [Installation](docs/INSTALL.md) · [Discussions](https://github.com/brajesh31-dev/afterlight-book-flip/discussions)
 
-A right-hand cover opens into two-page spreads and ends on a left-hand back cover. The showcase moves through the edition while visible. Hover pauses the idle sequence; manual control takes over. The full preview starts at the cover and never autoplays. Phones select single-page view automatically. Reduced motion removes the curl from navigation.
+[![Pages](https://github.com/brajesh31-dev/afterlight-book-flip/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/afterlight-book-flip/actions/workflows/pages.yml) [![MIT](https://img.shields.io/badge/license-MIT-8f3c47)](LICENSE)
 
-Each moving page is made of double-sided strips with varying angles accumulated from a fixed spine. The destination page is already underneath the moving surface. A deliberate drag commits the turn; a small drag settles back without changing the page counter.
+## Contents
 
-## Open a document
+- [Try the reader](#try-the-reader)
+- [What the reader does](#what-the-reader-does)
+- [Install the component](#install-the-component)
+- [Architecture](#architecture)
+- [Local development](#local-development)
+- [Quality and project policies](#quality-and-project-policies)
 
-Select a PDF up to 24 MB and 30 pages, or up to 30 ordered JPG, PNG, WebP, AVIF, or GIF pages under 8 MB each. Files remain in the browser. The demo's locally served PDF.js worker renders PDF pages without adding a runtime dependency to the separately installable image component.
+## Try the reader
 
-## Build and verify
+| Surface | What you can do |
+| --- | --- |
+| [Compact showcase](https://brajesh31-dev.github.io/afterlight-book-flip/) | Watch the cover-to-cover sequence, take over with visible controls, or replay the edition. |
+| [Full reader](https://brajesh31-dev.github.io/afterlight-book-flip/full.html) | Start on the cover and turn pages manually. Use click, drag, touch or keyboard. |
+| Open PDF or images | Read one local PDF or an ordered image set. File contents stay in the browser. |
 
-1. Run `npm ci --ignore-scripts` and `npm run prepare:demo`.
-2. Run `npm run serve` and open `http://localhost:8080`.
-3. Run `npm test` for spread geometry and drag rules. Chromium CI covers cover opening, drag and keyboard, the back cover, a local PDF, and narrow/reduced-motion behavior.
-4. Run `python3 scripts/bind-art.py` with Pillow and Liberation fonts to regenerate the art from the original photo crops and editorial copy.
+## What the reader does
 
-The editable module is in `book-flip/`. The public Pages artifact serves a versioned package archive. The showcase is deployed via GitHub Actions, not directly from a branch.
+- **Physical reading order.** The sample opens on a right-hand front cover, forms paired spreads, and finishes on a left-hand back cover. A phone defaults to one page at a time.
+- **A page turn, not an image swap.** Eighteen double-sided strips form a moving sheet. Their angles change along a fixed spine while the destination paper is visible underneath.
+- **Drag with commit or return.** Deliberate gestures turn a page. Short gestures settle back without advancing the counter. Visible arrows, keyboard and touch offer equivalent navigation.
+- **Automatic versus manual.** The compact stage advances while in view and pauses on hover. Reader interaction takes over. The full preview never autoplays, and reduced motion avoids the curl and automatic sequence.
+- **Local document handling.** The demo accepts one PDF up to 24 MB and 30 pages, or up to 30 supported images under 8 MB each. PDF rendering is a separate adapter; the image component has no runtime dependencies.
 
-## License and support
+See [motion and timing](docs/MOTION.md) and [accessibility](docs/ACCESSIBILITY.md) for the interaction contract.
 
-Original code and artwork use MIT. PDF.js is distributed under Apache-2.0. See [notices](THIRD_PARTY_NOTICES.md), [accessibility](docs/ACCESSIBILITY.md), and [security](SECURITY.md).
+## Install the component
+
+Use the [versioned package archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-book-flip-1.0.0.tgz), or copy the dependency-free [`book-flip/`](book-flip/) folder into a module-capable site. The [install guide](docs/INSTALL.md) separates the local package, browser module and optional PDF renderer. Named registry installs are reserved for the collection release.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[Original edition or local file] --> B[Ordered page images]
+  A --> P[Local PDF rendering worker]
+  P --> B
+  B --> C[Spread and page-state engine]
+  D[Drag, arrows, keyboard or autoplay] --> C
+  C --> E[Articulated sheet rendering]
+  C --> F[Counter, page events and boundaries]
+```
+
+| Path | Responsibility |
+| --- | --- |
+| [`book-flip/`](book-flip/) | Installable renderer, element styles and pure spread/gesture engine. |
+| [`artwork/`](artwork/) | Original photo crops, editorial copy and 22 rendered sample pages. |
+| [`app.mjs`](app.mjs), [`pdf-reader.mjs`](pdf-reader.mjs) | Preview controls and local file conversion. |
+| [`test/`](test/) | Geometry checks and Chromium input, layout and PDF tests. |
+| [Pages workflow](.github/workflows/pages.yml) | Builds, verifies and deploys the public artifact from GitHub Actions. |
+
+## Local development
+
+1. Use Node.js 24 and run `npm ci --ignore-scripts`.
+2. Run `npm run prepare:demo` to stage the pinned local PDF worker.
+3. Run `npm run serve`, then open `http://localhost:8080/`.
+4. Run `npm test`; see [verification](docs/VERIFICATION.md) for browser checks and release evidence.
+
+To regenerate the sample art, use `python3 scripts/bind-art.py` with Pillow and the Liberation fonts installed. Original crops are included; no remote imagery is required to rebuild the edition.
+
+## Quality and project policies
+
+- [Architecture and integration](docs/ARCHITECTURE.md)
+- [Accessibility](docs/ACCESSIBILITY.md) and [verification](docs/VERIFICATION.md)
+- [Contributing](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), and [support](SUPPORT.md)
+- [Security reporting](SECURITY.md) and [third-party notices](THIRD_PARTY_NOTICES.md)
+
+Maintained by Brajesh Kumar. Original Afterlight code and artwork are available under the [MIT license](LICENSE). The demo uses separately licensed PDF.js resources.
