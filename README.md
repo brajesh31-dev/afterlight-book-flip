@@ -27,6 +27,7 @@
 | Peelable Card | [Peel the field prints](https://brajesh31-dev.github.io/afterlight-book-flip/peelable-card/full.html) | [Peelable Card](./peelable-card/) |
 | Radar Pulse Ping | [Play the signal](https://brajesh31-dev.github.io/afterlight-book-flip/radar-ping/full.html) | [Radar Ping](./radar-ping/) |
 | Real Time Clock | [Compare time zones](https://brajesh31-dev.github.io/afterlight-book-flip/world-clock/full.html) | [World Clock](./world-clock/) |
+| Counter | [Play the counter](https://brajesh31-dev.github.io/afterlight-book-flip/counter/full.html) | [Counter](./counter/) |
 
 Hover Portfolio Hero adds an editorial project list, four photographic reveals, keyboard navigation and native vertical snap on small screens. It has a dependency-free [versioned archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-hover-hero-1.0.0.tgz) separate from the reader.
 
@@ -35,6 +36,8 @@ Peelable Card adds physical corner curl, drag, an accessible photo reveal, and a
 Radar Pulse Ping is a blue marker with layered expanding halos, an adjustable pace, and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-radar-ping-1.0.0.tgz).
 
 Real Time Clock shows two real-time zones over an original orbital scene and supplies a [standalone clock archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-world-clock-1.0.0.tgz).
+
+Counter supplies a configurable numeric animation and a [standalone archive](https://brajesh31-dev.github.io/afterlight-book-flip/packages/afterlight-counter-1.0.0.tgz).
 
 ## Try the reader
 
