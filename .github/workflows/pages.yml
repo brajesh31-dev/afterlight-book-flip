@@ -39,12 +39,13 @@ jobs:
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/radar.cjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/world-clock.cjs
           PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/counter.cjs
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/afterlight-browser/node_modules/playwright" node test/drawing.cjs
       - name: Assemble the public exact revision
         if: github.ref == 'refs/heads/main'
         run: |
           mkdir -p site/artwork site/packages
           cp index.html full.html style.css app.mjs pdf-reader.mjs llms.txt LICENSE THIRD_PARTY_NOTICES.md site/
-          cp -r book-flip hover-hero peelable-card radar-ping world-clock counter vendor site/
+          cp -r book-flip hover-hero peelable-card radar-ping world-clock counter drawing-canvas vendor site/
           cp -r artwork/pages site/artwork/
           npm pack ./book-flip --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-afterlight-book-flip-1.0.0.tgz site/packages/afterlight-book-flip-1.0.0.tgz
@@ -59,6 +60,8 @@ jobs:
           mv site/packages/brajesh31-dev-world-clock-1.0.0.tgz site/packages/afterlight-world-clock-1.0.0.tgz
           npm pack ./counter --ignore-scripts --pack-destination site/packages
           mv site/packages/brajesh31-dev-counter-1.0.0.tgz site/packages/afterlight-counter-1.0.0.tgz
+          npm pack ./drawing-canvas --ignore-scripts --pack-destination site/packages
+          mv site/packages/brajesh31-dev-drawing-canvas-1.0.0.tgz site/packages/afterlight-drawing-canvas-1.0.0.tgz
           (cd site/packages && sha256sum *.tgz > SHA256SUMS)
           printf '%s\n' "$GITHUB_SHA" >site/revision.txt
       - uses: actions/upload-pages-artifact@v5
