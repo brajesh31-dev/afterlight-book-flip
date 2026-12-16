@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/world-clock",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lightweight real-time clock with IANA time zones, locale and 12/24-hour display.",
+  "license": "MIT",
+  "exports": {".":"./index.js","./format":"./format.js"},
+  "files": ["index.js","format.js","README.md","LICENSE"]
+}
