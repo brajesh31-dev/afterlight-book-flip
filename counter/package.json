@@ -1,0 +1,9 @@
+{
+  "name": "@brajesh31-dev/counter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Dependency-free animated numeric counter with delay, easing, and locale-aware formatting.",
+  "license": "MIT",
+  "exports": "./index.js",
+  "files": ["index.js","README.md","LICENSE"]
+}
