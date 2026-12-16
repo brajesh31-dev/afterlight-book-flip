@@ -6,3 +6,5 @@
 - [Accessibility](docs/ACCESSIBILITY.md)
 - [Hover Portfolio Hero preview](https://brajesh31-dev.github.io/afterlight-book-flip/hover-hero/full.html)
 - [Hover Portfolio Hero API](hover-hero/README.md)
+- [Peelable Card preview](https://brajesh31-dev.github.io/afterlight-book-flip/peelable-card/full.html)
+- [Peelable Card API](peelable-card/README.md)
