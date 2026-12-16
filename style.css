@@ -36,3 +36,8 @@ footer.wrap{color:var(--soft);font-size:12px;margin-top:18px;margin-bottom:40px}
 .peel-notes{padding:20px 4px 55px}
 #peelable-card .peel-stage{margin:0 14px 14px}
 @media(max-width:660px){.peel-stage{grid-template-columns:minmax(0,312px);min-height:0;gap:40px;border-radius:15px;padding:42px 29px}.peel-top .button{font-size:11px}#peelable-card .peel-stage{margin:0 7px 7px}}
+
+.radar-stage{container-type:inline-size;display:grid;place-items:center;min-height:clamp(350px,58.3vw,693px);border-radius:22px;background:#000}
+.radar-stage radar-pulse-ping{--ping-size:clamp(40px,4cqw,64px)}
+#radar-ping .radar-stage{margin:0 14px 14px}
+@media(max-width:660px){.radar-stage{border-radius:15px}#radar-ping .radar-stage{margin:0 7px 7px}}
