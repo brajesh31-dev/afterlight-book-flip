@@ -1,5 +1,10 @@
 # Changelog
 
+## Counter — Gallery addition
+
+- Added a dependency-free numeric animation with editable range, delay, duration, and easing.
+- Added autoplay, a separate interactive demo, reduced motion, and a standalone archive.
+
 ## Real Time Clock — Gallery addition
 
 - Added two live browser-native time zones over original orbital art.
