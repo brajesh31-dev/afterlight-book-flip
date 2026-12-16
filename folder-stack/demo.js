@@ -1,4 +1,8 @@
 import './index.js';
+for (const element of document.querySelectorAll('afterlight-folder')) {
+  const layer = element.shadowRoot.querySelector('link[rel=stylesheet]');
+  if (layer) layer.href = new URL('./style.css?v=afterlight-release', import.meta.url).href;
+}
 const tiles=[
  {kind:'tile',label:'Color palette',symbol:'◉',color:'#272332',ink:'#ef7c93'},
  {kind:'tile',label:'Layouts',symbol:'▥',color:'#ffd157',ink:'#171633'},
