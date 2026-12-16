@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A blue indicator with two expanding concentric pulses. Play or pause the loop and adjust its pace.">
+<title>Radar Pulse Ping | Afterlight</title>
+<link rel="stylesheet" href="../style.css?v=radar-04">
+<header class="peel-top wrap"><div><p class="kicker">Afterlight / Signal component 04</p><h1>Radar Pulse Ping</h1></div><a class="button" href="../index.html#radar-ping">Back to showcase</a></header>
+<main class="wrap" data-radar-demo>
+  <div class="radar-stage"><radar-pulse-ping autoplay></radar-pulse-ping></div>
+  <div class="catalog">
+    <button type="button" data-radar-toggle aria-pressed="true">Pause loop</button>
+    <label>Pace <select data-radar-rate><option value="2200">Slow</option><option value="1600" selected>Reference style</option><option value="930">Fast</option></select></label>
+    <p class="status">Click the dot to replay. With reduced motion, the blue marker stays still.</p>
+  </div>
+</main>
+<script type="module" src="./demo.js"></script>
+</html>
