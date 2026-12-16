@@ -1,6 +1,6 @@
 {
   "name": "@brajesh31-dev/peelable-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A dependency-free interactive paper print with realistic curl and photo reveal.",
   "license": "MIT",
