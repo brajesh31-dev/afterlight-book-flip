@@ -1,4 +1,8 @@
 import './index.js';
+for (const element of document.querySelectorAll('afterlight-scrollstack')) {
+  const layer = element.shadowRoot.querySelector('link[rel=stylesheet]');
+  if (layer) layer.href = new URL('./style.css?v=afterlight-release', import.meta.url).href;
+}
 const images=[
  ['summit','Moonlit peaks beneath a dark blue night sky'],
  ['portrait','Studio portrait against a warm orange backdrop'],
