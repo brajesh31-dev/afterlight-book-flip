@@ -1,0 +1,3426 @@
+[
+  {
+    "name": "@brajesh31-dev/accession-label-composer",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "accession-label-composer-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/accession-label-composer-v1.0.0/brajesh31-dev-accession-label-composer-1.0.0.tgz",
+    "sha256": "00626022d88ad26f3b8c3d6c6bca814e53c797e82df272f682332a652a7c1422"
+  },
+  {
+    "name": "@brajesh31-dev/accession-timeline",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "accession-timeline-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/accession-timeline-v1.0.0/brajesh31-dev-accession-timeline-1.0.0.tgz",
+    "sha256": "1a669561b88af663629172d0a0159b9722a8607a372d55425ccf195df2564507"
+  },
+  {
+    "name": "@brajesh31-dev/afterlight",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-afterlight-1.0.0.tgz",
+    "sha256": "c0769a18ddbdfb2bd3839e1df5641231a0496cdca95122cd7f470cd94eec7f28"
+  },
+  {
+    "name": "@brajesh31-dev/amber-causeway-ui",
+    "version": "1.0.0",
+    "repo": "amber-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/amber-causeway-ui/releases/download/v1.0.0/brajesh31-dev-amber-causeway-ui-1.0.0.tgz",
+    "sha256": "c914441462110fb3900a7434843590406f4af1c0ce89d4de89e47cb4a4f907bd"
+  },
+  {
+    "name": "@brajesh31-dev/amber-causeway-ui-light-budget",
+    "version": "1.0.0",
+    "repo": "amber-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/amber-causeway-ui/releases/download/v1.0.0/brajesh31-dev-amber-causeway-ui-light-budget-1.0.0.tgz",
+    "sha256": "06e9510c377aca67aa6262b17170e426c986148b3089b7f8ddad72645c206dd6"
+  },
+  {
+    "name": "@brajesh31-dev/amber-causeway-ui-pulse-window",
+    "version": "1.0.0",
+    "repo": "amber-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/amber-causeway-ui/releases/download/v1.0.0/brajesh31-dev-amber-causeway-ui-pulse-window-1.0.0.tgz",
+    "sha256": "941f8a32db75d1022c2a74d4117197ae95958d634dbce1e7beeb58095c103ae8"
+  },
+  {
+    "name": "@brajesh31-dev/amber-causeway-ui-route-plates",
+    "version": "1.0.0",
+    "repo": "amber-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/amber-causeway-ui/releases/download/v1.0.0/brajesh31-dev-amber-causeway-ui-route-plates-1.0.0.tgz",
+    "sha256": "5685b1df49534c9c7c15fd714fc15a2f205e7a2df5166d7522d97cb95acfdcb9"
+  },
+  {
+    "name": "@brajesh31-dev/aperture-compare",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "aperture-compare-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/aperture-compare-v1.0.0/brajesh31-dev-aperture-compare-1.0.0.tgz",
+    "sha256": "4c1d5511ffa572e6553b25b03dae4a12e5ee3e0e887839f4a19e6ccc4f0017da"
+  },
+  {
+    "name": "@brajesh31-dev/arc-carousel-gallery",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-arc-carousel-gallery-1.0.0.tgz",
+    "sha256": "c7e5d202ec355832b70dc49430c6d45d80db70405696201a36cf80839cd7941f"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-arc-flow-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-arc-flow-carousel-1.1.0.tgz",
+    "sha256": "db581c4c2f179654e6a9ba40b17b76e1ea5ef2a6295df60491779cbdd15da105"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-coverflow-slideshow",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-coverflow-slideshow-1.1.0.tgz",
+    "sha256": "673e5e97742e880474806b608ee7fd7837d508e38a52865107a103a5c789504c"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-flowing-gallery",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-flowing-gallery-1.1.0.tgz",
+    "sha256": "cc257d59622e525ce7c417c0d5fc00a0484c6414277c0b45303616a99991f44b"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-focus-slideshow",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-focus-slideshow-1.1.0.tgz",
+    "sha256": "bf747650ddc25de65ffe129e5c50cd0ed5625d78c9027c057044cf6884fc5c25"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-folio-slider",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-folio-slider-1.1.0.tgz",
+    "sha256": "a3512601d0d0042a1148410778fb702febafccb3dcdf33d8d7c11209d6c5dcf8"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-gallery",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-gallery-1.1.0.tgz",
+    "sha256": "62dcf3f07b1018143a57ee8dc3e4f371b685f26152cb8eae077d2beb81eb7b00"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-glass-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-glass-carousel-1.1.0.tgz",
+    "sha256": "75724a4b23ebd4d7c33132726e04430283710313184abacee824d01e6cb907f8"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-image-corridor",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-image-corridor-1.1.0.tgz",
+    "sha256": "34e904df9f6d088440b18cfed8fb5578d6ffa747fcdde80d8d8b6a391b241470"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-liquid-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-liquid-carousel-1.1.0.tgz",
+    "sha256": "144bdf5812a53c78ca888c4961d95d4076cfffa086604c9562d6f6109d439174"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-lumina-parallax",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-lumina-parallax-1.1.0.tgz",
+    "sha256": "3e706a96e5ccd460dedd22e0031edf20fb6e0b3376ad866bc203b10dc51a8553"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-media-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-media-carousel-1.1.0.tgz",
+    "sha256": "7bc45edb995d642b5d4f17dda296c2202fb655e389d53a4c835cd8f5bb91aa96"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-motion-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-motion-carousel-1.1.0.tgz",
+    "sha256": "f483186b327d16cc1566b8cd40c57028ad2b08ba8fa2fffd75d930aa29b77fb2"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-orbit-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-orbit-carousel-1.1.0.tgz",
+    "sha256": "ef236f63d2e63b780a9e34b1d235eb133a5798309408b7241dd5555416cae5ee"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-orbit-gallery",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-orbit-gallery-1.1.0.tgz",
+    "sha256": "b358c8ec3339cde1648305f8b761f4ff2027a360f2da0773a25959023b89ca68"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-scale-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-scale-carousel-1.1.0.tgz",
+    "sha256": "bdf96698f4756ba28254bca988e460f42a5a8c87fe1ec08be724439857c4b4f1"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-slider-studio",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-slider-studio-1.1.0.tgz",
+    "sha256": "5a711097023d0f6613037bbe1cc3949742692cd2239e9f60a53645a62a40feb1"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-stack-flow-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-stack-flow-carousel-1.1.0.tgz",
+    "sha256": "7781c1a49c38bdd5d8a7e32194551fc5f31125629ac918cc5422731f6210c480"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-stamp-scrapbook",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-stamp-scrapbook-1.1.0.tgz",
+    "sha256": "c9fa90b305eb138b02cff4a07577f8190d9ad22ee872259435a14a96585c81ce"
+  },
+  {
+    "name": "@brajesh31-dev/arcflow-waveflow-carousel",
+    "version": "1.1.0",
+    "repo": "arcflow-media-gallery",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/arcflow-media-gallery/releases/download/v1.1.0/brajesh31-dev-arcflow-waveflow-carousel-1.1.0.tgz",
+    "sha256": "c6fd886a583816ce671b2fe43aa9cee64fc3859a0c13a36a444f3ee4bfeb1d3f"
+  },
+  {
+    "name": "@brajesh31-dev/archive-drawer-list",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "archive-drawer-list-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/archive-drawer-list-v1.0.0/brajesh31-dev-archive-drawer-list-1.0.0.tgz",
+    "sha256": "9803372a1312a25b598c01ab0862b4723b403c9b382b0f6efd3a4a396108521d"
+  },
+  {
+    "name": "@brajesh31-dev/archive-selection-basket",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "archive-selection-basket-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/archive-selection-basket-v1.0.0/brajesh31-dev-archive-selection-basket-1.0.0.tgz",
+    "sha256": "b07195dbdbd553a2e8dc4a3a15ab9c1a41488274e75cc101f1aed3a26136e6dc"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-1.0.0.tgz",
+    "sha256": "787abbfcb28997e1bc45f7104948d70f3b5d0de63153aab1a4c01dd61879ab13"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-braid-routing",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-braid-routing-1.0.0.tgz",
+    "sha256": "b160317c21f07367b2bf2e8066aa11182ecb599e8eb0be1b708741b24970f1cd"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-edge-turn",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-edge-turn-1.0.0.tgz",
+    "sha256": "de5aea53796e651d18227c13a8b5f9888ca5aba94d89d4d62a234c6c8b87419e"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-frame-lock",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-frame-lock-1.0.0.tgz",
+    "sha256": "878357fcaf0dc4f495c28fa0e0352d60f32783a6b251599c9e567f011d2261f8"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-lacquer-cure",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-lacquer-cure-1.0.0.tgz",
+    "sha256": "ad2977e3ba94763616e370e142843d0e306f7dc0703e2117ef549acd2ef5d7f7"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-reed-beat",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-reed-beat-1.0.0.tgz",
+    "sha256": "b47dba6250c3d428cc40bce83faf39ddd8a1a331390285b0616206df527e0e46"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-shuttle-pass",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-shuttle-pass-1.0.0.tgz",
+    "sha256": "df76854d0c4bdb1897405db22748a816a08e88d9a5fd137981b5387fa730ea9c"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-strand-bundle",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-strand-bundle-1.0.0.tgz",
+    "sha256": "d5f9b31aca28540fe59bd3f4d2912112522b1071ec5355207f90c351c4e84c63"
+  },
+  {
+    "name": "@brajesh31-dev/bamboo-weave-ui-warp-tension",
+    "version": "1.0.0",
+    "repo": "bamboo-weave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/bamboo-weave-ui/releases/download/v1.0.0/brajesh31-dev-bamboo-weave-ui-warp-tension-1.0.0.tgz",
+    "sha256": "87391d9585c9a315bde06a0aa5e1cc4878a266125a0d9abd7712f511441848e5"
+  },
+  {
+    "name": "@brajesh31-dev/basalt-dispatch-ui",
+    "version": "1.0.0",
+    "repo": "basalt-dispatch-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui/releases/download/v1.0.0/brajesh31-dev-basalt-dispatch-ui-1.0.0.tgz",
+    "sha256": "8a6a9f5b9d976f106fb8ee0d1b9cfb4f5be8b022d0e11e6785423117ec7e0737"
+  },
+  {
+    "name": "@brajesh31-dev/basalt-dispatch-ui-batch-divider",
+    "version": "1.0.0",
+    "repo": "basalt-dispatch-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui/releases/download/v1.0.0/brajesh31-dev-basalt-dispatch-ui-batch-divider-1.0.0.tgz",
+    "sha256": "2fa9b26d791ada6f794276cf4d2f3c6bd50ac60397c109c8dafd14d078266d25"
+  },
+  {
+    "name": "@brajesh31-dev/basalt-dispatch-ui-code-check",
+    "version": "1.0.0",
+    "repo": "basalt-dispatch-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui/releases/download/v1.0.0/brajesh31-dev-basalt-dispatch-ui-code-check-1.0.0.tgz",
+    "sha256": "5681f5ad0a418b4852af88fbf2f2d72a74efa34f2abcc916b5321174c2cbf1de"
+  },
+  {
+    "name": "@brajesh31-dev/basalt-dispatch-ui-dispatch-routes",
+    "version": "1.0.0",
+    "repo": "basalt-dispatch-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/basalt-dispatch-ui/releases/download/v1.0.0/brajesh31-dev-basalt-dispatch-ui-dispatch-routes-1.0.0.tgz",
+    "sha256": "2b5fb31d16f838a4213a3406e987480b09d452e5d79629eedc4d9a24d97d494c"
+  },
+  {
+    "name": "@brajesh31-dev/booklet-imposition",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "booklet-imposition-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/booklet-imposition-v1.0.0/brajesh31-dev-booklet-imposition-1.0.0.tgz",
+    "sha256": "0e7f8c80333ef3e0c3614d96edc611eb1e2ec8193e3aece36b0fd442b897a0a8"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-1.0.0.tgz",
+    "sha256": "12ce36925822829c4bbff8c52ff018887496fad9640aa7bb8301fa6c5f9bf390"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-batch-gauge",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-batch-gauge-1.0.0.tgz",
+    "sha256": "339312926c79f097916c55ca2d909d1aa6f75fc5f36fad58e786219d88b00eff"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-comparator",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-comparator-1.0.0.tgz",
+    "sha256": "be0f06f82853d34c5a6f8e2ac52108e5540b38da5f7dff1ded29288a232845c1"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-conversion",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-conversion-1.0.0.tgz",
+    "sha256": "4fe1127311813432102295d6e4a28c705ea4d48f79e832194d111f487d4a5a8e"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-pattern-spacing",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-pattern-spacing-1.0.0.tgz",
+    "sha256": "41a5d956c440ba7c9a8bb1dd853cf73b12857b9b2741bfabf202ac6e13d83fa0"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-pin-gauge",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-pin-gauge-1.0.0.tgz",
+    "sha256": "4b21997c05108b5bff54e1273487540d7773108a682dcdc7e7a81c9c26ea7357"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-register",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-register-1.0.0.tgz",
+    "sha256": "647fecb053286050f72e0bb74315bdd2b66c0026fb6de6aca554229587b48574"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-repeatability",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-repeatability-1.0.0.tgz",
+    "sha256": "6b101a246b90709e66e0ddef1a08c0055eddd4bcb7ddfa717b8ca6636b03a0f6"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-shim-stack",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-shim-stack-1.0.0.tgz",
+    "sha256": "c1b9236e88bf04ca0760e123e8497b281ab88ba6c5c45bfe9707459a47676831"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-stack-limits",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-stack-limits-1.0.0.tgz",
+    "sha256": "cf68b8388ce0d03169fc3b686a8bc8231d520ddb494a64f45ba9602621690d2e"
+  },
+  {
+    "name": "@brajesh31-dev/caliper-study-ui-zero-correction",
+    "version": "1.0.0",
+    "repo": "caliper-study-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/caliper-study-ui/releases/download/v1.0.0/brajesh31-dev-caliper-study-ui-zero-correction-1.0.0.tgz",
+    "sha256": "8afd8ab05e1265278b0d1d8fc4a4a27674170b6971f8cb3349713b96bfcf10fe"
+  },
+  {
+    "name": "@brajesh31-dev/caption-fit-gauge",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "caption-fit-gauge-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/caption-fit-gauge-v1.0.0/brajesh31-dev-caption-fit-gauge-1.0.0.tgz",
+    "sha256": "a9aedb99a63027aeec5b0476dab70d7d7c14aa4418c0b4e7aa5aa1664cee1088"
+  },
+  {
+    "name": "@brajesh31-dev/carbon-duplex",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-carbon-duplex-1.0.0.tgz",
+    "sha256": "a99baee35793edb1617c7c7d2d447be0e543256a05450e6ad1c28155a44885ad"
+  },
+  {
+    "name": "@brajesh31-dev/celadon-detent-ui",
+    "version": "1.0.0",
+    "repo": "celadon-detent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/celadon-detent-ui/releases/download/v1.0.0/brajesh31-dev-celadon-detent-ui-1.0.0.tgz",
+    "sha256": "944cb772649a76d19f01120318bd8b1a4b27a4fef0073ddce479fdfb4a3b6277"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-1.0.0.tgz",
+    "sha256": "65430c15e3ceecd3ce0ec9d1e8524bcbea148cfd01721ab04ad5a6d63aec9854"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-arrival-repeater",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-arrival-repeater-1.0.0.tgz",
+    "sha256": "55c78f454451e973a9f3a99b8a08fff23eb37adc94ccee688e47cca0055ce395"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-brake-dial",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-brake-dial-1.0.0.tgz",
+    "sha256": "bc459b1183d54d25ce548cf3897a053aa1683ac6a90b19ea3060bdb303ab5aaa"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-door-cycle",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-door-cycle-1.0.0.tgz",
+    "sha256": "68b3295986b53f08e793d3499753caf7d85c6ad400b7d7524ceb3cf5e2c4f835"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-platform-selector",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-platform-selector-1.0.0.tgz",
+    "sha256": "fc178070fbd2019021e6ddc1e43d7690ad1eeea1bd547f07d94d114b8eddfa31"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-route-diverter",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-route-diverter-1.0.0.tgz",
+    "sha256": "543bff8b2d24a0aebe6db3479d1787b0d186e5eb501a4789b9fd7664c025b8d1"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-signal-interlock",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-signal-interlock-1.0.0.tgz",
+    "sha256": "a819d0cd113b18db1d337c53e1ae1a523fad4906be918ea0b65b70f09de066a3"
+  },
+  {
+    "name": "@brajesh31-dev/chromaforge-transit-ui-traction-meter",
+    "version": "1.0.0",
+    "repo": "chromaforge-transit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/releases/download/v1.0.0/brajesh31-dev-chromaforge-transit-ui-traction-meter-1.0.0.tgz",
+    "sha256": "1893331c36b12fe2d3d7d8b66ff3068cbfbfdd271e11815f553bc253ce50998d"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-1.0.0.tgz",
+    "sha256": "e68361d6142fb781d3792c45357f076b5a0f683bc8b86281b6cc88727c54e038"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui-lantern",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-lantern-1.0.0.tgz",
+    "sha256": "994be8169ecf3db596d855ef4252f452433ec3efb42a3e2ffc76182d4c1a1d16"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui-matte-wipe",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-matte-wipe-1.0.0.tgz",
+    "sha256": "bf8aa6020a59408ebbaf581946ab37efbaf3bb66a2537e61998d93e98159ee37"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui-registration",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-registration-1.0.0.tgz",
+    "sha256": "1d6d7d9d6e24731c0cb4f8e1089b696cca5b4c69fac326b17e2ee2aefbbbcff2"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui-shutter",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-shutter-1.0.0.tgz",
+    "sha256": "eeaef45f0356e3604be1befc5188c4c2066bd4f0ef25891c288289540ba906f9"
+  },
+  {
+    "name": "@brajesh31-dev/cinderfolio-ui-storyboard",
+    "version": "1.0.0",
+    "repo": "cinderfolio-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinderfolio-ui/releases/download/v1.0.0/brajesh31-dev-cinderfolio-ui-storyboard-1.0.0.tgz",
+    "sha256": "4fb43b78aeaa614f5a792c4111d23be79294ce34d9d91060be80f6a8d20ba5a7"
+  },
+  {
+    "name": "@brajesh31-dev/cinnabar-inlay-ui",
+    "version": "1.0.0",
+    "repo": "cinnabar-inlay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui/releases/download/v1.0.0/brajesh31-dev-cinnabar-inlay-ui-1.0.0.tgz",
+    "sha256": "88c586f6a1c735b8ca37d4b7c5a06055ab96f9bfd37afe49ec248bb279cbb22e"
+  },
+  {
+    "name": "@brajesh31-dev/cinnabar-inlay-ui-pearl-fold",
+    "version": "1.0.0",
+    "repo": "cinnabar-inlay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui/releases/download/v1.0.0/brajesh31-dev-cinnabar-inlay-ui-pearl-fold-1.0.0.tgz",
+    "sha256": "a8e591c58d3601f916488559508ca4a4d91c9f805b5792904bdb1cff9ae097bc"
+  },
+  {
+    "name": "@brajesh31-dev/cinnabar-inlay-ui-seal-selector",
+    "version": "1.0.0",
+    "repo": "cinnabar-inlay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui/releases/download/v1.0.0/brajesh31-dev-cinnabar-inlay-ui-seal-selector-1.0.0.tgz",
+    "sha256": "552fe899c61d83a296f2448fc5a23c6c37963143514ba7086fe71edf9e2d3162"
+  },
+  {
+    "name": "@brajesh31-dev/cinnabar-inlay-ui-tea-timer",
+    "version": "1.0.0",
+    "repo": "cinnabar-inlay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/cinnabar-inlay-ui/releases/download/v1.0.0/brajesh31-dev-cinnabar-inlay-ui-tea-timer-1.0.0.tgz",
+    "sha256": "eb477cef8e1df32c6eec283fddf910b476f3387929c9d1f31582cb85ba06f22d"
+  },
+  {
+    "name": "@brajesh31-dev/citation-slip",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "citation-slip-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/citation-slip-v1.0.0/brajesh31-dev-citation-slip-1.0.0.tgz",
+    "sha256": "d7b9f161142bb4cf9cdc45dc798ed9a783996ee789f4e12ba2406a550ee9d431"
+  },
+  {
+    "name": "@brajesh31-dev/cms-editorial-video",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-cms-editorial-video-1.0.0.tgz",
+    "sha256": "13b71b93a8197119930acb93bd43a552e81f5fe08f6234ac1ed79c7995fef5ca"
+  },
+  {
+    "name": "@brajesh31-dev/collection-bookmark-tray",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "collection-bookmark-tray-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/collection-bookmark-tray-v1.0.0/brajesh31-dev-collection-bookmark-tray-1.0.0.tgz",
+    "sha256": "720ff27a044b4ff5aede69c0d82c89106e2b90caf9fb97e727cdb1481889f809"
+  },
+  {
+    "name": "@brajesh31-dev/compact-dropdown-nav",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-compact-dropdown-nav-1.0.0.tgz",
+    "sha256": "68310bdf9ab2b0e2a8aa388b06c471f319cae0ef1a391dfc96bcf58ee473f192"
+  },
+  {
+    "name": "@brajesh31-dev/condition-map",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "condition-map-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/condition-map-v1.0.0/brajesh31-dev-condition-map-1.0.0.tgz",
+    "sha256": "e758843da4ad89b7110929598e011024158f9c5f91db786f3e53382496cb2fb7"
+  },
+  {
+    "name": "@brajesh31-dev/contact-grid",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-contact-grid-1.0.0.tgz",
+    "sha256": "3b3887c47366f6f2c5291ced6f1f748c78543fff50717891cd33ba74630f681e"
+  },
+  {
+    "name": "@brajesh31-dev/contact-sheet-sorter",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "contact-sheet-sorter-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/contact-sheet-sorter-v1.0.0/brajesh31-dev-contact-sheet-sorter-1.0.0.tgz",
+    "sha256": "cba7c8549ae532d84ddf912982668839bc27d263299d76b5455eb06fd65ea548"
+  },
+  {
+    "name": "@brajesh31-dev/core-orbit",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-core-orbit-1.0.0.tgz",
+    "sha256": "02b33a1689cda3e4c337dc269dc84218f87d5bb4ebd095f7a743dbe45463c474"
+  },
+  {
+    "name": "@brajesh31-dev/counter",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-counter-1.0.0.tgz",
+    "sha256": "2fc3c276daf46974892a498fd127ec6045987ecd3efc9b9f6d3834bc726c17dd"
+  },
+  {
+    "name": "@brajesh31-dev/crate-layout",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "crate-layout-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/crate-layout-v1.0.0/brajesh31-dev-crate-layout-1.0.0.tgz",
+    "sha256": "90b53a3e1deef1ab5226e03556ce4183a2d123073db3d825142f993b4337d67e"
+  },
+  {
+    "name": "@brajesh31-dev/crop-frame",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "crop-frame-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/crop-frame-v1.0.0/brajesh31-dev-crop-frame-1.0.0.tgz",
+    "sha256": "5e4614a303070413ed559935931da24e76d1ca92e14606607e9f0bc029ddbe71"
+  },
+  {
+    "name": "@brajesh31-dev/curved-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-curved-carousel-1.0.0.tgz",
+    "sha256": "21bba7dc5de0b90fb1341777142e0191aa562eee7904226634e96cbe8611e4ce"
+  },
+  {
+    "name": "@brajesh31-dev/custody-trail",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "custody-trail-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/custody-trail-v1.0.0/brajesh31-dev-custody-trail-1.0.0.tgz",
+    "sha256": "c6971862b65d5d55c4b9861bba3f410be27ee6f26a6022ccec5c1f3de1aa2ea2"
+  },
+  {
+    "name": "@brajesh31-dev/display-fit-gauge",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "display-fit-gauge-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/display-fit-gauge-v1.0.0/brajesh31-dev-display-fit-gauge-1.0.0.tgz",
+    "sha256": "b2fce3b5f08d5c2c5ec3d08e8a2b38dd6d2f15695564b4b693f3b6da07ce055c"
+  },
+  {
+    "name": "@brajesh31-dev/drawing-canvas",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-drawing-canvas-1.0.0.tgz",
+    "sha256": "169ac0400f38aba17c40fa95582454e8a9e07390126000a9b7f5a37a955a8005"
+  },
+  {
+    "name": "@brajesh31-dev/drift-atlas",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-drift-atlas-1.0.0.tgz",
+    "sha256": "599f16be59f8fd6612f63062208fa6f2982de9cd638a85538bfe36a8799a0bcf"
+  },
+  {
+    "name": "@brajesh31-dev/edition-proof",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "edition-proof-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/edition-proof-v1.0.0/brajesh31-dev-edition-proof-1.0.0.tgz",
+    "sha256": "dc6e98d4a1df3db514bf26e683e404acb2783c8773b38721849e2da7a033940e"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-1.0.0.tgz",
+    "sha256": "62a235c6a46980c4dd7523308db1e8a6f1c0e8dc985c9d4b1686ecc76bc5b71f"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-bloom-glint",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-bloom-glint-1.0.0.tgz",
+    "sha256": "70fc466b502b99384f73c09db93b4cc8e05ddfe3cd18655f56cd189273548bd4"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-cool-halo",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-cool-halo-1.0.0.tgz",
+    "sha256": "f604b3b4e8fd3c277748fb90536a54946baefeaa8d9769c613ed8b654688a209"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-furnace-aperture",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-furnace-aperture-1.0.0.tgz",
+    "sha256": "a45039e564f6b565965f4182ade3082142c9c356393caf24ee06b40d7f5a0fbc"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-glass-clarity-1.0.0.tgz",
+    "sha256": "6589e58cd9b86666487ff646a25a10bf6b8d633a5e25e5c9b9a51de96b1c3e3b"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-sector-gauge-1.0.0.tgz",
+    "sha256": "d11cc73b5e270af49f27db3c555aa27a59f4997ddb4ddcd6788a9a87fa371837"
+  },
+  {
+    "name": "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+    "version": "1.0.0",
+    "repo": "enamel-orbit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-wire-loop-1.0.0.tgz",
+    "sha256": "1656178fe132d3e0e3cbdcd309fe424e8a0ab3460b35893947b543414ac3f063"
+  },
+  {
+    "name": "@brajesh31-dev/exhibit-filter",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "exhibit-filter-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/exhibit-filter-v1.0.0/brajesh31-dev-exhibit-filter-1.0.0.tgz",
+    "sha256": "01335e546a0d56e1c5d98cd8d062969d739021cb14087bddf424ed0078ad247c"
+  },
+  {
+    "name": "@brajesh31-dev/exhibition-sequence",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "exhibition-sequence-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/exhibition-sequence-v1.0.0/brajesh31-dev-exhibition-sequence-1.0.0.tgz",
+    "sha256": "3d805c93d1e0cd9586539129f552de93a7c0ca75e37dac94756c6e7372e68455"
+  },
+  {
+    "name": "@brajesh31-dev/expand-image-cards",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-expand-image-cards-1.0.0.tgz",
+    "sha256": "29602aec16768271a764557e31f4d0075272a17ef8cea85772be1e5b6b0db7a2"
+  },
+  {
+    "name": "@brajesh31-dev/exposure-ledger",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "exposure-ledger-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/exposure-ledger-v1.0.0/brajesh31-dev-exposure-ledger-1.0.0.tgz",
+    "sha256": "6fd4e7148310e595f0a161fa030cd3b950c9cc20393138220d51a10658fd4890"
+  },
+  {
+    "name": "@brajesh31-dev/feldspar-lab-ui",
+    "version": "1.0.0",
+    "repo": "feldspar-lab-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/feldspar-lab-ui/releases/download/v1.0.0/brajesh31-dev-feldspar-lab-ui-1.0.0.tgz",
+    "sha256": "42b6362a88cdfd5051293b474053b8eed4fd6c38cea822f3ab849dde9fc4d787"
+  },
+  {
+    "name": "@brajesh31-dev/feldspar-lab-ui-mass-ledger",
+    "version": "1.0.0",
+    "repo": "feldspar-lab-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/feldspar-lab-ui/releases/download/v1.0.0/brajesh31-dev-feldspar-lab-ui-mass-ledger-1.0.0.tgz",
+    "sha256": "3bbfe8100f7d551f6b439e9c0c4fb42cec62e60e4e5224ca1ef24f65725b521b"
+  },
+  {
+    "name": "@brajesh31-dev/feldspar-lab-ui-sample-catalogue",
+    "version": "1.0.0",
+    "repo": "feldspar-lab-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/feldspar-lab-ui/releases/download/v1.0.0/brajesh31-dev-feldspar-lab-ui-sample-catalogue-1.0.0.tgz",
+    "sha256": "9bcf392d5b49e0a96e9bf8c4ed52c8490061dcef0a0dc6f766499ae12175ca7c"
+  },
+  {
+    "name": "@brajesh31-dev/feldspar-lab-ui-strata-section",
+    "version": "1.0.0",
+    "repo": "feldspar-lab-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/feldspar-lab-ui/releases/download/v1.0.0/brajesh31-dev-feldspar-lab-ui-strata-section-1.0.0.tgz",
+    "sha256": "0e9468c0669584e5ec53f97421ee58fc6c5bf597e4c911eb6552bd89451a384c"
+  },
+  {
+    "name": "@brajesh31-dev/fiber-bend",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-fiber-bend-1.0.0.tgz",
+    "sha256": "a6567df369f4e7762e42c07e38d2135208349780bbf5a995859a6d3bebf47661"
+  },
+  {
+    "name": "@brajesh31-dev/finding-aid-search",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "finding-aid-search-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/finding-aid-search-v1.0.0/brajesh31-dev-finding-aid-search-1.0.0.tgz",
+    "sha256": "0ad922c7c53b8c8b3dc5a04065df96fa90d3bdd9a47b1f15c59fee0c39963b8e"
+  },
+  {
+    "name": "@brajesh31-dev/flowstack-gallery",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-flowstack-gallery-1.0.0.tgz",
+    "sha256": "8ecdf0ddf3233c04c9622ec04c109307520be9f4e527dd094c55ef06c2dfc0f0"
+  },
+  {
+    "name": "@brajesh31-dev/folder-index-rail",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "folder-index-rail-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/folder-index-rail-v1.0.0/brajesh31-dev-folder-index-rail-1.0.0.tgz",
+    "sha256": "61210be85f826fe5ddd92d37c12bfbb0089ab3f12e12d63e57a84bd705751dfb"
+  },
+  {
+    "name": "@brajesh31-dev/folder-stack",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-folder-stack-1.0.0.tgz",
+    "sha256": "c684225ca078c4b6e1803ba35dc4384d1eb484802d8677994aa06795327a5748"
+  },
+  {
+    "name": "@brajesh31-dev/foldout-stack",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-foldout-stack-1.0.0.tgz",
+    "sha256": "f1979682824cf4d82e9d16bc5235816b8c37f11d9e9449361196daad0bd65c94"
+  },
+  {
+    "name": "@brajesh31-dev/foldwater-ui-ferrule-wind",
+    "version": "1.0.0",
+    "repo": "foldwater-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foldwater-ui/releases/download/v1.0.0/brajesh31-dev-foldwater-ui-ferrule-wind-1.0.0.tgz",
+    "sha256": "9aa2b72017850f4f818c2803df213d6962dc98e21b9ea3f32d3627499d8d9ed9"
+  },
+  {
+    "name": "@brajesh31-dev/foldwater-ui-glaze-selector",
+    "version": "1.0.0",
+    "repo": "foldwater-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foldwater-ui/releases/download/v1.0.0/brajesh31-dev-foldwater-ui-glaze-selector-1.0.0.tgz",
+    "sha256": "7eb9ae8f3c62bb10b25f706d439cc320bff030fe882e8979465bf2dc1262225e"
+  },
+  {
+    "name": "@brajesh31-dev/foldwater-ui-size-bath",
+    "version": "1.0.0",
+    "repo": "foldwater-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foldwater-ui/releases/download/v1.0.0/brajesh31-dev-foldwater-ui-size-bath-1.0.0.tgz",
+    "sha256": "b666ba7574231990b19397291f0561a30dc68c68f8cc906eb5763aeb8432bc90"
+  },
+  {
+    "name": "@brajesh31-dev/folio-balance",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-folio-balance-1.0.0.tgz",
+    "sha256": "38c9e92327fa1235781fee2e88ce7aee0fdf525d58dc6fbf6fbf2cbd4643248e"
+  },
+  {
+    "name": "@brajesh31-dev/folio-markup-pins",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "folio-markup-pins-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/folio-markup-pins-v1.0.0/brajesh31-dev-folio-markup-pins-1.0.0.tgz",
+    "sha256": "2fa305ff9ad703ed0552277c6cf9f6b11fdaacb51ac4e79eb92123edc111b23e"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-1.0.0.tgz",
+    "sha256": "a17cbb359b17902f7d8eb140e0581057b93621e99c3300a0f3fff99649654a98"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-band",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-band-1.0.0.tgz",
+    "sha256": "7b54152b81d3087981d711f99c8b161618e0f5f556fe1d4fdaa640170bf2aef4"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-clock",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-clock-1.0.0.tgz",
+    "sha256": "c716b116bb1bc65d9b005343180d9a9cb146438ca4f450bfa10b2116e4dbf658"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-dial",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-dial-1.0.0.tgz",
+    "sha256": "809c981c990584ca8cfeb6207aef4e500e950bdf935c71f2fdf5501d74e6c435"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-flap",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-flap-1.0.0.tgz",
+    "sha256": "5cb740bc84f5a020a80212417bdac1f74bb3d57810eb403cdb267e2ca06d248a"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-marker",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-marker-1.0.0.tgz",
+    "sha256": "470fd882e086986cbbb37ee4273fb1cfce4145ee55a06dab042e04651e0c1476"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-tally",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-tally-1.0.0.tgz",
+    "sha256": "414036aab8f20ccde071f733e1869f997937b03f67a5166f41fc2c3d0447d6e3"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-trim",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-trim-1.0.0.tgz",
+    "sha256": "394b808afcb57a3c0edd8c4d6aeb0edddd783112c090c0a54143f608ffd06a79"
+  },
+  {
+    "name": "@brajesh31-dev/frost-signal-ui-window",
+    "version": "1.0.0",
+    "repo": "frost-signal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/frost-signal-ui/releases/download/v1.0.0/brajesh31-dev-frost-signal-ui-window-1.0.0.tgz",
+    "sha256": "a37ff09226de6b78a1438331aeda082835305948bd87f623da2690f262456b50"
+  },
+  {
+    "name": "@brajesh31-dev/garnet-console-ui",
+    "version": "1.0.0",
+    "repo": "garnet-console-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/garnet-console-ui/releases/download/v1.0.0/brajesh31-dev-garnet-console-ui-1.0.0.tgz",
+    "sha256": "ba860c2fd9dc8e082058a3e90c8b3d437a76ac20381c640e51dc8aaf463ad37f"
+  },
+  {
+    "name": "@brajesh31-dev/garnet-console-ui-azimuth-offset",
+    "version": "1.0.0",
+    "repo": "garnet-console-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/garnet-console-ui/releases/download/v1.0.0/brajesh31-dev-garnet-console-ui-azimuth-offset-1.0.0.tgz",
+    "sha256": "0e5f7ea258657ed1e758637acaffb1cce9429b8be0934ce364e0f233721bfd53"
+  },
+  {
+    "name": "@brajesh31-dev/garnet-console-ui-exposure-ledger",
+    "version": "1.0.0",
+    "repo": "garnet-console-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/garnet-console-ui/releases/download/v1.0.0/brajesh31-dev-garnet-console-ui-exposure-ledger-1.0.0.tgz",
+    "sha256": "dbd5a91aa628907b85bcfdec9e4d0dbdb8e42dfaa9ff9be732b71d30d92ef690"
+  },
+  {
+    "name": "@brajesh31-dev/garnet-console-ui-target-reel",
+    "version": "1.0.0",
+    "repo": "garnet-console-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/garnet-console-ui/releases/download/v1.0.0/brajesh31-dev-garnet-console-ui-target-reel-1.0.0.tgz",
+    "sha256": "c9561bd26898bbcbb90a3cf5dfa603d0e27ab539ea5ed20c83675f1e61164378"
+  },
+  {
+    "name": "@brajesh31-dev/gatefold-proof",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-gatefold-proof-1.0.0.tgz",
+    "sha256": "a36629627329f333f12f8a58437ad74ca5a38798bda7e5e505d7c0211072ebcd"
+  },
+  {
+    "name": "@brajesh31-dev/glasshouse-index-ui",
+    "version": "1.0.0",
+    "repo": "glasshouse-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/glasshouse-index-ui/releases/download/v1.0.0/brajesh31-dev-glasshouse-index-ui-1.0.0.tgz",
+    "sha256": "e3b665bdadfeff843d931eaf8f6595d6e609f43f85b199231c9cbd7f29d0a39b"
+  },
+  {
+    "name": "@brajesh31-dev/glasshouse-index-ui-bench-ledger",
+    "version": "1.0.0",
+    "repo": "glasshouse-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/glasshouse-index-ui/releases/download/v1.0.0/brajesh31-dev-glasshouse-index-ui-bench-ledger-1.0.0.tgz",
+    "sha256": "3490e917b1e81e3e2680cbbd2a75850e3c8f0c7ca6b7b6aad3d53e10928e5666"
+  },
+  {
+    "name": "@brajesh31-dev/glasshouse-index-ui-day-window",
+    "version": "1.0.0",
+    "repo": "glasshouse-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/glasshouse-index-ui/releases/download/v1.0.0/brajesh31-dev-glasshouse-index-ui-day-window-1.0.0.tgz",
+    "sha256": "bc07828ddb6a11e0c6ad517e2b5c7ac059ca372bd2b0ded67c11db40f90ec2fe"
+  },
+  {
+    "name": "@brajesh31-dev/glasshouse-index-ui-light-integral",
+    "version": "1.0.0",
+    "repo": "glasshouse-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/glasshouse-index-ui/releases/download/v1.0.0/brajesh31-dev-glasshouse-index-ui-light-integral-1.0.0.tgz",
+    "sha256": "b33a04ddbdf3288bd7f9a7a162ce5e609009e5f38b30970f26b31241977626b3"
+  },
+  {
+    "name": "@brajesh31-dev/halation-bench-ui-registration-compare",
+    "version": "1.0.0",
+    "repo": "halation-bench-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/halation-bench-ui/releases/download/v1.0.0/brajesh31-dev-halation-bench-ui-registration-compare-1.0.0.tgz",
+    "sha256": "ec108cfbea9be28b26d3e56cd80f6b504188b1f3ae044e5ed45add4298775d14"
+  },
+  {
+    "name": "@brajesh31-dev/headland-cards",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-headland-cards-1.0.0.tgz",
+    "sha256": "cabad32063bb134d39e095672a315e85bc451784c1e4d35f094f5ba2673a84bf"
+  },
+  {
+    "name": "@brajesh31-dev/hover-hero",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-hover-hero-1.0.0.tgz",
+    "sha256": "868fe418fefc367b6dee367a6f77b493e8fa148ccee534af4fdbb2832762370a"
+  },
+  {
+    "name": "@brajesh31-dev/infinite-image-spin",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-infinite-image-spin-1.0.0.tgz",
+    "sha256": "d125ac775a3def26f57ef9739b850b131c5e09981c190a9b02fc03a7a4ffd5df"
+  },
+  {
+    "name": "@brajesh31-dev/ink-limit-card",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "ink-limit-card-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/ink-limit-card-v1.0.0/brajesh31-dev-ink-limit-card-1.0.0.tgz",
+    "sha256": "edeb115b69262204ffb764e46e333e6aa647efc3b3b92ec655a221103a5ab65e"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-1.0.0.tgz",
+    "sha256": "9d3772e7f217b494343b2eb5f72c6ecade284dddee6829cf5e81b32c1a06a7e1"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-atlas-hinge",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-atlas-hinge-1.0.0.tgz",
+    "sha256": "102565c72ebf415a7a66232af910f311d183e55bc098377088434f2cd37d37ad"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-contour-scale",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-contour-scale-1.0.0.tgz",
+    "sha256": "31dbcb10a31646760f53dd3c5489274cd9dac60853f23b495d5e67b94baaa82f"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-legend-lens",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-legend-lens-1.0.0.tgz",
+    "sha256": "e3f9986dbd725af4a4b5219e78cbdd39d32f6dd8188bb4b1af364b3ec8f42041"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-longitude-resolver",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-longitude-resolver-1.0.0.tgz",
+    "sha256": "e3df441d69329cd91ce5520ae1c68835e7b768303dba0caae30d705c7d88e461"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-paper-compass",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-paper-compass-1.0.0.tgz",
+    "sha256": "c06bc7de65107dfa31e78df4b4c57f92726d70206e46bc7f489ae52dd6c44eaa"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-terrain-rating",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-terrain-rating-1.0.0.tgz",
+    "sha256": "55a3885b5eaa08d76e8d5dbe00f7f8576527fcf2d98af930f80399dc5bfa5164"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-tide-gate",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-tide-gate-1.0.0.tgz",
+    "sha256": "9a5505fa1c1c5b4f4f2f4247d8cd45958b6c0831bd2028ffd23017d362180bf1"
+  },
+  {
+    "name": "@brajesh31-dev/ink-meridian-ui-waypoint-thread",
+    "version": "1.0.0",
+    "repo": "ink-meridian-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/ink-meridian-ui/releases/download/v1.0.0/brajesh31-dev-ink-meridian-ui-waypoint-thread-1.0.0.tgz",
+    "sha256": "238a326709ab18015a8de029f2cc1320808223ca2a2f74882f39e625542712ea"
+  },
+  {
+    "name": "@brajesh31-dev/ink-pass-order",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "ink-pass-order-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/ink-pass-order-v1.0.0/brajesh31-dev-ink-pass-order-1.0.0.tgz",
+    "sha256": "73ed95bb20b46a1384c4a03a40ec2b14d66d0b5384dace12df87098c174bbd7e"
+  },
+  {
+    "name": "@brajesh31-dev/inset-push-menu",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-inset-push-menu-1.0.0.tgz",
+    "sha256": "20c1fbcc182fc0750f77242fae7cc7e55b61254d95e09e7db6d0b3a04bfc7baa"
+  },
+  {
+    "name": "@brajesh31-dev/iridesce-ui",
+    "version": "1.0.0",
+    "repo": "Iridesce-UI",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/Iridesce-UI/releases/download/v1.0.0/brajesh31-dev-iridesce-ui-1.0.0.tgz",
+    "sha256": "4ecc6f2c01985191b8129ab89ccd1ce9adbb98e6371c7c2b68fe3106068ad998"
+  },
+  {
+    "name": "@brajesh31-dev/job-ticket",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "job-ticket-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/job-ticket-v1.0.0/brajesh31-dev-job-ticket-1.0.0.tgz",
+    "sha256": "ccc6dd6495cc69d708e83193775555345e511dea4c00dc8b1deb2ed2fcbd4f12"
+  },
+  {
+    "name": "@brajesh31-dev/juniper-abacus-ui",
+    "version": "1.0.0",
+    "repo": "juniper-abacus-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/juniper-abacus-ui/releases/download/v1.0.0/brajesh31-dev-juniper-abacus-ui-1.0.0.tgz",
+    "sha256": "dc17df1c4888f2a936a8126938e2f13764a6122fe9935abfd5d288d34609e8f3"
+  },
+  {
+    "name": "@brajesh31-dev/juniper-abacus-ui-piece-ledger",
+    "version": "1.0.0",
+    "repo": "juniper-abacus-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/juniper-abacus-ui/releases/download/v1.0.0/brajesh31-dev-juniper-abacus-ui-piece-ledger-1.0.0.tgz",
+    "sha256": "d3730c2088d19f8df6e5b0edba86543cdc9bdfa015b8881d25cda7404276f339"
+  },
+  {
+    "name": "@brajesh31-dev/juniper-abacus-ui-restock-span",
+    "version": "1.0.0",
+    "repo": "juniper-abacus-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/juniper-abacus-ui/releases/download/v1.0.0/brajesh31-dev-juniper-abacus-ui-restock-span-1.0.0.tgz",
+    "sha256": "43b0c6f3718cc89506bb85de58d263c6f9b7f7a400399f4beab31b6dd18fe751"
+  },
+  {
+    "name": "@brajesh31-dev/juniper-abacus-ui-tier-quote",
+    "version": "1.0.0",
+    "repo": "juniper-abacus-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/juniper-abacus-ui/releases/download/v1.0.0/brajesh31-dev-juniper-abacus-ui-tier-quote-1.0.0.tgz",
+    "sha256": "0ec97eb7e496eb31144fa70a9491c7ddc511b3699874087c5defab0ba78cb84c"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-1.0.0.tgz",
+    "sha256": "f76123f4d17fb31df53c5ed16bb6c70e933f0b33c9ef8eb9dcbd9f4d668f739f"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-cycle-count",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-cycle-count-1.0.0.tgz",
+    "sha256": "265e91887b74bca31446c82b016b1064f18ff87a80204c0b3034a18c7fb73171"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-dated-reconcile",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-dated-reconcile-1.0.0.tgz",
+    "sha256": "919cc722d5773490cce987e45b75d6eb1430f7616f10b7ba3d9189498e39ee87"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-lead-time-spread",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-lead-time-spread-1.0.0.tgz",
+    "sha256": "6b047de905d2a7f87d29323fb414686df8c648c9bee87429a6c2d48ee3eaba73"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-lot-expiry",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-lot-expiry-1.0.0.tgz",
+    "sha256": "b08295b3d2bde8d50a442e004ae23757578a3e81157c36314aab03d3854e7b25"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-receipt-inspection",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-receipt-inspection-1.0.0.tgz",
+    "sha256": "3c10d6f6545aaa8c7eca8959b474e958b88bd016338e01621a4523fa3f125b79"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-reorder-threshold",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-reorder-threshold-1.0.0.tgz",
+    "sha256": "eb1c4bd3b9c6ffc8ee7f0b69142ec040b58c1c53b0c5b71217a520c6aa2a1e7b"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-shelf-capacity",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-shelf-capacity-1.0.0.tgz",
+    "sha256": "a59c05d878431c51a6705403d3c4b67a45cc3363907f244d6b3f447018cc70e5"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-shrinkage-trend",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-shrinkage-trend-1.0.0.tgz",
+    "sha256": "e8e63d96ced71a0c0da38ebee4228948f92eda8fa21cbfd81b306963ae9d2942"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-stock-correction",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-stock-correction-1.0.0.tgz",
+    "sha256": "c7f3a223641d46cad068e43cc0404162ca02d4e19d41dcf41e7ac4c1ed4f0234"
+  },
+  {
+    "name": "@brajesh31-dev/kelp-ledger-ui-transfer-planner",
+    "version": "1.0.0",
+    "repo": "kelp-ledger-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kelp-ledger-ui/releases/download/v1.0.0/brajesh31-dev-kelp-ledger-ui-transfer-planner-1.0.0.tgz",
+    "sha256": "b3fa459ac5626948d9df240e307fa2b34d3f58b635a08f874877e9bd1052fd63"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-1.0.0.tgz",
+    "sha256": "fd3c2a2d713f2251d951f47de65b98701d0d548084088eea33cf55a1e4eade1a"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-daylight-fit",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-daylight-fit-1.0.0.tgz",
+    "sha256": "b554cbe1e0812923b93e0d5deddd110283467f5e5628617fc5351f47abdc95cf"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-fare-compare",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-fare-compare-1.0.0.tgz",
+    "sha256": "0e90be52cb2397fd35c1e9318ade7aeff48a52ce7d03d61112fc38af0f698332"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-map-scale",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-map-scale-1.0.0.tgz",
+    "sha256": "88e3b52be70f8e35908998d38bf599ebdb29553dff304ac73bc9106f342c2f3d"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-note-queue",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-note-queue-1.0.0.tgz",
+    "sha256": "c3170da345acddf1169c5b012aa45ac4aebd240b9e1719545d77d6b78d153f9b"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-packing-mass",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-packing-mass-1.0.0.tgz",
+    "sha256": "a436c16f5a8d6f28ca5a1cc82c71483135f71046705835cb5ae40d2ca0c427ff"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-seat-tally",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-seat-tally-1.0.0.tgz",
+    "sha256": "253e1868052a93449dea9d9466853f5f88e71598954e1423628a7a7dc0f82c12"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-trip-montage",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-trip-montage-1.0.0.tgz",
+    "sha256": "098a26e333511ffe63a12c0c5cb50a8016eaa9ebe19052f35c2ca08fd4aa1159"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-walking-estimate",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-walking-estimate-1.0.0.tgz",
+    "sha256": "840a0ef4cb70a0bd8334b5ad549916abc21a56bd04b1ae232b82e654d8c9623a"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-waypoint-bearing",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-waypoint-bearing-1.0.0.tgz",
+    "sha256": "32aa544d7edde084801357b4457ca82bdcbf03da7b9771e8ec88ee9b280e1be3"
+  },
+  {
+    "name": "@brajesh31-dev/kite-atlas-ui-zone-offset",
+    "version": "1.0.0",
+    "repo": "kite-atlas-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kite-atlas-ui/releases/download/v1.0.0/brajesh31-dev-kite-atlas-ui-zone-offset-1.0.0.tgz",
+    "sha256": "cf9439d1ffb68bddcd4d305f2639f4dd05d802a352fb993a914cd65dcee72022"
+  },
+  {
+    "name": "@brajesh31-dev/kiteglass-ui",
+    "version": "1.0.0",
+    "repo": "kiteglass-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kiteglass-ui/releases/download/v1.0.0/brajesh31-dev-kiteglass-ui-1.0.0.tgz",
+    "sha256": "5cf141827f7ecc728428c7bf080267daa7049d18bcd63cf1b4d97f8279bd8dfd"
+  },
+  {
+    "name": "@brajesh31-dev/kiteglass-ui-bridle-pad",
+    "version": "1.0.0",
+    "repo": "kiteglass-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kiteglass-ui/releases/download/v1.0.0/brajesh31-dev-kiteglass-ui-bridle-pad-1.0.0.tgz",
+    "sha256": "a9263184a5e0cb10e7b84452f89bb4fe3d6b9fe33eb4daf003639c4d92cef7bd"
+  },
+  {
+    "name": "@brajesh31-dev/kiteglass-ui-gust-limit",
+    "version": "1.0.0",
+    "repo": "kiteglass-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kiteglass-ui/releases/download/v1.0.0/brajesh31-dev-kiteglass-ui-gust-limit-1.0.0.tgz",
+    "sha256": "538aeb8a2cb8a3658202b702074165633202484b57c1e00f5d6507c559fa3c28"
+  },
+  {
+    "name": "@brajesh31-dev/kiteglass-ui-line-reel",
+    "version": "1.0.0",
+    "repo": "kiteglass-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kiteglass-ui/releases/download/v1.0.0/brajesh31-dev-kiteglass-ui-line-reel-1.0.0.tgz",
+    "sha256": "0431a03006acca532ecca5d245d564939cf01dd9f1bd3ff71628cca2074a044b"
+  },
+  {
+    "name": "@brajesh31-dev/kitewright-ui",
+    "version": "1.0.0",
+    "repo": "kitewright-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/kitewright-ui/releases/download/v1.0.0/brajesh31-dev-kitewright-ui-1.0.0.tgz",
+    "sha256": "6b2ed1224c82ffe2b8387254c0f25da0a25eb13f221152c0db575a56c3f407f6"
+  },
+  {
+    "name": "@brajesh31-dev/label-press",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "label-press-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/label-press-v1.0.0/brajesh31-dev-label-press-1.0.0.tgz",
+    "sha256": "de0104b757f31e879741a9547393b21d83c56fb776393b056deabb95c4f0fc9c"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-1.0.0.tgz",
+    "sha256": "9855888d0ddfd9cc9ed1e9e2871ebd35d5ef55271a71c49f27196f2387f4cd5e"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-accent",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-accent-1.0.0.tgz",
+    "sha256": "2fa2d781037a935f22b44f2daa640f5ee27888bd50958e84bd2feffe65b6dd39"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-beat",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-beat-1.0.0.tgz",
+    "sha256": "1bb32a27a9593b982a65c34cc1d327ae95b15e124e92eef912432afad7fe5582"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-count-in",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-count-in-1.0.0.tgz",
+    "sha256": "9c24cb72eb60aef29bd3c3c34e86c8b91b26e94483e8f7dcc91edbeae1330d0d"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-grouping",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-grouping-1.0.0.tgz",
+    "sha256": "509087521b914dcad3bc8f15d759b0235e2cbb23612fc74ca162dd4787d06496"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-offset",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-offset-1.0.0.tgz",
+    "sha256": "44501364330831f4bf2f0186adb1388c4e0d4d9e506335849da055c3d325e12c"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-repetitions",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-repetitions-1.0.0.tgz",
+    "sha256": "1c51fc5f45c704340bd181252469c554ba822ad058f6881911852969d7f5a42e"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-rests",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-rests-1.0.0.tgz",
+    "sha256": "34d1b293d6775f9759363a8c08b9e105f96649831e6a431e3ad48cc4a9b7f122"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-signature",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-signature-1.0.0.tgz",
+    "sha256": "a9d1a544e2d45b389cb9691a2bf4294066641150a187e1b8cad9db0b8ddf5a3b"
+  },
+  {
+    "name": "@brajesh31-dev/lacquer-score-ui-tempo",
+    "version": "1.0.0",
+    "repo": "lacquer-score-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lacquer-score-ui/releases/download/v1.0.0/brajesh31-dev-lacquer-score-ui-tempo-1.0.0.tgz",
+    "sha256": "65fd3596f10e10368d3905357fef9fc36269d5150997a402b68d30e486c55780"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-contact-sheet",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "lantern-contact-sheet-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/lantern-contact-sheet-v1.0.0/brajesh31-dev-lantern-contact-sheet-1.0.0.tgz",
+    "sha256": "3f4a75721b58103637f0e31f6b1bd5151bfe8a5c8af4f42c9fe0edab6e53b0c9"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-1.0.0.tgz",
+    "sha256": "059999984d1489ec767fc95ec0e498afb44e92feaa0116986b54407b3eeeba92"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-beacon",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-beacon-1.0.0.tgz",
+    "sha256": "37eb11f0eff21be36b2ec39dc24610a394d4cb9b2fa65733d59c252e5bef2f96"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-berth",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-berth-1.0.0.tgz",
+    "sha256": "1310bc735748a6caa936463363c9f44df5bff9951b9912e450bfceb53f9d7830"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-crossing",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-crossing-1.0.0.tgz",
+    "sha256": "83a740bf1b45daa4d2f414d345c117da8ca2589ea21ed3d385207bd11efd51d4"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-drift",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-drift-1.0.0.tgz",
+    "sha256": "a12179cb0e0ffc30ebf6c73eb4aa4b1dbadaee429febaaa41dcfb071904f08a7"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-hoist",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-hoist-1.0.0.tgz",
+    "sha256": "675c834329aa376e155b1cf6579da60a98723a3c2e3de13094f05e40a693c460"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-level",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-level-1.0.0.tgz",
+    "sha256": "2a1a06602c2e4ca0ded14630cc5aac21ae77d155700d216f1603d9d2594b2ad6"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-signal",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-signal-1.0.0.tgz",
+    "sha256": "088580aaf51680a520eb6d0515a1e5faf8e2e2cd0d0998c7c976f9170ea20ccb"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-current-ui-wick",
+    "version": "1.0.0",
+    "repo": "lantern-current-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-current-ui/releases/download/v1.0.0/brajesh31-dev-lantern-current-ui-wick-1.0.0.tgz",
+    "sha256": "48add58d1a17e3a389e814351a058e40ab25c7cfafe4585e04430d70adb8b020"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-1.0.0.tgz",
+    "sha256": "c632f74bcd88cb5ddc2c7d5282ffcf57c0c5f21a07bf91ad7cddc8ce6d969f3e"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-bag-fit",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-bag-fit-1.0.0.tgz",
+    "sha256": "f27a0d4c95dd6c00d5c379d8de2e62cb7131713eca14200982d52093fd02252d"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-change-tray",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-change-tray-1.0.0.tgz",
+    "sha256": "5cf055730bb5612950098a561ac1ef8dde549867952a250d2edca32fbdac6d34"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-coupon-threshold",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-coupon-threshold-1.0.0.tgz",
+    "sha256": "5331846ca41c299a845ad7415914dd75f099494393ea0f2de00165370b4a8886"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-group-settlement",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-group-settlement-1.0.0.tgz",
+    "sha256": "a4f326f8531c161554fb7f1ef0b2606b0410d2ce48b232ab60497e4587081081"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-market-itinerary",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-market-itinerary-1.0.0.tgz",
+    "sha256": "60009569a2eb47e5b2cd237ab01e8211acd297bd2eb1baea2a36a3a9e2b8447e"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-opening-overlap",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-opening-overlap-1.0.0.tgz",
+    "sha256": "25fe72e8c1b8fc28a7bcd7a921bfc2adad54a33810795225d9fb30edab659fc1"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-priority-board",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-priority-board-1.0.0.tgz",
+    "sha256": "5f93d29738719b849502b72d7a3999f6f809761f55b0cf7f58d8a2feae7d3e12"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-queue-waves",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-queue-waves-1.0.0.tgz",
+    "sha256": "c9b8dbc4c3cb5122a3b3d971aea771b528528806d7c86fbc37672a7cbd90b783"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-shopping-allocation",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-shopping-allocation-1.0.0.tgz",
+    "sha256": "45e9cb175fd1896f45da9554aaa2bae3c0f4f604808925fb1e265f661d22fbd3"
+  },
+  {
+    "name": "@brajesh31-dev/lantern-market-ui-time-budget",
+    "version": "1.0.0",
+    "repo": "lantern-market-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-market-ui/releases/download/v1.0.0/brajesh31-dev-lantern-market-ui-time-budget-1.0.0.tgz",
+    "sha256": "36dbaf054cbef5ecf98bc11f855271f73d156376db17518d9a344191fd914e74"
+  },
+  {
+    "name": "@brajesh31-dev/lapis-orrery-ui",
+    "version": "1.0.0",
+    "repo": "lapis-orrery-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lapis-orrery-ui/releases/download/v1.0.0/brajesh31-dev-lapis-orrery-ui-1.0.0.tgz",
+    "sha256": "72fdc8c6f7967d3ef6deac3dd1db07529fcf76f7e45c07f5795dbae67d9d56e6"
+  },
+  {
+    "name": "@brajesh31-dev/lapis-orrery-ui-bearing-difference",
+    "version": "1.0.0",
+    "repo": "lapis-orrery-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lapis-orrery-ui/releases/download/v1.0.0/brajesh31-dev-lapis-orrery-ui-bearing-difference-1.0.0.tgz",
+    "sha256": "9a53f1d003664a0f0994e80b00413885a2d04a5ced5e2ced233d3a9c56c99dab"
+  },
+  {
+    "name": "@brajesh31-dev/lapis-orrery-ui-session-slicer",
+    "version": "1.0.0",
+    "repo": "lapis-orrery-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lapis-orrery-ui/releases/download/v1.0.0/brajesh31-dev-lapis-orrery-ui-session-slicer-1.0.0.tgz",
+    "sha256": "a18d51da7f804edb97962caf079123e4566a1e8c2ed45e305c941d3e28c40166"
+  },
+  {
+    "name": "@brajesh31-dev/lapis-orrery-ui-zone-appointment",
+    "version": "1.0.0",
+    "repo": "lapis-orrery-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lapis-orrery-ui/releases/download/v1.0.0/brajesh31-dev-lapis-orrery-ui-zone-appointment-1.0.0.tgz",
+    "sha256": "060e3f3e7c970d02b30c6abc9228fa7e247819cf15305c1e69cc68bf4bb3ef02"
+  },
+  {
+    "name": "@brajesh31-dev/lift-register",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "lift-register-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/lift-register-v1.0.0/brajesh31-dev-lift-register-1.0.0.tgz",
+    "sha256": "a693ec75e193647a3a0cfd4b0b6de4b24c003d866efb3a19d511c310aa2fab03"
+  },
+  {
+    "name": "@brajesh31-dev/light-table-compare",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "light-table-compare-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/light-table-compare-v1.0.0/brajesh31-dev-light-table-compare-1.0.0.tgz",
+    "sha256": "06ad791aeef30825828e00361a4795a9c68723896719c1526d57bf8c76ecd082"
+  },
+  {
+    "name": "@brajesh31-dev/linseed-foundry-ui",
+    "version": "1.0.0",
+    "repo": "linseed-foundry-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui/releases/download/v1.0.0/brajesh31-dev-linseed-foundry-ui-1.0.0.tgz",
+    "sha256": "ca69c9ea059e9e410041d23c501f0c9d26d7efcc637720c1b381e7b6749e817f"
+  },
+  {
+    "name": "@brajesh31-dev/linseed-foundry-ui-allocation-balance",
+    "version": "1.0.0",
+    "repo": "linseed-foundry-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui/releases/download/v1.0.0/brajesh31-dev-linseed-foundry-ui-allocation-balance-1.0.0.tgz",
+    "sha256": "9f84c3c2097f7ae9522406f44256d73d365fbbce280c6f71350af176b4756210"
+  },
+  {
+    "name": "@brajesh31-dev/linseed-foundry-ui-specimen-tally",
+    "version": "1.0.0",
+    "repo": "linseed-foundry-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui/releases/download/v1.0.0/brajesh31-dev-linseed-foundry-ui-specimen-tally-1.0.0.tgz",
+    "sha256": "55f3a7e9c8f803a481bbd3e7c9790cc5bab8b587d377a7aea5ebe554c3454387"
+  },
+  {
+    "name": "@brajesh31-dev/linseed-foundry-ui-tolerance-gauge",
+    "version": "1.0.0",
+    "repo": "linseed-foundry-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/linseed-foundry-ui/releases/download/v1.0.0/brajesh31-dev-linseed-foundry-ui-tolerance-gauge-1.0.0.tgz",
+    "sha256": "d33ed605ca1a1050d4fb57da3318dacdb549fc071d0e62032ef32be9348f496e"
+  },
+  {
+    "name": "@brajesh31-dev/liquid-shader-navbar",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-liquid-shader-navbar-1.0.0.tgz",
+    "sha256": "e94dd63250b1f63398168302a8fc41d44cb6416e6a4a5c8cb6a38f55c035a3dd"
+  },
+  {
+    "name": "@brajesh31-dev/loan-window",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "loan-window-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/loan-window-v1.0.0/brajesh31-dev-loan-window-1.0.0.tgz",
+    "sha256": "fa4427ba1e263d19494b01c391ea7dd604928d5125974080ddfdb210e192737f"
+  },
+  {
+    "name": "@brajesh31-dev/logo-3d-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-logo-3d-carousel-1.0.0.tgz",
+    "sha256": "b1e579bffbccaf834a1051d44f0e371fb717bb0c7fccdae75312d8693ce668b1"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-1.0.0.tgz",
+    "sha256": "8e134795a79e60ee1733fee271d25a502c9e9ecc04aff49711785a3c6b49f1b8"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-divider",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-divider-1.0.0.tgz",
+    "sha256": "07446887fc17e23c628141a93e1fff2edf525669cf08b18eab1d6449536c7115"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-float",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-float-1.0.0.tgz",
+    "sha256": "c5aa3d7f9a081c04d5bc51cac0a0b9ceba94e1926ed9418b7a096af161f853de"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-head",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-head-1.0.0.tgz",
+    "sha256": "523a923aee829c873eacadf734b8b8e4c396f635618490ad080b9c3f506eb833"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-mesh",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-mesh-1.0.0.tgz",
+    "sha256": "35f9f7e6e06144f5009f394c662e4161eb3c97c887a4ee92e2732100998eab0d"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-primer",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-primer-1.0.0.tgz",
+    "sha256": "d6502571bfc6bbc025caf5d93f39fe0622abc6ddbad53d6d7ef1dc5b0766e1d0"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-purge",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-purge-1.0.0.tgz",
+    "sha256": "267530490c0c35baaf34a4d4ed9042aec62624c1a640e6d974dc2506f34c3f6b"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-race",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-race-1.0.0.tgz",
+    "sha256": "b495d3fc173087544a798a7a7ff8dd9b86cdc0a168b7779a287361e56a993323"
+  },
+  {
+    "name": "@brajesh31-dev/lumen-weir-ui-weir",
+    "version": "1.0.0",
+    "repo": "lumen-weir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lumen-weir-ui/releases/download/v1.0.0/brajesh31-dev-lumen-weir-ui-weir-1.0.0.tgz",
+    "sha256": "874ca08424d3de14bd1d9e191efd69999dd004a451a19af59307698c5c0664ec"
+  },
+  {
+    "name": "@brajesh31-dev/marrowtide-ui",
+    "version": "1.0.0",
+    "repo": "marrowtide-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/marrowtide-ui/releases/download/v1.0.0/brajesh31-dev-marrowtide-ui-1.0.0.tgz",
+    "sha256": "8736e245e0872dac1b09f1daabe395c19e2c43898c8fee60ad635dac2af98a68"
+  },
+  {
+    "name": "@brajesh31-dev/marrowtide-ui-drift-trim",
+    "version": "1.0.0",
+    "repo": "marrowtide-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/marrowtide-ui/releases/download/v1.0.0/brajesh31-dev-marrowtide-ui-drift-trim-1.0.0.tgz",
+    "sha256": "14d30e71187c23b5b8932a11ff56161c99a40c4074bcee4fa096f921cfb3743e"
+  },
+  {
+    "name": "@brajesh31-dev/marrowtide-ui-lantern-shutter",
+    "version": "1.0.0",
+    "repo": "marrowtide-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/marrowtide-ui/releases/download/v1.0.0/brajesh31-dev-marrowtide-ui-lantern-shutter-1.0.0.tgz",
+    "sha256": "84bcbcb5468e7e0c166a022a9cb0fb591f3cbcefcdda631898391a17bd75c9a1"
+  },
+  {
+    "name": "@brajesh31-dev/marrowtide-ui-pressure-lens",
+    "version": "1.0.0",
+    "repo": "marrowtide-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/marrowtide-ui/releases/download/v1.0.0/brajesh31-dev-marrowtide-ui-pressure-lens-1.0.0.tgz",
+    "sha256": "7853f49a12163f18a1834c7e034800c2c079b272f502383df3ef164150b18298"
+  },
+  {
+    "name": "@brajesh31-dev/mezzotint-rail-ui",
+    "version": "1.0.0",
+    "repo": "mezzotint-rail-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui/releases/download/v1.0.0/brajesh31-dev-mezzotint-rail-ui-1.0.0.tgz",
+    "sha256": "d05094f5eb2fbc3cde29676f2001a6c0bb6fe10f222a92ac7ab37fc0dd2952c1"
+  },
+  {
+    "name": "@brajesh31-dev/mezzotint-rail-ui-crop-chase",
+    "version": "1.0.0",
+    "repo": "mezzotint-rail-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui/releases/download/v1.0.0/brajesh31-dev-mezzotint-rail-ui-crop-chase-1.0.0.tgz",
+    "sha256": "fbe5e49063319a08c5805b155f380e723919c0e064e82b7250f0a08091e09c52"
+  },
+  {
+    "name": "@brajesh31-dev/mezzotint-rail-ui-impression-ticket",
+    "version": "1.0.0",
+    "repo": "mezzotint-rail-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui/releases/download/v1.0.0/brajesh31-dev-mezzotint-rail-ui-impression-ticket-1.0.0.tgz",
+    "sha256": "682d6e35c46ff662c17d8bc12f82ed963006857ea29f11b8ed546d23ebd9f5d4"
+  },
+  {
+    "name": "@brajesh31-dev/mezzotint-rail-ui-proof-rack",
+    "version": "1.0.0",
+    "repo": "mezzotint-rail-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mezzotint-rail-ui/releases/download/v1.0.0/brajesh31-dev-mezzotint-rail-ui-proof-rack-1.0.0.tgz",
+    "sha256": "eca8a08f0e94d37e8b17b84a510bdce3c3f84bdc34bcbf041d8d092eb43987f9"
+  },
+  {
+    "name": "@brajesh31-dev/mica-rain-ui",
+    "version": "1.0.0",
+    "repo": "mica-rain-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mica-rain-ui/releases/download/v1.0.0/brajesh31-dev-mica-rain-ui-1.0.0.tgz",
+    "sha256": "fc9a722dd54446a6159a1733a504d25513259e267a0abdfc8971f180c678c9af"
+  },
+  {
+    "name": "@brajesh31-dev/mica-rain-ui-direction-shutter",
+    "version": "1.0.0",
+    "repo": "mica-rain-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mica-rain-ui/releases/download/v1.0.0/brajesh31-dev-mica-rain-ui-direction-shutter-1.0.0.tgz",
+    "sha256": "000524fdf928ac786324d55f6af8d1ce2871f5c1a2852a6d0cd36789b3d23d39"
+  },
+  {
+    "name": "@brajesh31-dev/mica-rain-ui-headway-window",
+    "version": "1.0.0",
+    "repo": "mica-rain-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mica-rain-ui/releases/download/v1.0.0/brajesh31-dev-mica-rain-ui-headway-window-1.0.0.tgz",
+    "sha256": "2c4fb6843e3a2f15958d7347f618391be2516f2eea5d97d422053895383b62c5"
+  },
+  {
+    "name": "@brajesh31-dev/mica-rain-ui-last-train",
+    "version": "1.0.0",
+    "repo": "mica-rain-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mica-rain-ui/releases/download/v1.0.0/brajesh31-dev-mica-rain-ui-last-train-1.0.0.tgz",
+    "sha256": "b181ffd6771f3adc1e3424f94412c0d99a6cd8edd2ad379786156d46b0840595"
+  },
+  {
+    "name": "@brajesh31-dev/mica-rain-ui-platform-scope",
+    "version": "1.0.0",
+    "repo": "mica-rain-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mica-rain-ui/releases/download/v1.0.0/brajesh31-dev-mica-rain-ui-platform-scope-1.0.0.tgz",
+    "sha256": "431835e5084688bdee7dc8a874b15fbed9ef679f26b1d2ced138dcabe871fa29"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-1.0.0.tgz",
+    "sha256": "dce1cee354b5ca47f2eb0ebbb8955b2a03be11b81aecb226a18d90e1092c2c98"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-azimuth",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-azimuth-1.0.0.tgz",
+    "sha256": "74e4775fb3b4398b4fc48e70791f254151fc89a779cb34cbfb580091b3d52d27"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-balance",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-balance-1.0.0.tgz",
+    "sha256": "b782169a78dce4b7484e8a04cefb77a93db4856281a3695476d70a474c47691f"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-gate",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-gate-1.0.0.tgz",
+    "sha256": "5655aec5752d396dc5010f1f51558ecc877dacdadbea94d48a29728e3a3bf71a"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-matrix",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-matrix-1.0.0.tgz",
+    "sha256": "a79857b9cccbbe9f663866fdcc1e94575da84094548106eadab4f22fc4f55843"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-press",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-press-1.0.0.tgz",
+    "sha256": "89a1c069cb1957cd110bf4669f1492d450807057c4629c22e85d6db64ac0c319"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-prism",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-prism-1.0.0.tgz",
+    "sha256": "d0ae8490ccecd66f3b1b0badfb7d03ef9f72b9f3ab393af3da42c4b2f2fefd06"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-settle",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-settle-1.0.0.tgz",
+    "sha256": "c74d2d02d83a60b49e408a810f0f000bb35dada53ee52ce19b4b78759894bf28"
+  },
+  {
+    "name": "@brajesh31-dev/mineral-relay-ui-tray",
+    "version": "1.0.0",
+    "repo": "mineral-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/mineral-relay-ui/releases/download/v1.0.0/brajesh31-dev-mineral-relay-ui-tray-1.0.0.tgz",
+    "sha256": "4fddfe159babdeaf0b33e51f0050def3dbfed9794916a346ef278797b9f982d8"
+  },
+  {
+    "name": "@brajesh31-dev/modern-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-modern-carousel-1.0.0.tgz",
+    "sha256": "af8061d3774073b51408060ee14bc4b01295678c374aabc374ca8748682d6a32"
+  },
+  {
+    "name": "@brajesh31-dev/modern-navbar",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-modern-navbar-1.0.0.tgz",
+    "sha256": "97b766bb1ae592882567241aa43c1a9ea1db2891f5c5be394e74bbbf2a5703d6"
+  },
+  {
+    "name": "@brajesh31-dev/monsoon-terminal-ui",
+    "version": "1.0.0",
+    "repo": "monsoon-terminal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui/releases/download/v1.0.0/brajesh31-dev-monsoon-terminal-ui-1.0.0.tgz",
+    "sha256": "2a52bfcdce299634458a6a616bd238f570ad36b79e3a00b00476ae5c2fe91d14"
+  },
+  {
+    "name": "@brajesh31-dev/monsoon-terminal-ui-connection-margin",
+    "version": "1.0.0",
+    "repo": "monsoon-terminal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui/releases/download/v1.0.0/brajesh31-dev-monsoon-terminal-ui-connection-margin-1.0.0.tgz",
+    "sha256": "e07a22809a1db9a8521653c59938198cfff9c7fb332d385af03ca7fcb255875a"
+  },
+  {
+    "name": "@brajesh31-dev/monsoon-terminal-ui-dispatch-queue",
+    "version": "1.0.0",
+    "repo": "monsoon-terminal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui/releases/download/v1.0.0/brajesh31-dev-monsoon-terminal-ui-dispatch-queue-1.0.0.tgz",
+    "sha256": "bc1207fe9762f98e9818ce8734f2b8b3875e3e1e384f76e340a9c92665ee2c16"
+  },
+  {
+    "name": "@brajesh31-dev/monsoon-terminal-ui-platform-switch",
+    "version": "1.0.0",
+    "repo": "monsoon-terminal-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/monsoon-terminal-ui/releases/download/v1.0.0/brajesh31-dev-monsoon-terminal-ui-platform-switch-1.0.0.tgz",
+    "sha256": "fa2859fd6f184fd30d7739a04707de7f984740d13cd16fb1131f2ea8aee4ff63"
+  },
+  {
+    "name": "@brajesh31-dev/moonkiln-ui",
+    "version": "1.0.0",
+    "repo": "moonkiln-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/releases/download/v1.0.0/brajesh31-dev-moonkiln-ui-1.0.0.tgz",
+    "sha256": "fb3b8eac896fbded81ad7a927011cbc1f213117dcfacc1a0169a11d30748c597"
+  },
+  {
+    "name": "@brajesh31-dev/moonkiln-ui-glaze-pull",
+    "version": "1.0.0",
+    "repo": "moonkiln-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/releases/download/v1.0.0/brajesh31-dev-moonkiln-ui-glaze-pull-1.0.0.tgz",
+    "sha256": "78eded96d197658562b891b8fb0133e190a0c5b7dcb14a245922dbf80ea2f560"
+  },
+  {
+    "name": "@brajesh31-dev/moonkiln-ui-ink-rinse",
+    "version": "1.0.0",
+    "repo": "moonkiln-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/releases/download/v1.0.0/brajesh31-dev-moonkiln-ui-ink-rinse-1.0.0.tgz",
+    "sha256": "335ba1073c5521cf3e0fa6804620b11b54ee1bb939d64b5bd971718ed981c813"
+  },
+  {
+    "name": "@brajesh31-dev/moonkiln-ui-kiln-damper",
+    "version": "1.0.0",
+    "repo": "moonkiln-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/releases/download/v1.0.0/brajesh31-dev-moonkiln-ui-kiln-damper-1.0.0.tgz",
+    "sha256": "cff905d4f69e90e34f2ed393036dc3e43c7c6853d3d248eac84b6cc3811cf04f"
+  },
+  {
+    "name": "@brajesh31-dev/moonkiln-ui-moon-press",
+    "version": "1.0.0",
+    "repo": "moonkiln-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moonkiln-ui/releases/download/v1.0.0/brajesh31-dev-moonkiln-ui-moon-press-1.0.0.tgz",
+    "sha256": "7610b88c7c0ca638142a51389253d28655d78672835db48bbea9e31d0169cfd0"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-1.0.0.tgz",
+    "sha256": "b668f46905b96971bef7a10665f017f6e78231bbdc82b2b849079f7977273ce0"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-bark-toggle",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-bark-toggle-1.0.0.tgz",
+    "sha256": "9879b8d536bd45679fc51a5c5ab6722c7d1bc0b33df55355224df5aca113c689"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-canopy-shutter",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-canopy-shutter-1.0.0.tgz",
+    "sha256": "0c638ab544c63425058409abfabfdc0ca7cdc8b33c57c97f58a4cae45050dfe2"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-dew-fader",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-dew-fader-1.0.0.tgz",
+    "sha256": "9e3e674490c23c0d7054a8c06153321091eff5f72349376995acedc13bfd9dd0"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-fern-ratchet",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-fern-ratchet-1.0.0.tgz",
+    "sha256": "cbb5145953f898389890355033830756f8f8e0ab369952c5552d32f4e108fdfa"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-lichen-selector",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-lichen-selector-1.0.0.tgz",
+    "sha256": "8b2426a5e7aec18e27077615785a98a918cdf446c25428619b4837d5d8613f81"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-mycelium-matrix",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-mycelium-matrix-1.0.0.tgz",
+    "sha256": "58729b27b4270f68591d5682947f5f7fe34d5e89f7917d0bfebdcf095a2ec528"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-peat-pressure",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-peat-pressure-1.0.0.tgz",
+    "sha256": "69fb1555631602c5c5698d99c8af76342bd1443623d8e213bff40f285dffbc15"
+  },
+  {
+    "name": "@brajesh31-dev/moss-circuit-ui-spore-sifter",
+    "version": "1.0.0",
+    "repo": "moss-circuit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/moss-circuit-ui/releases/download/v1.0.0/brajesh31-dev-moss-circuit-ui-spore-sifter-1.0.0.tgz",
+    "sha256": "428f1bd5c7f814c6e8118d23c75b52a7e289e4cf3749d6ea1d4fe03b67fcec44"
+  },
+  {
+    "name": "@brajesh31-dev/mounting-gauge",
+    "version": "1.0.0",
+    "repo": "lantern-ledger-ui",
+    "tag": "mounting-gauge-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/mounting-gauge-v1.0.0/brajesh31-dev-mounting-gauge-1.0.0.tgz",
+    "sha256": "c1ecf08f61d115a835464111c52b45a038e5537fb55de020516d8b0e633252d6"
+  },
+  {
+    "name": "@brajesh31-dev/multiimage-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-multiimage-carousel-1.0.0.tgz",
+    "sha256": "69ea4497e44b417544868d27569a69996f3a591c2b97cfe99d972f535dfa062b"
+  },
+  {
+    "name": "@brajesh31-dev/night-arc-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-night-arc-carousel-1.0.0.tgz",
+    "sha256": "bc089c4b4f691a567a5876e1efa8927ca844db0caacd8afad6977fe1c81111b0"
+  },
+  {
+    "name": "@brajesh31-dev/node-navigation",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-node-navigation-1.0.0.tgz",
+    "sha256": "5fcfbc0064693c599e6e900db0faed468ba470472cab54f3a97a80e835b2aa93"
+  },
+  {
+    "name": "@brajesh31-dev/object-detail-map",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "object-detail-map-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/object-detail-map-v1.0.0/brajesh31-dev-object-detail-map-1.0.0.tgz",
+    "sha256": "2440755811c18aacd6863d10b5d205cb72e81876f0f61cd3182519af64bbf3e9"
+  },
+  {
+    "name": "@brajesh31-dev/opal-archive-ui",
+    "version": "1.0.0",
+    "repo": "opal-archive-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/opal-archive-ui/releases/download/v1.0.0/brajesh31-dev-opal-archive-ui-1.0.0.tgz",
+    "sha256": "44e3a1827c9e54d1b0dc5001d2d8ee0f515b182e1f7489275e588dd435521939"
+  },
+  {
+    "name": "@brajesh31-dev/opal-archive-ui-frame-loupe",
+    "version": "1.0.0",
+    "repo": "opal-archive-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/opal-archive-ui/releases/download/v1.0.0/brajesh31-dev-opal-archive-ui-frame-loupe-1.0.0.tgz",
+    "sha256": "03157de10d5ee13f486543e711e7a4afb7311cfaa95d4e8038fdc235ee1d58c1"
+  },
+  {
+    "name": "@brajesh31-dev/opal-archive-ui-reel-timeline",
+    "version": "1.0.0",
+    "repo": "opal-archive-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/opal-archive-ui/releases/download/v1.0.0/brajesh31-dev-opal-archive-ui-reel-timeline-1.0.0.tgz",
+    "sha256": "efbaa046f49cbf6469367d91991639ee8c3fa07f647b12cf2ecc466fd073b3b7"
+  },
+  {
+    "name": "@brajesh31-dev/opal-archive-ui-review-flags",
+    "version": "1.0.0",
+    "repo": "opal-archive-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/opal-archive-ui/releases/download/v1.0.0/brajesh31-dev-opal-archive-ui-review-flags-1.0.0.tgz",
+    "sha256": "7319468d6c544f7a5515c0d60f26cd6baeaf306ba75511e0f81d94291703d1a0"
+  },
+  {
+    "name": "@brajesh31-dev/outcrop-layout",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-outcrop-layout-1.0.0.tgz",
+    "sha256": "fb777cdbe0a819a53af678acbfcc879bb48249c4a50fc53df1f719ec273ba7a3"
+  },
+  {
+    "name": "@brajesh31-dev/paper-loom",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-paper-loom-1.0.0.tgz",
+    "sha256": "b04cd286d3cbb4df04a7826c8d44f93db341dce696c4fc191fa3f6b4489537fe"
+  },
+  {
+    "name": "@brajesh31-dev/paper-stock-folio",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "paper-stock-folio-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/paper-stock-folio-v1.0.0/brajesh31-dev-paper-stock-folio-1.0.0.tgz",
+    "sha256": "a0d4fb95e0e447d8168e4f85d997f775502c0e40f66fac9558f9be23973b8037"
+  },
+  {
+    "name": "@brajesh31-dev/peelable-card",
+    "version": "1.0.1",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-peelable-card-1.0.1.tgz",
+    "sha256": "3319c2bbda1b46cbb415b7847dbf3fd41ba94825b1e61e6a3049c653af8d9ab5"
+  },
+  {
+    "name": "@brajesh31-dev/pill-dropdown-nav",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-pill-dropdown-nav-1.0.0.tgz",
+    "sha256": "d187b4502f590e791d88499ffba6a1531cda41921a2546b4275fef1fe7506a10"
+  },
+  {
+    "name": "@brajesh31-dev/plate-alignment-grid",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "plate-alignment-grid-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/plate-alignment-grid-v1.0.0/brajesh31-dev-plate-alignment-grid-1.0.0.tgz",
+    "sha256": "2c75ceb5426accfe39d058188da5a813f17b2e8ca6016c140f3920872c97a360"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-1.0.0.tgz",
+    "sha256": "04cd984dcb7820117a830ba7c3fa1aeb3dbbef0dc2472246bd96d36602d29cc6"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-caliper-span",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-caliper-span-1.0.0.tgz",
+    "sha256": "0bb9f3cffc80d8a90f99e8e2b190eb7c995f295d8324db5265b84d08e95a8941"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-cobalt-wash",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-cobalt-wash-1.0.0.tgz",
+    "sha256": "af8cfae07efe991ddc360ae6f2813ee0ae7fe344bb7ebe0aef5ed9562423f27f"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-glaze-load",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-glaze-load-1.0.0.tgz",
+    "sha256": "1fb8c815bf562735abce24813f561fb812edf23163c4b913142f63f342c5aadf"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-kiln-course",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-kiln-course-1.0.0.tgz",
+    "sha256": "71aa0c017d5bc02217b1492b81f1a7147fc2cbe6f2d77e6ba20f38567f251f10"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-kiln-draft",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-kiln-draft-1.0.0.tgz",
+    "sha256": "ef6e04eef3afd881fcbbe1ee242403b0859adac3dfd46a66c24d371d9b4c5f87"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-quench-bath",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-quench-bath-1.0.0.tgz",
+    "sha256": "d181960c5df836bd2d5425071263377bd0a89a4e0686c77ea8ebbd40e2334a7c"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-slip-reserve",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-slip-reserve-1.0.0.tgz",
+    "sha256": "968caa4e94d0645bafb87a35c4a2cb3ef5909ace7478064ac4f2c4ff32e7ecfd"
+  },
+  {
+    "name": "@brajesh31-dev/porcelain-traverse-ui-tile-turn",
+    "version": "1.0.0",
+    "repo": "porcelain-traverse-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/porcelain-traverse-ui/releases/download/v1.0.0/brajesh31-dev-porcelain-traverse-ui-tile-turn-1.0.0.tgz",
+    "sha256": "70d8fb90cc694f8dce25f4d61f0ad0dcabb202084f81fbbe5f863f150275491e"
+  },
+  {
+    "name": "@brajesh31-dev/print-fan",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "print-fan-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/print-fan-v1.0.0/brajesh31-dev-print-fan-1.0.0.tgz",
+    "sha256": "c04cdc8595a8f936abca5c253d5ec7c2e8a822979d1a9373470c8069a5edc218"
+  },
+  {
+    "name": "@brajesh31-dev/product-selection",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-product-selection-1.0.0.tgz",
+    "sha256": "19903f7597d4cc71aad51144647951e812807f9244a0d8b061a0a550ce5b10c0"
+  },
+  {
+    "name": "@brajesh31-dev/proof-flip",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "proof-flip-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/proof-flip-v1.0.0/brajesh31-dev-proof-flip-1.0.0.tgz",
+    "sha256": "226f5dd9d4a671aa20a3473c9656705173ba878fa6f4274f974466cb85e4462e"
+  },
+  {
+    "name": "@brajesh31-dev/proof-loupe",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "proof-loupe-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/proof-loupe-v1.0.0/brajesh31-dev-proof-loupe-1.0.0.tgz",
+    "sha256": "754e2591784614a1f5a39ab830a8391a876910d5135259ed8c6a67c944d50b40"
+  },
+  {
+    "name": "@brajesh31-dev/proof-signoff",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "proof-signoff-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/proof-signoff-v1.0.0/brajesh31-dev-proof-signoff-1.0.0.tgz",
+    "sha256": "46ab7d6f79c6e4dfd9767a1f3f5fd6ea5c64d23c548c6cce8ca80db1be2dc8dc"
+  },
+  {
+    "name": "@brajesh31-dev/pulpkit-ui",
+    "version": "1.0.2",
+    "repo": "pulpkit-ui",
+    "tag": "v1.0.2",
+    "url": "https://github.com/brajesh31-dev/pulpkit-ui/releases/download/v1.0.2/brajesh31-dev-pulpkit-ui-1.0.2.tgz",
+    "sha256": "10bf1d73831afa691b514693a9cc3b13eb6eab3aa765edc235a884d6ff1f26ac"
+  },
+  {
+    "name": "@brajesh31-dev/quay-notes",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-quay-notes-1.0.0.tgz",
+    "sha256": "f1f51a6b004bc8651b0e56bf9b1e15a523aae2cf74d8a8710ed93053d8ce5b23"
+  },
+  {
+    "name": "@brajesh31-dev/radar-ping",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-radar-ping-1.0.0.tgz",
+    "sha256": "ce67186411380f72526874180870c1e18bb9bd7b55d1ce532bfed16afeb1bdd2"
+  },
+  {
+    "name": "@brajesh31-dev/rainprint-press-ui",
+    "version": "1.0.0",
+    "repo": "rainprint-press-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rainprint-press-ui/releases/download/v1.0.0/brajesh31-dev-rainprint-press-ui-1.0.0.tgz",
+    "sha256": "8d6846667bce9cfaa2cb6cf2be58a38832cc6b6fad5cd7972d857a88b981d3e1"
+  },
+  {
+    "name": "@brajesh31-dev/rainprint-press-ui-bleed-guide",
+    "version": "1.0.0",
+    "repo": "rainprint-press-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rainprint-press-ui/releases/download/v1.0.0/brajesh31-dev-rainprint-press-ui-bleed-guide-1.0.0.tgz",
+    "sha256": "a0e0e166c7c7221948bc1345f3b5839c5e68a090028898d20317793ef617f11c"
+  },
+  {
+    "name": "@brajesh31-dev/rainprint-press-ui-edition-count",
+    "version": "1.0.0",
+    "repo": "rainprint-press-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rainprint-press-ui/releases/download/v1.0.0/brajesh31-dev-rainprint-press-ui-edition-count-1.0.0.tgz",
+    "sha256": "98f090c0e3f2b2933c0bea66cad0583809e7157ffa580e9e0eba452c595f30da"
+  },
+  {
+    "name": "@brajesh31-dev/rainprint-press-ui-registration",
+    "version": "1.0.0",
+    "repo": "rainprint-press-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rainprint-press-ui/releases/download/v1.0.0/brajesh31-dev-rainprint-press-ui-registration-1.0.0.tgz",
+    "sha256": "5f3908f956a9f201795a89ab0c080cd139ffbb9f8f21e50edb9ea536d380e3e8"
+  },
+  {
+    "name": "@brajesh31-dev/reference-ledger",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "reference-ledger-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/reference-ledger-v1.0.0/brajesh31-dev-reference-ledger-1.0.0.tgz",
+    "sha256": "b64c4796c1a6926fa025af32f4aa1b51a10899b58fbb599b6897d4b50918427e"
+  },
+  {
+    "name": "@brajesh31-dev/registration-dial",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "registration-dial-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/registration-dial-v1.0.0/brajesh31-dev-registration-dial-1.0.0.tgz",
+    "sha256": "9835894c53020f7e0cb87c1e3978b9e248c6318d3edb243a24c51be2277ee869"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-1.0.0.tgz",
+    "sha256": "8dbc9b25a06de0670c633b458607f2a6ad9e20a61097de2f9c2b3ff6382d3266"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-dew",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-dew-1.0.0.tgz",
+    "sha256": "f98892ea7a6b3d9d79698aa74017860b4f3e1c7487f96f435900a92f3d874d99"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-gust",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-gust-1.0.0.tgz",
+    "sha256": "e761e385f552a5aff1b03d436da46ff2763aa59fc25b6d6d4a84ed2557675891"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-lens",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-lens-1.0.0.tgz",
+    "sha256": "7263bd545742daad17dfd96a104460f53077942ed440f5b2397e7ba8be363f3f"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-mist",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-mist-1.0.0.tgz",
+    "sha256": "070f8cd3a53de2b0b33a58223c7aeb8c8aebb828fbf6af390f3f25ab318a5c01"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-rain",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-rain-1.0.0.tgz",
+    "sha256": "4edfd10942d0dbfd9087ebfa76e4aaf295249ed329c4a0133e56174ed95c76ba"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-relay",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-relay-1.0.0.tgz",
+    "sha256": "63a661344b9cf519bb51b7510621aba52d8d1474ab204df1547e085a9cd0287b"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-shutter",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-shutter-1.0.0.tgz",
+    "sha256": "f8ec291cfa334282606202e0e7674b5a53f763bfc2d4ddc148f093f2a937208d"
+  },
+  {
+    "name": "@brajesh31-dev/relay-canopy-ui-vane",
+    "version": "1.0.0",
+    "repo": "relay-canopy-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relay-canopy-ui/releases/download/v1.0.0/brajesh31-dev-relay-canopy-ui-vane-1.0.0.tgz",
+    "sha256": "0feb21ee5a516e13fb6be27c892292daa0e569ce4a33194873f2a6814acaa7e4"
+  },
+  {
+    "name": "@brajesh31-dev/review-triage-tray",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "review-triage-tray-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/review-triage-tray-v1.0.0/brajesh31-dev-review-triage-tray-1.0.0.tgz",
+    "sha256": "af63c7f4e7142a82ea70680089fab8e152b8926796e006e15bc22a0f2d46b289"
+  },
+  {
+    "name": "@brajesh31-dev/revision-spine",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "revision-spine-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/revision-spine-v1.0.0/brajesh31-dev-revision-spine-1.0.0.tgz",
+    "sha256": "844e9e4265b60f7f384365dff878f3f5b2fcdd96a49c5730133d5e08f62ba769"
+  },
+  {
+    "name": "@brajesh31-dev/rime-atrium-ui",
+    "version": "1.0.0",
+    "repo": "rime-atrium-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rime-atrium-ui/releases/download/v1.0.0/brajesh31-dev-rime-atrium-ui-1.0.0.tgz",
+    "sha256": "b4cb4c36ec7c376b57fe2f366c83eb7032bfdc6e4c62a87e3be85cf98f37a46d"
+  },
+  {
+    "name": "@brajesh31-dev/rime-atrium-ui-dose-budget",
+    "version": "1.0.0",
+    "repo": "rime-atrium-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rime-atrium-ui/releases/download/v1.0.0/brajesh31-dev-rime-atrium-ui-dose-budget-1.0.0.tgz",
+    "sha256": "222769db861f5648b56cb93f389781dc8e35aa7eb4ee833707ae9e6455d6c74e"
+  },
+  {
+    "name": "@brajesh31-dev/rime-atrium-ui-frost-vent",
+    "version": "1.0.0",
+    "repo": "rime-atrium-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rime-atrium-ui/releases/download/v1.0.0/brajesh31-dev-rime-atrium-ui-frost-vent-1.0.0.tgz",
+    "sha256": "60270a92088b9069d32624baca1c408d14a06a0a68c361ff685467c03cb51ab4"
+  },
+  {
+    "name": "@brajesh31-dev/rime-atrium-ui-light-window",
+    "version": "1.0.0",
+    "repo": "rime-atrium-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/rime-atrium-ui/releases/download/v1.0.0/brajesh31-dev-rime-atrium-ui-light-window-1.0.0.tgz",
+    "sha256": "d9cd52be238714f0d2767a9c6351c39c701f7384ffdc5c8488595b83db779152"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-1.0.0.tgz",
+    "sha256": "bdf6631456f32ceeb1e35bcdc678732c0a983dff0cf3c2c577b449ff3ea0aa67"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-aperture-wheel",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-aperture-wheel-1.0.0.tgz",
+    "sha256": "af6c9b24d8b5286ea9e4132a7ef3e420ee081230fa75369af6cbf5cc6101b9c2"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-declination-yoke",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-declination-yoke-1.0.0.tgz",
+    "sha256": "6c5a3409d02b3970555eee9e342740ac623a17f578c9580caf83fb64c0451b95"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-finder-reticle",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-finder-reticle-1.0.0.tgz",
+    "sha256": "4da5d9b22273310c324453ddc54e26fcaa0333ef367c74d63bf3e84bcdb8fd83"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-occultation-mask",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-occultation-mask-1.0.0.tgz",
+    "sha256": "7d476353368cbe7a9730fe6f0bd083a760bb49c040e0c6b8ed9d71216da060c4"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-parallax-slider",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-parallax-slider-1.0.0.tgz",
+    "sha256": "be98712abf6d19b54e279e5680b45694229cd92fe42deba85bf26bfa8de079ea"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-spectral-grating",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-spectral-grating-1.0.0.tgz",
+    "sha256": "59bd1f891793b57e1ef1ab04c78ae3638d2dc47f95d06287bfdf84f3c8560720"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-star-catalog",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-star-catalog-1.0.0.tgz",
+    "sha256": "c02ee2814ee32d3d18e4760db5707ed239505312a297c514602f5bf2f3d53b82"
+  },
+  {
+    "name": "@brajesh31-dev/sable-observatory-ui-transit-clock",
+    "version": "1.0.0",
+    "repo": "sable-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sable-observatory-ui/releases/download/v1.0.0/brajesh31-dev-sable-observatory-ui-transit-clock-1.0.0.tgz",
+    "sha256": "34a0d5998c718b486a4612cb1813b2163c13c24d18837c8267f39164614f19ad"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-1.0.0.tgz",
+    "sha256": "5d16d05a6dd31f8a9e2599d64fc8fa41761fbbac461f83613047509a69a475cd"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-caption",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-caption-1.0.0.tgz",
+    "sha256": "0e6405fafa273afd85a655070f263cdb7e3263102ddb346857255ae05a955da7"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-contact",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-contact-1.0.0.tgz",
+    "sha256": "1276641361bcddc991f3f1602f28e5fbead2284d72a75f6292152a4490b5e27a"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-contrast",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-contrast-1.0.0.tgz",
+    "sha256": "5dee3b0d7157a2d47dba2106a7765a8268ba163396dec09fe965b9ce9f49e53f"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-crop",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-crop-1.0.0.tgz",
+    "sha256": "636aa9503e6179198fff43675303b9ce420e4807ba20066511233b377b892417"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-cue",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-cue-1.0.0.tgz",
+    "sha256": "480de442b9a1120862aa631ad64929d903587a07a9d761fe5e9eec1eff78ae2f"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-dialogue",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-dialogue-1.0.0.tgz",
+    "sha256": "27afb57c0339801d81943bafa3ba7196cdc71522ab8eca779be9ba177fd63dfd"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-frames",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-frames-1.0.0.tgz",
+    "sha256": "f029839ceed501a45d2e9ea282d6366011535a804ec4f48f04b5ec8c3547d244"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-names",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-names-1.0.0.tgz",
+    "sha256": "b6706399784ade420c5be36724a9b669f8a16e9d44df7b711022c7d0dc750516"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-slate",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-slate-1.0.0.tgz",
+    "sha256": "9b6022f614ac21a5e1b42c6cee990b3b656ecd50c5785d8ee86057f5e02add53"
+  },
+  {
+    "name": "@brajesh31-dev/screenprint-relay-ui-timeline",
+    "version": "1.0.0",
+    "repo": "screenprint-relay-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/screenprint-relay-ui/releases/download/v1.0.0/brajesh31-dev-screenprint-relay-ui-timeline-1.0.0.tgz",
+    "sha256": "eb1e663e0ff6099c11c06fae649154f0b5cb003113f2a9aab605329ccf4c7f0c"
+  },
+  {
+    "name": "@brajesh31-dev/scroll-3d-slider",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-scroll-3d-slider-1.0.0.tgz",
+    "sha256": "4d7481a297045fc203581fa359079f0a04ce868978a50a70f837d2f9358c9da8"
+  },
+  {
+    "name": "@brajesh31-dev/scroll-card-stack",
+    "version": "1.0.0",
+    "repo": "foliodepth-ui",
+    "tag": "scroll-card-stack-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/foliodepth-ui/releases/download/scroll-card-stack-v1.0.0/brajesh31-dev-scroll-card-stack-1.0.0.tgz",
+    "sha256": "e5c0cb0c3398a18a91a1f16e712bd2ffd3b186354270f91e2e2f222fc9c6be81"
+  },
+  {
+    "name": "@brajesh31-dev/scroll-stack",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-scroll-stack-1.0.0.tgz",
+    "sha256": "33fe2f5465488458918cb043205633a38d7552065a653b14b673940c84f46ee2"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-burnish-traverse",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-burnish-traverse-1.0.0.tgz",
+    "sha256": "0aa0d6cf0179439ce2d2375cef4aa1e1c748ea5a2fb5c610a5fca31c1309810f"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-grain-loupe",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-grain-loupe-1.0.0.tgz",
+    "sha256": "215cee25413bec30841956fbd214675d0cda0f204f8cc8b7a6fe1ac2639f51d2"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-ink-dilution",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-ink-dilution-1.0.0.tgz",
+    "sha256": "9744015a0dd8901ee2f0800a668df3b476d67e76b4a029e7135e3e5bcc231bfe"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-layer-proof",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-layer-proof-1.0.0.tgz",
+    "sha256": "93d30d61a96939cc39e1b00ccc3d1c8dc3feb80a4aa9170f02652479dad15ba3"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-paste-gate",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-paste-gate-1.0.0.tgz",
+    "sha256": "f0f40458018405bb060e27c5989605cdf9ede89af4d465b226a6d1da8d015426"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-seal-impression",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-seal-impression-1.0.0.tgz",
+    "sha256": "284a9d292acbd71a1617027bd15e5faaeca8df05ab3380235cf0d94e6393f8f8"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-silk-tension",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-silk-tension-1.0.0.tgz",
+    "sha256": "48b8f37f27675c0f87d1b04877e107a96fd5e88b18c0a269c2f502a81aa1d535"
+  },
+  {
+    "name": "@brajesh31-dev/sealcurrent-ui-stone-cradle",
+    "version": "1.0.0",
+    "repo": "sealcurrent-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/sealcurrent-ui/releases/download/v1.0.0/brajesh31-dev-sealcurrent-ui-stone-cradle-1.0.0.tgz",
+    "sha256": "0848bb581e95750f9dea5582167576a7116e6d0bdd2d2b1d2a7dab1cd7595830"
+  },
+  {
+    "name": "@brajesh31-dev/shelf-date-span",
+    "version": "1.0.0",
+    "repo": "indexwell-ui",
+    "tag": "shelf-date-span-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/indexwell-ui/releases/download/shelf-date-span-v1.0.0/brajesh31-dev-shelf-date-span-1.0.0.tgz",
+    "sha256": "9391e558052a5d79bf45ea74c351ae493bee8cb16774b3b370bbd10999749197"
+  },
+  {
+    "name": "@brajesh31-dev/shelf-pagination",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "shelf-pagination-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/shelf-pagination-v1.0.0/brajesh31-dev-shelf-pagination-1.0.0.tgz",
+    "sha256": "bfa22f49c72f6f724d50d38837d103ea319b2e0474d3af397641ae0c8fc733ee"
+  },
+  {
+    "name": "@brajesh31-dev/shoji-reservoir-ui",
+    "version": "1.0.0",
+    "repo": "shoji-reservoir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/shoji-reservoir-ui/releases/download/v1.0.0/brajesh31-dev-shoji-reservoir-ui-1.0.0.tgz",
+    "sha256": "94f0120774f5d5deba073a968523d0a297e43fba5103da8ae5f9e06742fe2018"
+  },
+  {
+    "name": "@brajesh31-dev/shoji-reservoir-ui-overflow-memory",
+    "version": "1.0.0",
+    "repo": "shoji-reservoir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/shoji-reservoir-ui/releases/download/v1.0.0/brajesh31-dev-shoji-reservoir-ui-overflow-memory-1.0.0.tgz",
+    "sha256": "491600ac9b18b26fa0563fa8cb789d9656a1626fa16c9d3297bc7fafd4f9483b"
+  },
+  {
+    "name": "@brajesh31-dev/shoji-reservoir-ui-rain-yield",
+    "version": "1.0.0",
+    "repo": "shoji-reservoir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/shoji-reservoir-ui/releases/download/v1.0.0/brajesh31-dev-shoji-reservoir-ui-rain-yield-1.0.0.tgz",
+    "sha256": "229206b844f57980e00e4da124c6c8d10c511caaed00c041ea1af67dbd3b7b94"
+  },
+  {
+    "name": "@brajesh31-dev/shoji-reservoir-ui-reserve-divider",
+    "version": "1.0.0",
+    "repo": "shoji-reservoir-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/shoji-reservoir-ui/releases/download/v1.0.0/brajesh31-dev-shoji-reservoir-ui-reserve-divider-1.0.0.tgz",
+    "sha256": "24bd27fbc15b473e7e4dac90d59d3aac54d222059a2ce9da2d4430f85998d94d"
+  },
+  {
+    "name": "@brajesh31-dev/shoreline-faq",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-shoreline-faq-1.0.0.tgz",
+    "sha256": "543e98d9fc1be595de7059cfe512b60ac5dfe7d49c49462104ff45fa8d549a72"
+  },
+  {
+    "name": "@brajesh31-dev/signature-map",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "signature-map-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/signature-map-v1.0.0/brajesh31-dev-signature-map-1.0.0.tgz",
+    "sha256": "3fa94c392a1b04a9472dc73e6e5abb44e0696549b42f12f00d2d50b1822518f7"
+  },
+  {
+    "name": "@brajesh31-dev/slate-causeway-ui",
+    "version": "1.0.0",
+    "repo": "slate-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/slate-causeway-ui/releases/download/v1.0.0/brajesh31-dev-slate-causeway-ui-1.0.0.tgz",
+    "sha256": "e782a4d7aa05c18c8843f63e5d124b99459182bc78666f6ae220b14fe76ee1b1"
+  },
+  {
+    "name": "@brajesh31-dev/slate-causeway-ui-datum-switch",
+    "version": "1.0.0",
+    "repo": "slate-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/slate-causeway-ui/releases/download/v1.0.0/brajesh31-dev-slate-causeway-ui-datum-switch-1.0.0.tgz",
+    "sha256": "8f615a2aa8512f35af1249976aea8106550a80bbe2de8ba97922f9c94f06c11c"
+  },
+  {
+    "name": "@brajesh31-dev/slate-causeway-ui-lock-stages",
+    "version": "1.0.0",
+    "repo": "slate-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/slate-causeway-ui/releases/download/v1.0.0/brajesh31-dev-slate-causeway-ui-lock-stages-1.0.0.tgz",
+    "sha256": "206e4abd4ceb478b49f81d1680f6dd738458ec93d7c379fef248cb16d9d5c00a"
+  },
+  {
+    "name": "@brajesh31-dev/slate-causeway-ui-reach-bracket",
+    "version": "1.0.0",
+    "repo": "slate-causeway-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/slate-causeway-ui/releases/download/v1.0.0/brajesh31-dev-slate-causeway-ui-reach-bracket-1.0.0.tgz",
+    "sha256": "a3efb725677d727a3ac5259dc6650511356b1e1af85d5d24f7bbb47cb5ef7f17"
+  },
+  {
+    "name": "@brajesh31-dev/soot-binding-ui-sheets",
+    "version": "1.0.0",
+    "repo": "soot-binding-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/soot-binding-ui/releases/download/v1.0.0/brajesh31-dev-soot-binding-ui-sheets-1.0.0.tgz",
+    "sha256": "a701f0d9a211d8f3e4d6ddc092bdde950fc762ea2b6d85f141cbf25c8f7347fd"
+  },
+  {
+    "name": "@brajesh31-dev/soot-binding-ui-spine",
+    "version": "1.0.0",
+    "repo": "soot-binding-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/soot-binding-ui/releases/download/v1.0.0/brajesh31-dev-soot-binding-ui-spine-1.0.0.tgz",
+    "sha256": "a26125a9e2abb5191716924276fbba59ddac988f8d17b7d0687e5f07c2d943dc"
+  },
+  {
+    "name": "@brajesh31-dev/specimen-arc",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "specimen-arc-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/specimen-arc-v1.0.0/brajesh31-dev-specimen-arc-1.0.0.tgz",
+    "sha256": "36ef5ca6deb6f9fa3326d9691199a7da773eea8c89c93ee0adecd82acd71f8a8"
+  },
+  {
+    "name": "@brajesh31-dev/specimen-compare",
+    "version": "1.0.0",
+    "repo": "specimen-meridian-ui",
+    "tag": "specimen-compare-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/specimen-compare-v1.0.0/brajesh31-dev-specimen-compare-1.0.0.tgz",
+    "sha256": "fe5d7b4aeced613d2ac09bbbecf79842727c0dbe309c73f384ab03e34a1e6d1f"
+  },
+  {
+    "name": "@brajesh31-dev/specimen-desk",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-specimen-desk-1.0.0.tgz",
+    "sha256": "354ed72528e3a4eb0d157b96c96986468e84bb493ccb72ca171c4eb6ee664ed5"
+  },
+  {
+    "name": "@brajesh31-dev/survey-steps",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-survey-steps-1.0.0.tgz",
+    "sha256": "b1faadd8450d44a5251be855a141a0409a932b49272e09666c077e0b8ed4667c"
+  },
+  {
+    "name": "@brajesh31-dev/swatch-wave-ui",
+    "version": "1.0.0",
+    "repo": "swatch-wave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/download/v1.0.0/brajesh31-dev-swatch-wave-ui-1.0.0.tgz",
+    "sha256": "bab2b944b4dbf901490ef3ab96845158c423cd5b67d9e0d003877267a9cac244"
+  },
+  {
+    "name": "@brajesh31-dev/swatch-wave-ui-color-orb",
+    "version": "1.0.0",
+    "repo": "swatch-wave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/download/v1.0.0/brajesh31-dev-swatch-wave-ui-color-orb-1.0.0.tgz",
+    "sha256": "507d074c45d885c0cd7526db67e73f9c3f3878e4084d36604a0225bd00224db0"
+  },
+  {
+    "name": "@brajesh31-dev/swatch-wave-ui-gradient-editor",
+    "version": "1.0.0",
+    "repo": "swatch-wave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/download/v1.0.0/brajesh31-dev-swatch-wave-ui-gradient-editor-1.0.0.tgz",
+    "sha256": "f273224eb07e60be26aaa557febe5c8df8a5940bad6f5deacaa2596148198b7b"
+  },
+  {
+    "name": "@brajesh31-dev/swatch-wave-ui-hue-strip",
+    "version": "1.0.0",
+    "repo": "swatch-wave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/download/v1.0.0/brajesh31-dev-swatch-wave-ui-hue-strip-1.0.0.tgz",
+    "sha256": "9553454351a9bd330441478151f15d0ca2f60d71066ad095deda1d54cb32d847"
+  },
+  {
+    "name": "@brajesh31-dev/swatch-wave-ui-palette-compare",
+    "version": "1.0.0",
+    "repo": "swatch-wave-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/swatch-wave-ui/releases/download/v1.0.0/brajesh31-dev-swatch-wave-ui-palette-compare-1.0.0.tgz",
+    "sha256": "93f8d4187469ae595c774e4382a7de1ec4d6cf52ade44d71ce44c4f1ec7145ab"
+  },
+  {
+    "name": "@brajesh31-dev/terracotta-spindle-ui",
+    "version": "1.0.0",
+    "repo": "terracotta-spindle-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/terracotta-spindle-ui/releases/download/v1.0.0/brajesh31-dev-terracotta-spindle-ui-1.0.0.tgz",
+    "sha256": "1a0f9de738dfc2743eed5463c5d791c30d722597839e637305b250a8336b607b"
+  },
+  {
+    "name": "@brajesh31-dev/terracotta-spindle-ui-repeat-stencil",
+    "version": "1.0.0",
+    "repo": "terracotta-spindle-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/terracotta-spindle-ui/releases/download/v1.0.0/brajesh31-dev-terracotta-spindle-ui-repeat-stencil-1.0.0.tgz",
+    "sha256": "e2405a47676c9f259af8aa1f232cc11b8213de04927cc3077e26eab3a4a719b4"
+  },
+  {
+    "name": "@brajesh31-dev/terracotta-spindle-ui-thread-order",
+    "version": "1.0.0",
+    "repo": "terracotta-spindle-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/terracotta-spindle-ui/releases/download/v1.0.0/brajesh31-dev-terracotta-spindle-ui-thread-order-1.0.0.tgz",
+    "sha256": "a8e22678d2c4d5274efe7439511c7a04fe73bab002ca419fe3b9c60df9763b7b"
+  },
+  {
+    "name": "@brajesh31-dev/terracotta-spindle-ui-weave-pitch",
+    "version": "1.0.0",
+    "repo": "terracotta-spindle-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/terracotta-spindle-ui/releases/download/v1.0.0/brajesh31-dev-terracotta-spindle-ui-weave-pitch-1.0.0.tgz",
+    "sha256": "b1178d2f18b7a2b1c273866b155607d52003ebf139f20997b00d38bb9e66b740"
+  },
+  {
+    "name": "@brajesh31-dev/thermal-loom-ui",
+    "version": "1.0.0",
+    "repo": "thermal-loom-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/thermal-loom-ui/releases/download/v1.0.0/brajesh31-dev-thermal-loom-ui-1.0.0.tgz",
+    "sha256": "075196cb1dc841ad71cb4b1152d1ecb9e2b70a9a46fe195437176a11392230eb"
+  },
+  {
+    "name": "@brajesh31-dev/thermal-loom-ui-aperture-sampler",
+    "version": "1.0.0",
+    "repo": "thermal-loom-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/thermal-loom-ui/releases/download/v1.0.0/brajesh31-dev-thermal-loom-ui-aperture-sampler-1.0.0.tgz",
+    "sha256": "08b78b505edd6653ac9de95c31ebdd920e64c1d7d70881667b5e25a5a44fbf62"
+  },
+  {
+    "name": "@brajesh31-dev/thermal-loom-ui-band-preview",
+    "version": "1.0.0",
+    "repo": "thermal-loom-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/thermal-loom-ui/releases/download/v1.0.0/brajesh31-dev-thermal-loom-ui-band-preview-1.0.0.tgz",
+    "sha256": "ec92cc3b59da1099d46441828dd55531d0f785cb3797884183273ea19e68d4c9"
+  },
+  {
+    "name": "@brajesh31-dev/thermal-loom-ui-gradient-comparator",
+    "version": "1.0.0",
+    "repo": "thermal-loom-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/thermal-loom-ui/releases/download/v1.0.0/brajesh31-dev-thermal-loom-ui-gradient-comparator-1.0.0.tgz",
+    "sha256": "54fb59f904f74ab7dbea526fc2dba1f2892c5450d8e7bd6c88b7b5679d25da12"
+  },
+  {
+    "name": "@brajesh31-dev/tide-archive",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-tide-archive-1.0.0.tgz",
+    "sha256": "bc00f98260f116292773fc08dac4e8b95998f069970da0186f56b4c056f2d031"
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-ui",
+    "version": "1.3.0",
+    "repo": "tideglass-ui",
+    "tag": "v1.3.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-ui/releases/download/v1.3.0/brajesh31-dev-tideglass-ui-1.3.0.tgz",
+    "sha256": "aa5c41ca55bf69b4664e68956e1476cc08d3f85178d4072d66abae8d2730cc6f"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-1.0.0.tgz",
+    "sha256": "a19b69c2da70dca50b4fb85e9b50a69b5a1bf4f29a69b4636dfea21232b90c39"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-attribution-tally",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-attribution-tally-1.0.0.tgz",
+    "sha256": "f56432873949e9abc0d3e7d2f1a314c76cfdfb15a6ff27c94f31250acf02971a"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-column-capacity",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-column-capacity-1.0.0.tgz",
+    "sha256": "9c727de664a42139940ee62c055a4268060fd38dbae15c4b1dc303476599564c"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-coverage-checklist",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-coverage-checklist-1.0.0.tgz",
+    "sha256": "79ea04873ff620b75e4afda861bc7701211d23d2256877eae406cc72cf951378"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-deadline-order",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-deadline-order-1.0.0.tgz",
+    "sha256": "ebd179d2a401196887a99060f41802458f9f1ec9928fd39f1c50a81f0a2e3ad4"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-edition-window",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-edition-window-1.0.0.tgz",
+    "sha256": "ba2d5af292832a35e1e52aa3d0243b5d8ae14998d6afea351216ef4f56a0cc45"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-fact-check-ledger",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-fact-check-ledger-1.0.0.tgz",
+    "sha256": "06c62f99e913ee36ccc24b23afb097dca50acdd5dc46b9d91fd285cf0abc3301"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-headline-proof",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-headline-proof-1.0.0.tgz",
+    "sha256": "3822efdfb697d53ee66cd55f20b93d7c6b50280f57f5044b40341df93cbe8faf"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-lead-story",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-lead-story-1.0.0.tgz",
+    "sha256": "e3d164d91531b4b78d0569f3b5ba5f6078ffd794b7c68bbf3d4c9cc75ac9acd2"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-photo-crop-loss",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-photo-crop-loss-1.0.0.tgz",
+    "sha256": "6d0dd6b57ab3eda76e481f61f3cd200579d99cc9fff636b02e022ca187b861a6"
+  },
+  {
+    "name": "@brajesh31-dev/tidepost-gazette-ui-reading-time",
+    "version": "1.0.0",
+    "repo": "tidepost-gazette-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tidepost-gazette-ui/releases/download/v1.0.0/brajesh31-dev-tidepost-gazette-ui-reading-time-1.0.0.tgz",
+    "sha256": "80c529c0ceae557adcc338474e3443ca9d098aeaeef01355431d9e701b728911"
+  },
+  {
+    "name": "@brajesh31-dev/trim-gauge",
+    "version": "1.0.0",
+    "repo": "peelward-ui",
+    "tag": "trim-gauge-v1.0.0",
+    "url": "https://github.com/brajesh31-dev/peelward-ui/releases/download/trim-gauge-v1.0.0/brajesh31-dev-trim-gauge-1.0.0.tgz",
+    "sha256": "dd56d5d5e9e982ea239a9a77c88640c7959a606ba81d872fe96913c68891e587"
+  },
+  {
+    "name": "@brajesh31-dev/twine-gallery",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-twine-gallery-1.0.0.tgz",
+    "sha256": "ad1b7056029104de69cf439d1ab019c011fff961dddb33aaae5b12ca4ca14116"
+  },
+  {
+    "name": "@brajesh31-dev/vapordeck-ui",
+    "version": "1.0.0",
+    "repo": "vapordeck-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vapordeck-ui/releases/download/v1.0.0/brajesh31-dev-vapordeck-ui-1.0.0.tgz",
+    "sha256": "c847dcfe9c12b9dfd8fb9b65d95397b3e19ae5435985f76b63f38d236b037de9"
+  },
+  {
+    "name": "@brajesh31-dev/vela-nav",
+    "version": "1.0.0",
+    "repo": "vela-nav",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vela-nav/releases/download/v1.0.0/brajesh31-dev-vela-nav-1.0.0.tgz",
+    "sha256": "27e3abfdee34a39374da88389eeee4648fb7b3048c2afd0051df52417f12d5ad"
+  },
+  {
+    "name": "@brajesh31-dev/verdigris-index-ui",
+    "version": "1.0.0",
+    "repo": "verdigris-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/verdigris-index-ui/releases/download/v1.0.0/brajesh31-dev-verdigris-index-ui-1.0.0.tgz",
+    "sha256": "539753a1a91d1470a0d782b4a88c91ceb432349f520c0be9bc2c99b4044936e2"
+  },
+  {
+    "name": "@brajesh31-dev/verdigris-index-ui-orbit-index",
+    "version": "1.0.0",
+    "repo": "verdigris-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/verdigris-index-ui/releases/download/v1.0.0/brajesh31-dev-verdigris-index-ui-orbit-index-1.0.0.tgz",
+    "sha256": "3024715a398d5e59061e20da73b03207e98844006c81558ad5c7c8be29feb13a"
+  },
+  {
+    "name": "@brajesh31-dev/verdigris-index-ui-provenance-tags",
+    "version": "1.0.0",
+    "repo": "verdigris-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/verdigris-index-ui/releases/download/v1.0.0/brajesh31-dev-verdigris-index-ui-provenance-tags-1.0.0.tgz",
+    "sha256": "0d607e148b27826b8c3fcc38d6ee03c21f885b6d3ad1129d222231be79148884"
+  },
+  {
+    "name": "@brajesh31-dev/verdigris-index-ui-specimen-label",
+    "version": "1.0.0",
+    "repo": "verdigris-index-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/verdigris-index-ui/releases/download/v1.0.0/brajesh31-dev-verdigris-index-ui-specimen-label-1.0.0.tgz",
+    "sha256": "3afd462b2fe43ab46054d7394d57f2b78373793d0902b93b952d37591d48943c"
+  },
+  {
+    "name": "@brajesh31-dev/vermilion-switchboard-ui",
+    "version": "1.0.0",
+    "repo": "vermilion-switchboard-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vermilion-switchboard-ui/releases/download/v1.0.0/brajesh31-dev-vermilion-switchboard-ui-1.0.0.tgz",
+    "sha256": "1aa1a85dd2e42f5c535c47dba693d193a79ba9c44443526a5ff85f91c057ea63"
+  },
+  {
+    "name": "@brajesh31-dev/vermilion-switchboard-ui-cue-counter",
+    "version": "1.0.0",
+    "repo": "vermilion-switchboard-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vermilion-switchboard-ui/releases/download/v1.0.0/brajesh31-dev-vermilion-switchboard-ui-cue-counter-1.0.0.tgz",
+    "sha256": "ec7e26a60f81d38da152707a7ee24678b4ceaa62e8974ca2b255d8968112a878"
+  },
+  {
+    "name": "@brajesh31-dev/vermilion-switchboard-ui-pan-trim",
+    "version": "1.0.0",
+    "repo": "vermilion-switchboard-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vermilion-switchboard-ui/releases/download/v1.0.0/brajesh31-dev-vermilion-switchboard-ui-pan-trim-1.0.0.tgz",
+    "sha256": "c92eb0b15c58e2e2044b297a2b2afcdecf98f94e05a0b4859eda14d4f7fef2bd"
+  },
+  {
+    "name": "@brajesh31-dev/vermilion-switchboard-ui-signal-matrix",
+    "version": "1.0.0",
+    "repo": "vermilion-switchboard-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/vermilion-switchboard-ui/releases/download/v1.0.0/brajesh31-dev-vermilion-switchboard-ui-signal-matrix-1.0.0.tgz",
+    "sha256": "53f487e2da13cbf78c6d544e826d895fa61d3c12506b96a22da274ff774fc92c"
+  },
+  {
+    "name": "@brajesh31-dev/vertical-gallery",
+    "version": "1.0.0",
+    "repo": "strata-roll",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/strata-roll/releases/download/v1.0.0/brajesh31-dev-vertical-gallery-1.0.0.tgz",
+    "sha256": "a038d402b8cea5f6233b623d75d38bac207e20768bd97173bca8dda8b495c8a1"
+  },
+  {
+    "name": "@brajesh31-dev/video-flow-carousel",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-video-flow-carousel-1.0.0.tgz",
+    "sha256": "b16d2c986a0dc8d84589bb4a9388773e865946c1c02db542d4a30f6b90824ffc"
+  },
+  {
+    "name": "@brajesh31-dev/video-slide-show",
+    "version": "1.0.0",
+    "repo": "night-arc-carousel",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/night-arc-carousel/releases/download/v1.0.0/brajesh31-dev-video-slide-show-1.0.0.tgz",
+    "sha256": "fe8377f971fdd5d0e22b238dbe21df90a62ad8ed64f3e07ca0beddb53ecf92fc"
+  },
+  {
+    "name": "@brajesh31-dev/watermark-lift",
+    "version": "1.0.0",
+    "repo": "pocketfold-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/pocketfold-ui/releases/download/v1.0.0/brajesh31-dev-watermark-lift-1.0.0.tgz",
+    "sha256": "bc0c1a5407477d990570afa1718415a98c1f7d04dd8d04bdd2ee333f71e6627d"
+  },
+  {
+    "name": "@brajesh31-dev/wayfinder-questions",
+    "version": "1.0.0",
+    "repo": "headland-cards",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-wayfinder-questions-1.0.0.tgz",
+    "sha256": "3ebf5cff7ae6198a5bbee4445e8e38f148fae955fa8843d66027a47a44f69da5"
+  },
+  {
+    "name": "@brajesh31-dev/world-clock",
+    "version": "1.0.0",
+    "repo": "afterlight-book-flip",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-world-clock-1.0.0.tgz",
+    "sha256": "081b7d9323bfdfa052fd71f736cfce7138735851d6879267e39cd4afb8888f23"
+  }
+]
