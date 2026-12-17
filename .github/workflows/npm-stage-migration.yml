@@ -1,0 +1,48 @@
+name: Stage verified public GitHub packages on npm
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/npm-stage-migration.yml']
+permissions:
+  contents: read
+concurrency:
+  group: npm-staging-migration
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.repository == 'brajesh31-dev/afterlight-book-flip' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Install pinned npm without publishing credentials
+        run: npm install --global npm@11.21.3 --registry=https://registry.npmjs.org --ignore-scripts
+      - name: Check release archive checksums, names, versions, and contents
+        run: python3 scripts/npm-stage-migration.py prepare .github/npm-stage-manifest.json "$RUNNER_TEMP/npm-migration"
+      - name: Stage inspected packages, without approval or publication
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_BOOK_FLIP_TEMP }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$NODE_AUTH_TOKEN"
+          umask 077
+          cfg="$(mktemp "$RUNNER_TEMP/npm-stage.XXXXXX")"
+          trap 'rm -f -- "$cfg"' EXIT
+          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$cfg"
+          export NPM_CONFIG_USERCONFIG="$cfg"
+          python3 scripts/npm-stage-migration.py stage .github/npm-stage-manifest.json "$RUNNER_TEMP/npm-migration"
+      - name: Keep the non-secret staging audit
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: npm-staging-results
+          path: |
+            ${{ runner.temp }}/npm-migration/prepared.json
+            ${{ runner.temp }}/npm-migration/stage-results.json
+          if-no-files-found: ignore
