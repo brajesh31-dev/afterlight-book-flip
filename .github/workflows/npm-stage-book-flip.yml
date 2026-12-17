@@ -1,0 +1,42 @@
+name: Stage the Book Flip npm release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/npm-stage-book-flip.yml']
+permissions: {}
+concurrency:
+  group: npm-stage-book-flip
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.repository == 'brajesh31-dev/afterlight-book-flip' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Prepare the reviewed public release archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error --retry 2 --max-time 45 \
+            'https://github.com/brajesh31-dev/afterlight-book-flip/releases/download/v1.0.0/brajesh31-dev-book-flip-1.0.0.tgz' \
+            -o "$RUNNER_TEMP/book-flip.tgz"
+          printf '%s  %s\n' '460998f0df310915cccb555ba2f4d4d24ec40cc8d296ff7bb06fc236a1e8c7db' "$RUNNER_TEMP/book-flip.tgz" | sha256sum -c
+          tar -xOzf "$RUNNER_TEMP/book-flip.tgz" package/package.json > "$RUNNER_TEMP/book-flip.json"
+          node -e 'const p=require(process.argv[1]); if(p.name!=="@brajesh31-dev/book-flip" || p.version!=="1.0.0" || p.private || p.scripts || p.dependencies) process.exit(1)' "$RUNNER_TEMP/book-flip.json"
+          npm install --global npm@11.21.3 --registry=https://registry.npmjs.org --ignore-scripts
+      - name: Stage the verified version, never approve or publish it
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_BOOK_FLIP_TEMP }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$NODE_AUTH_TOKEN"
+          umask 077
+          cfg="$(mktemp "$RUNNER_TEMP/npm-stage.XXXXXX")"
+          trap 'rm -f -- "$cfg"' EXIT
+          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$cfg"
+          npm --userconfig "$cfg" stage publish "$RUNNER_TEMP/book-flip.tgz" \
+            --registry=https://registry.npmjs.org --access=public --ignore-scripts --tag=latest
