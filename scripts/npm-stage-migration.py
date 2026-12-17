@@ -13,7 +13,7 @@ SCOPE = "@brajesh31-dev/"
 STABLE = re.compile(r"^[0-9]+\.[0-9]+\.[0-9]+$")
 LIFECYCLE = {"preinstall", "install", "postinstall", "prepare", "prepack",
              "postpack", "prepublish", "prepublishOnly", "publish", "postpublish"}
-EXCLUDED = {"opening-cue-register", "book-flip"}
+EXCLUDED = {"opening-cue-register"}
 SENSITIVE = re.compile(rb"(?:-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----|npm_[A-Za-z0-9]{30,}|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{25,}|AKIA[A-Z0-9]{16})")
 
 def fail(reason):
@@ -25,7 +25,7 @@ def report(entry, state, **info):
 def validate(entry):
     name=entry["name"]; version=entry["version"]; repo=entry["repo"]
     if not name.startswith(SCOPE) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]*",name[len(SCOPE):]) or name[len(SCOPE):] in EXCLUDED:
-        fail("invalid, retired, or separately staged name")
+        fail("invalid or retired package name")
     if not STABLE.fullmatch(version) or not re.fullmatch(r"[a-f0-9]{64}",entry["sha256"]):
         fail("invalid stable version or checksum")
     if not re.fullmatch(r"[A-Za-z0-9._-]+",repo) or not re.fullmatch(r"[A-Za-z0-9._-]+",entry["tag"]):
