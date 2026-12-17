@@ -1,0 +1,44 @@
+name: Check npm staging capacity
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/npm-stage-capacity.yml']
+permissions:
+  contents: read
+concurrency:
+  group: npm-staging-migration
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.repository == 'brajesh31-dev/afterlight-book-flip' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Verify the next eligible public release
+        run: |
+          npm install --global npm@11.21.3 --registry=https://registry.npmjs.org --ignore-scripts
+          python3 scripts/npm-stage-migration.py prepare .github/npm-stage-capacity.json "$RUNNER_TEMP/npm-capacity"
+      - name: Attempt one stage and show the registry’s reason on failure
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_BOOK_FLIP_TEMP }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$NODE_AUTH_TOKEN" || { echo 'No stage-only credential'; exit 1; }
+          dir="$RUNNER_TEMP/npm-capacity"
+          f="$(jq -er '.[0] | select(.state=="ready") | .file' "$dir/prepared.json")"
+          if npm view '@brajesh31-dev/fieldplate-asymmetrical-grid' version --registry=https://registry.npmjs.org --fetch-retries=0 2>/dev/null | grep -Fx '0.0.0-stage'; then
+            echo 'Existing staging placeholder found; no duplicate stage sent.'
+            exit 0
+          fi
+          umask 077
+          cfg="$(mktemp "$RUNNER_TEMP/npm-stage.XXXXXX")"
+          trap 'rm -f -- "$cfg"' EXIT
+          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$cfg"
+          npm --userconfig "$cfg" stage publish "$dir/$f" --registry=https://registry.npmjs.org --access=public --ignore-scripts --tag=latest
