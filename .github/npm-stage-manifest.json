@@ -1,53 +1,5 @@
 [
   {
-    "name": "@brajesh31-dev/enamel-orbit-ui-wire-loop",
-    "version": "1.0.0",
-    "repo": "enamel-orbit-ui",
-    "tag": "v1.0.0",
-    "url": "https://github.com/brajesh31-dev/enamel-orbit-ui/releases/download/v1.0.0/brajesh31-dev-enamel-orbit-ui-wire-loop-1.0.0.tgz",
-    "sha256": "1656178fe132d3e0e3cbdcd309fe424e8a0ab3460b35893947b543414ac3f063"
-  },
-  {
-    "name": "@brajesh31-dev/exhibit-filter",
-    "version": "1.0.0",
-    "repo": "specimen-meridian-ui",
-    "tag": "exhibit-filter-v1.0.0",
-    "url": "https://github.com/brajesh31-dev/specimen-meridian-ui/releases/download/exhibit-filter-v1.0.0/brajesh31-dev-exhibit-filter-1.0.0.tgz",
-    "sha256": "01335e546a0d56e1c5d98cd8d062969d739021cb14087bddf424ed0078ad247c"
-  },
-  {
-    "name": "@brajesh31-dev/exhibition-sequence",
-    "version": "1.0.0",
-    "repo": "lantern-ledger-ui",
-    "tag": "exhibition-sequence-v1.0.0",
-    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/exhibition-sequence-v1.0.0/brajesh31-dev-exhibition-sequence-1.0.0.tgz",
-    "sha256": "3d805c93d1e0cd9586539129f552de93a7c0ca75e37dac94756c6e7372e68455"
-  },
-  {
-    "name": "@brajesh31-dev/expand-image-cards",
-    "version": "1.0.0",
-    "repo": "headland-cards",
-    "tag": "v1.0.0",
-    "url": "https://github.com/brajesh31-dev/headland-cards/releases/download/v1.0.0/brajesh31-dev-expand-image-cards-1.0.0.tgz",
-    "sha256": "29602aec16768271a764557e31f4d0075272a17ef8cea85772be1e5b6b0db7a2"
-  },
-  {
-    "name": "@brajesh31-dev/exposure-ledger",
-    "version": "1.0.0",
-    "repo": "lantern-ledger-ui",
-    "tag": "exposure-ledger-v1.0.0",
-    "url": "https://github.com/brajesh31-dev/lantern-ledger-ui/releases/download/exposure-ledger-v1.0.0/brajesh31-dev-exposure-ledger-1.0.0.tgz",
-    "sha256": "6fd4e7148310e595f0a161fa030cd3b950c9cc20393138220d51a10658fd4890"
-  },
-  {
-    "name": "@brajesh31-dev/feldspar-lab-ui",
-    "version": "1.0.0",
-    "repo": "feldspar-lab-ui",
-    "tag": "v1.0.0",
-    "url": "https://github.com/brajesh31-dev/feldspar-lab-ui/releases/download/v1.0.0/brajesh31-dev-feldspar-lab-ui-1.0.0.tgz",
-    "sha256": "42b6362a88cdfd5051293b474053b8eed4fd6c38cea822f3ab849dde9fc4d787"
-  },
-  {
     "name": "@brajesh31-dev/feldspar-lab-ui-mass-ledger",
     "version": "1.0.0",
     "repo": "feldspar-lab-ui",
