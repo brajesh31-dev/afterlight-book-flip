@@ -1,0 +1,74 @@
+[
+  {
+    "name": "@brajesh31-dev/fieldplate-asymmetrical-grid",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-asymmetrical-grid-0.2.1.tgz",
+    "sha256": "b8ed98be480b5d8029d2773db30765c746829c80113733e8b2961de20bd50a85",
+    "asset": "fieldplate-asymmetrical-grid-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-glass-folder",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-glass-folder-0.2.1.tgz",
+    "sha256": "49d64d4d2bf6c4f66cf4c6876ff3cd28f89c12c0b7da33a802a51edf0ef3a741",
+    "asset": "fieldplate-glass-folder-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-image-tunnel",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-image-tunnel-0.2.1.tgz",
+    "sha256": "c0c8d8c3384b2dc320f522dfe85df99c963f25359f0c4ed0c957c81d83070925",
+    "asset": "fieldplate-image-tunnel-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-index-viewer",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-index-viewer-0.2.1.tgz",
+    "sha256": "cff3377510fe18ffb84fb1c4ed7c2457205055819d6f985cd3ddf7b9f6b2a234",
+    "asset": "fieldplate-index-viewer-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-motion-contact-cards",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-motion-contact-cards-0.2.1.tgz",
+    "sha256": "8923a40804582c2b9c1cbc74006a35cc3b6c262fd3b252c47a521fb1e36b3713",
+    "asset": "fieldplate-motion-contact-cards-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-page-turn-album",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-page-turn-album-0.2.1.tgz",
+    "sha256": "5f56f13b0927b732076e9ff58d5982d16a70406b9b3c967e69ec00a2532ade62",
+    "asset": "fieldplate-page-turn-album-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-photo-dispatch",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-photo-dispatch-0.2.1.tgz",
+    "sha256": "5d4e5e34c07a583a0786289a451f4fa2d87ff08d54bd094ca8bc99b89a316bcb",
+    "asset": "fieldplate-photo-dispatch-0.2.1.tgz"
+  },
+  {
+    "name": "@brajesh31-dev/fieldplate-spatial-gallery",
+    "version": "0.2.1",
+    "repo": "fieldplate-gallery-grid",
+    "tag": "v0.2.1",
+    "url": "https://github.com/brajesh31-dev/fieldplate-gallery-grid/releases/download/v0.2.1/fieldplate-spatial-gallery-0.2.1.tgz",
+    "sha256": "ff5ee09ec68ab3b963d13d9af2738a18305207316c3dbf55f188ded544824372",
+    "asset": "fieldplate-spatial-gallery-0.2.1.tgz"
+  }
+]

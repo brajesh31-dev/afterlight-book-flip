@@ -31,7 +31,10 @@ def validate(entry):
     if not re.fullmatch(r"[A-Za-z0-9._-]+",repo) or not re.fullmatch(r"[A-Za-z0-9._-]+",entry["tag"]):
         fail("invalid source repository or tag")
     file=f"brajesh31-dev-{name[len(SCOPE):]}-{version}.tgz"
-    if entry["url"] != f"https://github.com/brajesh31-dev/{repo}/releases/download/{entry['tag']}/{file}":
+    source_file=entry.get("asset",file)
+    if source_file not in {file,f"{name[len(SCOPE):]}-{version}.tgz"}:
+        fail("unrecognized release asset name")
+    if entry["url"] != f"https://github.com/brajesh31-dev/{repo}/releases/download/{entry['tag']}/{source_file}":
         fail("source outside the verified owner release")
     return file
 
