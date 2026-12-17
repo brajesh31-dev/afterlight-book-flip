@@ -120,6 +120,9 @@ def run_stage(prepared):
             result.append(dict(record,state="not_staged",reason=kind))
             if kind in {"E401","E403","E429","EOTP","ENEEDAUTH"}:
                 print(f"Stopping on npm access or rate response: {kind}",flush=True)
+                for line in msg.splitlines():
+                    if re.match(r"^npm error (?:401|403|429) ", line):
+                        print(re.sub(r"npm_[A-Za-z0-9_-]+", "[redacted]", line)[:420],flush=True)
                 tail=prepared[len(result):]
                 result.extend(dict(x,state="deferred") if x["state"]=="ready" else x for x in tail)
                 break
