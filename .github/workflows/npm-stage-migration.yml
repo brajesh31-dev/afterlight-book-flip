@@ -1,5 +1,5 @@
 name: Stage verified public GitHub packages on npm
-# Continue stage-only after the 100 previous versions became public.
+# Resume the remaining verified staging queue; npm approval stays with the owner.
 on:
   push:
     branches: [main]
