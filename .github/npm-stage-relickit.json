@@ -1,0 +1,389 @@
+[
+  {
+    "name": "@brajesh31-dev/relickit-council",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-council-1.0.0.tgz",
+    "sha256": "f4f486a764b0d3166ab208816a1fad69a0cbe4e1282e859042fc7afb89bb0448",
+    "integrity": "sha512-ttYdf69DnNaUvErPmEtMQh+Rse6Mr3uw2VCl0aHPlgzzNcyyURpHcRjdquW4yJfm8vW3PXBhKT9w5TzYAR+Osg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-eye",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-eye-1.0.0.tgz",
+    "sha256": "b54d959a5ac93d2a2c2908383920859ae2c9fe642d1158c3ea43deddfa5d4ac3",
+    "integrity": "sha512-JkeFhBj34NvJ7o4bo6liUwCIO3KzVetHDEOvIKW5rY/h0SJwWoxLn8a39l9j11kqvHEP4wwt6aNnMgHNrp+HGw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-ring",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-ring-1.0.0.tgz",
+    "sha256": "37a7fa2f1d90aac041e22ec74022601308437436648d2610b6c9d07be02389dd",
+    "integrity": "sha512-JmvaviwaJQHrXvry3MSmMR3zOCrsdsOfzDbBizEJz2Ko+oNHR94P3GDvlm/NQVKpIPuRSVcZ9+IkP/Aw6M3BjQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-gate",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-gate-1.0.0.tgz",
+    "sha256": "b75c9d3a29e88be576bb9916d3d83a3f0a0479aecf2e210c22dd6afd990fd0ac",
+    "integrity": "sha512-rCVGue0YH8Fbsc8ypcqTXFujy2w6VGnDoEtT7xnMyt/Vauon3oKAEZ4YmMfmBWRvjmty81Ml54Ck++kVDwff7g=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-door",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-door-1.0.0.tgz",
+    "sha256": "34175371dfafc8b6cc28207c7552cf94444a529109942b642b02b4ce0654c607",
+    "integrity": "sha512-E9e/v6R3s89c1y9LKQDoRbuw7glV/B2zT6yT9snDWtHAf43LBVFGKaWFWpUjIt5v0OpKYaGA1B7VYfP93BWTpA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-sword",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-sword-1.0.0.tgz",
+    "sha256": "716910a5885d65b8f54b70bf4a1014a3956c8b31ba62b9e994aea4c1a7432608",
+    "integrity": "sha512-1ZTkpKJOFfZmnhW0092L/nD7dDVhiL3bk5oRGj0bjFhI+8G96H1YZ3VoFIiNiz/xBXQ9zdn3jqk8h8QARyV7/Q=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-glass",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-glass-1.0.0.tgz",
+    "sha256": "0059e6cbc20de82249d023dca5260392f309a6af8b421f941530e3d8a102627c",
+    "integrity": "sha512-utD+8RPWKPLQ4kyBd7bNIk4EL9yg5q+WcHOH7fBWP5l0/BosAqBUHsbU9ysMx3emmejCUbw9SQV7rz1lcPzv+g=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-bread",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-bread-1.0.0.tgz",
+    "sha256": "4b95fb4c5169921045f071a121b29e1184c843649ba72d1ba4529aff33326a2a",
+    "integrity": "sha512-WOPd9AhW6FGaMdhANtHBuaVECeMgjwf6SDahMxwRGIuU5EtBDC49hjntfMaL/AvUOCEET0hHdFSoYSXDOedIEg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-pool",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-pool-1.0.0.tgz",
+    "sha256": "8556ba29d64867775f8c9b4c08ffa849a56e89cd323c4c27d3e7ef1d00a30444",
+    "integrity": "sha512-ktVltrkrhy+YrvqJW6FcxJwYrz2+CxcjHFx26KTpTxfaYLrJNarBlxfVqCp7bBlTNU7LFMD3kCQYP7NO+vl2Zg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-moth",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-moth-1.0.0.tgz",
+    "sha256": "3468fb6ad66e74389928af1c6f84a079c304518e292dd32a5728dae1a7fa8075",
+    "integrity": "sha512-x4VCM1BSMyaXF2sAwLvEgcippMLVmneXj2GVP7hcW11gPzw/MoWNq5euxYCxZb7jVBHjld+Qgp/lHSRDQepu7w=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-dam",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-dam-1.0.0.tgz",
+    "sha256": "9d1cb6244a1b584e4087ff67913daa646e4767df3aa91b95c3e42d29b278fc6b",
+    "integrity": "sha512-Vib7vRVODJpj5ojlwt4iPPDRBvU91PhuAHjdtC58xEYilVATtFz51mmiqfpy1wVAHqarOyQN0nDTH51ZmGXQtA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-bell",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-bell-1.0.0.tgz",
+    "sha256": "140e77a3d79511537abe0865b6197fed6d4d7390b88c487e1b35fdb965115f6d",
+    "integrity": "sha512-LiJctQux9amSfFo+CpHsmURUUw4vQbcUPYVxWm6a7ieQJ51952PMlq3lrz7gvlPyeeFey4dn9eCNsJGh7wa5rA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-reveal",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-reveal-1.0.0.tgz",
+    "sha256": "648774e46c2318f725399b5d4d004729484ca7c8f8af3248820fae5c19d374e3",
+    "integrity": "sha512-1Vg4JQjoqpUTNt6WRL/3ubCujZSr7V3868XVAfT5EeKJ7jwmgpra1+YII7KAxha1XcQJXiBg3glZ2+uidCaWLA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-type",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-type-1.0.0.tgz",
+    "sha256": "e87bb304d3aa6f2dd2cd1297180dd8f2a6c5db00e99de85846ac1d31428cf357",
+    "integrity": "sha512-nBCGMjxAMPgfZvcCgD2+oviAUQy1QTpGKqJ5/s15vvF3rV4JjAE+GdmarODCkcKFWV8BWA3H+fdSil+XTqqy2Q=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-refresh",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-refresh-1.0.0.tgz",
+    "sha256": "f100cfa400b5245ed2b074243399175dee1abfd70ebc09d57b1cdb784f8fa5e5",
+    "integrity": "sha512-RVhva2nH0s+j7EvVz55iAHLbyGrzBCm/ANjZvp/re7Jzl8zCr/8szI5hG+Ft3zk+k346V+tg+7G++gR8eSSbAQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-timer",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-timer-1.0.0.tgz",
+    "sha256": "b8326d882d9a208ed4aea3b7b93848982a19da1238c7255519d640b0546b6a11",
+    "integrity": "sha512-YZ7YZQPJxdW9FljQKFCiC8DxhCr3QfWXffYfmmvAi6RBV66xKVgS53ChFSIuvNGGtNyMjBsXrOi/CXZuvVxgnA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-music",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-music-1.0.0.tgz",
+    "sha256": "9d9e1cfdef3bd6fae8cfecb82b12c6bd4767cc16b1cda18b34cc2e08051791d7",
+    "integrity": "sha512-eyDTAMTkLRmljEmm2hGXP5zgmkua+/2LIIKloUObofqOk1ayzCh6784vy6h6ZmZIN9HtI2oTGVlz7dWTAOQajA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-stereo",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-stereo-1.0.0.tgz",
+    "sha256": "6652f2bfe81ee71bf7aba2af98bf27a42c85fc1c34806b6c1164b3d2d96affa2",
+    "integrity": "sha512-G6iARX+z5JeGqF9HeKVKGhPqx2wNqT8kefI1ILIBNIVriMWrqJ16boGHUOkq+BjtSAXpJNsuy0kM/wFMc4YVOQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-rain",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-rain-1.0.0.tgz",
+    "sha256": "e28f83e4c78d9f060b94b3f642e968b90e11c4d4070a47494ced41310f975076",
+    "integrity": "sha512-8Uo5mwe/9usB0ny1pyyWsXlNAbQXSfIJ414Ku1JZo3aTHOVmB6EV474Dg2eFpgLpDyd+hWOsOUznbyYi01COTQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-send",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-send-1.0.0.tgz",
+    "sha256": "12c0fa0cba5eb1eed484d51a159a6e2eb14888a8ccf2ca8b84d4664a8d03a9ea",
+    "integrity": "sha512-WrA29iwaypsfB6ZD5a/v0ySdc1KBJEJHTycM1dZuriEphb5TtLOe28OGP661r+a9OCD+ipd9h/uVy/w0zqNaKg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-focus",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-focus-1.0.0.tgz",
+    "sha256": "1491281babbc684b392012e85ef07f0b7f13a510d9a85b27d782d172b43b8fd8",
+    "integrity": "sha512-QgpbjUJWIKbSSFsXz5j0ctxyFnz2FRKWHac8a/PQ9pBnQ7MrlupSYgcTyX7tg+Xt0E2MCDdVXVlzuLXwlhVsaQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-lock",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-lock-1.0.0.tgz",
+    "sha256": "7f758f2416ffb835b1bca1fc9a672adababa27399a433ea303eb4db0476dc22f",
+    "integrity": "sha512-jYrnVey/0AV6UAdB6hYlzwABssxDshRyxT6EqEHD2X5K4lH+f56Djfz+6QXGVSo0CkhgHzg/8BrLxVhS+OL+Sw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-archive",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-archive-1.0.0.tgz",
+    "sha256": "b1a668d9647a781a84bffd2b6397714f575b9ecf2d66be44a6a7cab654f9efe2",
+    "integrity": "sha512-GXM/XT9ispU8mBzUs4WNEac+OtbZEUNxBiOLAixQp/byy8lQN7bQSeDIv/UFmOaSynRYtdZHgw2OlWgozBHoaw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-ward",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-ward-1.0.0.tgz",
+    "sha256": "22209f0acb6f184987e23d4f0190d6404ae941d37f12a085ebd3934d93b745f6",
+    "integrity": "sha512-WUwmmlq7rNYzSCeRzFVKUwkw85hDCT9DJOM0i63Oh8GyO5egoklOsyLBYpETgNwSQEjqr51PQKyPwG/okzK2OQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-gallop",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-gallop-1.0.0.tgz",
+    "sha256": "b0312a85eb72c58c5efa2af8a5311753dbf1d96d1e6f0fffb3e910527b1634d4",
+    "integrity": "sha512-oGOwbgxblc3CllYWg0yLI0O6f7eJGYoPO/bvyO0De0bBLA2g3QwRxLel8GEJIfR1yfW39ybt6KnWFvOfhYVz4g=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-furnace",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-furnace-1.0.0.tgz",
+    "sha256": "7d979bbb8bd98d319dab527ed1f95672327e3c92e4c14680ec6656ef65c80811",
+    "integrity": "sha512-T8PE9FoHir8NCCpeyoCp5fJ54k/BAWNBXeCzzOo/hhWwazCN7tx3kNFFZ9iLLX0bezt+rd8vBuo4e2VdQSFaJQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-rally",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-rally-1.0.0.tgz",
+    "sha256": "0b352e26cf8abda1f182cc8a118c15b38faf30a0dae0262aac04891848e25c2a",
+    "integrity": "sha512-FfFhrMgc9kKrYICva405AiQd5U1P6xgUKgiWkAenusvDGnCQIMaplXqwEg6tL3Blp+xCchT7sx93jRABpzbaiQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-wayfinder",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-wayfinder-1.0.0.tgz",
+    "sha256": "58502a43e7789cda48a77a5f7b6d34bcf641e90bc451d671cbe53698317f478b",
+    "integrity": "sha512-AZIGfiMivnwp9gCu9YgjhZmneu9WsCEjVMgShMtHJjMm9iam61VRwuRgw+bFbCsasjJJT6PoVkwE6trTht8gIw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-field-seal",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-field-seal-1.0.0.tgz",
+    "sha256": "5e091965c7242d53797a844a09e17a1dcbce5bd0689541961ed7cd8c54cd628a",
+    "integrity": "sha512-q/TKaaeW8PivDHujj9jXeY+6Ck3/zS3mc7wJZQwrf/PkMZeO0JQ6ttj6BBcZqNYtyMEqwMPC9uhMVgOIscGUZg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-travel-loom",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-travel-loom-1.0.0.tgz",
+    "sha256": "4e884b2a9a49cd983df7243cb418ddf0d9fd7573e46923f192ace067d4934a3a",
+    "integrity": "sha512-WCpVRrvs0VUUIw5ON8AfhaMapNg8YcjVGl4BE1z+A3Wj5IKEjNg72N0aWwzkEN71iTNiyE58za2hWhM+dVPlqA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-lamplighter-collar",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-lamplighter-collar-1.0.0.tgz",
+    "sha256": "8001d52c42d004a9f32f39e7f06ed5e911ceb49ce8db6d133afd9f11941f3cfd",
+    "integrity": "sha512-WhylBrFyZVUvNolq3IzEkHQai9iZeG8M2UrVg43G6WWX7FsuI7zSWqahBBm461B93CyioUGwyF6/lp7aBkQHIw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-portage-pins",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-portage-pins-1.0.0.tgz",
+    "sha256": "95d3d5dacc70bffafca09fda285ff6bbb4269d3328cb4f06cf0a92d89c4a6ac5",
+    "integrity": "sha512-msGyNc2OIli8PVifGrV3oSXdM6WagIPRNlUMzKsYQjX4PnOIxePbSH1+gd65wKmV1RCPXS/s2Q39qXtxyibnQA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-scribes-folio",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-scribes-folio-1.0.0.tgz",
+    "sha256": "c5cbc49f3d7a76b840abf04e42ad029c6d9c40662a889477228c26ab7393a437",
+    "integrity": "sha512-XX80xMgX0V9mFiE9bnLlgn7k9NMVbxhLHDv9XKv7LrX5oM3rTFhdROMgUj3GF0nR9qXZVxsLR72fQ9u496fz0A=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-archivists-index",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-archivists-index-1.0.0.tgz",
+    "sha256": "606e9d076d9e730cea5aff1aadb5c6020bc3ca9f94609c067a26aa3df5e3dba2",
+    "integrity": "sha512-entgs00dNg8I/QFHBgoVAJHL+izwAcOh+iVjXspIJhR1KriyRuHY3bsfNQnkcIKaFAFOJ4xousdIYOl77yFCEA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-market-balance",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-market-balance-1.0.0.tgz",
+    "sha256": "d6c84c0afb7aa46566bf88fc77d16e40a89792aed866db25ab70b15f825687f7",
+    "integrity": "sha512-7gs7cKcELTR3MKFt0vAqGSCOLU6K1i3AIUNuBI/FSgW8Oja90hxbrMneAvNuARIGrBgoCriMl/jGPgNOKuVvig=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-courier-inlay",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-courier-inlay-1.0.0.tgz",
+    "sha256": "3a0c0b339c141055da72ef4bb342f67907874b60d792eb0fe5b40ad4804a201b",
+    "integrity": "sha512-WZtS5bSfezlFECmGP+dKl/97z9Xl/pbjmlwjR+BxIGPGrnr6AS3hzBz2KuEVEoAsdZgahvi/7kz/j9tGSNgvkw=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-signal-pennant",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-signal-pennant-1.0.0.tgz",
+    "sha256": "b7bc8b4db7cf64e6dddaecee65cd9075514d4bab8312f659ad87020e7e332165",
+    "integrity": "sha512-KsHVQBBt9tPR7BX821SG4GdOXa6w/kYilES3vdhXBkYjkUHDG4iCdwFH9kZLGoGgwRQuUhFzn5SASkYB894e3g=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-sundial-register",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-sundial-register-1.0.0.tgz",
+    "sha256": "647d4c8ecaeca5fe816f5cef339c38266780d6a15a731029690151a4c44fe54d",
+    "integrity": "sha512-VzV/GDlQpXZouLfbA9hh653o2zNETmV2JmyE/X0QAF4Q/+QbD2zs0y8ZmWEvnF5WfTD65I+2O3PgQjxtkz+iAg=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-kiln-watch",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-kiln-watch-1.0.0.tgz",
+    "sha256": "ae64ff6ce949856d44caa91f92a10a3a824f19d9b15cf29b7e6e8c728a234079",
+    "integrity": "sha512-oWOYG2Yz6fntSawp5OslQAn0U99O6a8VgFUWXrBNpR3VNciRxRtyhThEnRHvrezX/858whd5UHVsqlTctYcTIA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-quillline",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-quillline-1.0.0.tgz",
+    "sha256": "74dfc8693177a74b0faecc401af99177688c1736d6a80135b897303ab922231d",
+    "integrity": "sha512-oN+hIxee2eIUJtug1FQkPATIrbK+ebAaEQDkjzaI+5EnZbHZX3/WTkjN11GbN0Ns3DpnainQgQ2W/CIuAqzcPA=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-tally-stones",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-tally-stones-1.0.0.tgz",
+    "sha256": "c61eb58dcfb0e3e9e66d6b806140c39f98dc89339f08a3fdaa0a64335efed864",
+    "integrity": "sha512-of2OJsYblQWFcqWOsVvrC9BuAc8nkdLO4IZ5dsPZ3g7LMdbbihISbMvGEZVf/Ns35kHgjARtsumQRitSRHw2Ag=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-glasswright-mosaic",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-glasswright-mosaic-1.0.0.tgz",
+    "sha256": "1e6d3c74dc7bef8560d8f77519d563a8cb29d234ec4a746b1f9e2c82e935dcaf",
+    "integrity": "sha512-/6doLQTS3VSxS9OQhEGMcqNuNkWoPq6aor8JRAFDWZWZeBeVh2alp++TkCDR0k7QxpGA3aApUMMTCJrZfQNIJQ=="
+  },
+  {
+    "name": "@brajesh31-dev/relickit-ui",
+    "version": "1.0.0",
+    "repo": "relickit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/relickit-ui/releases/download/v1.0.0/brajesh31-dev-relickit-ui-1.0.0.tgz",
+    "sha256": "96e99284718e1de7f7c4cebc8f1f03f021935a1aea940cadfecf13524f5ebef8",
+    "integrity": "sha512-RbJYrmamqKWtAuJONR2B0Uy1WfepVShucE1nS2GUgaeyR7Y/Va3x4UsnDZJ21FKClwXUx5ovuiRWyBIV726dvA=="
+  }
+]
