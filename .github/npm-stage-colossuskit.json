@@ -1,0 +1,290 @@
+[
+  {
+    "name": "@brajesh31-dev/colossus-password",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-password-1.0.0.tgz",
+    "sha256": "46ab8130bcf9668f3fa63fc80ef895d4b29b21d02807e0879062b626d57c164f",
+    "integrity": "sha512-oSFG2HUWnlM7Xw59WDhrPNlWDgbwFf/Lyr4B+31qMox50VjdpxeDVWYxvYHxOAH0ZKrg8bSy5Lp/JLDwGpAKnA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-accordion",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-accordion-1.0.0.tgz",
+    "sha256": "349c9466d1a8fb0dcfcc0fbc4ae7903a73c3009b4911a81062837c2f25e3791f",
+    "integrity": "sha512-YKfQbs9/4HCciAT2Izw07iKvt1dKfA+HmxfDGG6RS8seaFBgz1SuQpjQgKEgnrorzri+C+XkHeqabfnh+IX+7Q=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-progress",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-progress-1.0.0.tgz",
+    "sha256": "a19d6a64c42540289787383c736cd6ee17a07e39010a8502927f6f11d6f145ac",
+    "integrity": "sha512-6RsFCZNTn46RLoQhdD/b176YvXSjfpRcdl1G9GVyYiY4lvhBTW9eOLn4bfYnoST7+TgTJ7nq4t7x/Rl5PH7L/Q=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-drop",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-drop-1.0.0.tgz",
+    "sha256": "7fc92c5402d90fadd135ae0cfe4ebdc1af26bb43c42d7a270fc16e6e9bdf1bca",
+    "integrity": "sha512-AYLnKixawPKjIMmJbKtrwH/rrd47EHYrt4ON9hHbKqtG19i4mO8sNxbiGL/rbKFS5xVd/Km8Mf+SDQgCiLOMTg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-checklist",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-checklist-1.0.0.tgz",
+    "sha256": "c1c816dad1aa72fae0c06a9b40eb5ba21e72742462258eb32002ce1e961f66db",
+    "integrity": "sha512-+cX/QL+muM1/FCzoRCp+7XAr+aCbXS/1b0Q4R6eifYhGb5yl41Lx3UHtlDqYKivtOR95lA8QR0RXNsKNavpMXg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-radio",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-radio-1.0.0.tgz",
+    "sha256": "bfec652f423c8daa1ce2876389357d3250be8c23838981dfa845badc648c374b",
+    "integrity": "sha512-scoHLrIrwFEaNNYU43N9EH3LNNwU5D8x5+EA4VdJET6PTbG3GAWgT4qyHodCx7C92ZtSaYBST7i4W2c4qk8srg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-send",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-send-1.0.0.tgz",
+    "sha256": "fcb6dc363624d340ce3fe13311660b3a1e106fa93a693d6f4af5844dbde2c5e3",
+    "integrity": "sha512-xyxcz09vFhv4lFpXFu04DxEMK/9S0AcT7pRZJAseRCz7QaQzGoNFLM9paiIiJ29okk8eZhs5+0NECuo6ObAg8w=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-agent",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-agent-1.0.0.tgz",
+    "sha256": "2be8ffc10ad91eecd3b113cb348c776b4475bf7f2f13ee57ccec8e57ac22b957",
+    "integrity": "sha512-IFLOL3KWyOeNbn4aa3ZnD+Xzquz22U82+KED/yrO6AIXptnDKjKy5mliKOrw5Rr9dzK3n4ZG7RDeIkbiwPNG0A=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-volume",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-volume-1.0.0.tgz",
+    "sha256": "2019609257a21456ed82618b2f1b0d437d4e5c0e2719dc72e6d68f052260a399",
+    "integrity": "sha512-tdP3B0kd+p6lZ1eeGgWWdMS0+Tl4LFuXMok6PoRn68gmm8COkS9hHzLLblGESO1YJuRShmJixx2h0YZtXBxHLg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-rating",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-rating-1.0.0.tgz",
+    "sha256": "fda28237267d3b43b068128b86cfb7301ac9ed2b58515b9682789684422c22e8",
+    "integrity": "sha512-hhYFCMkNdh2LW6E2wk/2pJJe7yzqRlZVMI087gyHF28bPVKAJ/6MLxWlWjGuiY22ru9Z8pmlfDXqGJIHLF7knA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-night",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-night-1.0.0.tgz",
+    "sha256": "706fd3368c77db76371ddc75c383cb55238ee49bb5d61cbf19c8e448c668ba24",
+    "integrity": "sha512-YVWyZ+8SRRLDgQjR0ZNWLp0T9k7NPr2o9XWZJKdU1B0SWH0XEtBY2OXt6h5o1KLHePv/+tXgAG7G26f1FcUKqg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-takes",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-takes-1.0.0.tgz",
+    "sha256": "06f0ab1968a34e8545773f45344a939c04914234cbe57bc323d378dde2174e77",
+    "integrity": "sha512-oTCKMJqj0FekaNcoif4jV625rrs/QnacS88YlshgRz3iosGytbb3a3gfKTNm0UelyLXkyfUDvqDNql4c5ZaJSw=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-trim",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-trim-1.0.0.tgz",
+    "sha256": "32b1246bf700e04eb05e93d36b9f48eb3c8c5c4089fa4561364b4bcfbad6ec16",
+    "integrity": "sha512-Fa5bWjGJotfcfUTzZT6a+nzXk/lrJS2t0Duoi7Fc7yJXBlL9mFjwc1PW2CMM2T0WJjQKqU8do+KOSxcTJTUeSg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-aperture",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-aperture-1.0.0.tgz",
+    "sha256": "755815d22f4b5f52729a962cb7ec694acf2db00db9c448e8ac4b5269bfac0ceb",
+    "integrity": "sha512-yimufbovNzmhbsM+2vhpDpLKRyhLNqupNvS7K6v0DAceW8F61Ig22YSqS8yX1S+wcaTv8qas2NbwnIrDSIuIIw=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-weather",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-weather-1.0.0.tgz",
+    "sha256": "23bb2f8f2bcc592e83043b1508618fa827c0c538da47953fe68431f6ae9c6776",
+    "integrity": "sha512-PzNG/36faPVuY0SYtk39RLpBFx+boKMj1fMjC8+E0dk2k5XK1uIRd56f9117vmQgQFInguphXlkPX7sBZKxoIw=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-scrub",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-scrub-1.0.0.tgz",
+    "sha256": "34a281f95bee17e3be9a306c2bfc42e5c1d6199dcc8436ac6ca99c61b5ec939a",
+    "integrity": "sha512-u+xsNGlEZDHGD1pWlrKWyqAlYS8e44Vs3o9yK3yjegCv1xpqtBPUcftGUwTueoTx9QtKM7Zr3EL4cB+DgCw7gw=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-ticket-punch",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-ticket-punch-1.0.0.tgz",
+    "sha256": "619b514010d50744e521736e9f098574284f86440bf11632f5522a57c2a0e38f",
+    "integrity": "sha512-N9eW4I6cWds5dVOBeSPHbmPw2dEPOEfeIjxG5b2EbYftJni79fud4u19Fpk0sO7H6/BG5mke24YYXyYryZYoRg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-splice-tray",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-splice-tray-1.0.0.tgz",
+    "sha256": "4b3b238adf78e3b37073067234fb468e7fa92837c17983c1760153939556fb62",
+    "integrity": "sha512-9YDlyTSvXVRrAkqACTEZrw/djy2ArLLWcX0KiTR26xUkobpbzEYD/ehZxjoPoOrJjEnmE9GhgGR5rVNmu81ZvA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-marquee-index",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-marquee-index-1.0.0.tgz",
+    "sha256": "f722726bc0e670c8bec815e276e16b7ddc7cd54178b6091a76c07b8ac394525a",
+    "integrity": "sha512-j6mnMg2Rqj6PAdZIVxtvGUNY7zwcPnZzxZJjzjsMjMHmC2/P1LKRrtPkiyvKkXQohWb/culMOACaHlIOqJeGpQ=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-seat-map",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-seat-map-1.0.0.tgz",
+    "sha256": "b809db9e0c98095ce6388cf1e426eda493d1677e5dfd64c97269d943110f2557",
+    "integrity": "sha512-14lVeIyx2tl3pVfLqgBseKzte0W5awTJht/y5FtJpPCvDdvVfDgo+uERcthRXqecuYPvIjiPMUuxKikU2Sxhkg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-frame-compare",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-frame-compare-1.0.0.tgz",
+    "sha256": "87fc5b0b4314b8c88fd2d1d91ce9cda5d36dfecf25870f4a05ad8d60ce227828",
+    "integrity": "sha512-sJV/mBEsihszU/BJ3VcWD7f324hYLEK6MHAiWuuY7qzJBKtkBwXrxmD2j8LD1R16Z2nDZ0Es8NYjs60ijDv1cQ=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-subtitle-frame",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-subtitle-frame-1.0.0.tgz",
+    "sha256": "ae97acbbdb6869bb04f222e8cefa311e251cc26f3a00dc61393b0bd031dbae68",
+    "integrity": "sha512-/mX58qq0UmQwoVW3hSm6s0O4S8sESEBpvPbypC8FZWJPhLDN9orYp2nN+YjkwwrccT3S0ioxzq9ukhDDrFux1w=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-intermission-clock",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-intermission-clock-1.0.0.tgz",
+    "sha256": "1b274487b4c0cb700c7545abe22c71fffc2cde2f46398fa8dfcb9a4babc6caa2",
+    "integrity": "sha512-aTxMIqrTA7O3b6AufQJVNRcKZAtnPAtygIyIgxOsPINMjfeIgQ+vWPa63+KJxG3uk5jHIpjt68/lkYUyRRGbxg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-soundstage-marker",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-soundstage-marker-1.0.0.tgz",
+    "sha256": "36b0842140e39e370a8d231200281d3bdd0b7891c071481412a959917b89f812",
+    "integrity": "sha512-QOewWbiuY890dFtgUAvkHIl6r300ESRfVi06Xku/j3nSnC0IphbQ8QY2q4/yC+pZhD0GmAsPwnCXNGlxD1hPNA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-program-pocket",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-program-pocket-1.0.0.tgz",
+    "sha256": "52b7277e77257cf929334886ce12adc16d386f302119eb3408b448ab9bff7ef5",
+    "integrity": "sha512-6mXijTxHBS7HQFOZDxIGduYu1Jet2kMhe2zxPQ0bMu8OhY3x4MAjALB0XsMvv7iiadxlUYbw4LsDXALLRPf26A=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-billboard-calendar",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-billboard-calendar-1.0.0.tgz",
+    "sha256": "c900e18c7c385951da07667bb0dda6190daf0063238619e7c17261336ff55339",
+    "integrity": "sha512-xp+WACoqjiRvWVXy4CyaMER99Eo/UFYCR3OL4uG9Db5F+uqb2ohsG/1c0Vj9fosqm60BUPQCVX3cSU5IfwFlfA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-poster-rack",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-poster-rack-1.0.0.tgz",
+    "sha256": "f531ba6c25a8fba5feb1325d67d821161344f04c3d4add3bd6b36dedef9b6b88",
+    "integrity": "sha512-1DowHpa7fWDrFWt8U3S/aG6E8C5VEmZojtbomGKkgbm698v/ZYSKYVa9DapZAYg9sokjtjyW3XiVrzIccNfPZg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-reel-label-press",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-reel-label-press-1.0.0.tgz",
+    "sha256": "105df79dfa43a14ea9df1975dc8801ce1e690a5814441bdd98435e50fb0d1816",
+    "integrity": "sha512-2IVXSHiMuejh4Q4NPl+o5OOYLQs5QS44obX7EvpIpdQFu8O1j92Th90OmKCmvvhqK5KJntle2WSU2qywduru6A=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-cue-points",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-cue-points-1.0.0.tgz",
+    "sha256": "6d4f07e5d2ad4387853818d8911b56f285f035e125f262d1af9e04c3d0c9228d",
+    "integrity": "sha512-WHSs7G2wnfeCPa1OW/UJxP+yp2okEzKJILscVYIRuVHZSy3+cSHoQ1JyXbIMnpCfMX+7jS26s0RbRJ7BcXhrfg=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-patch-bay",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-patch-bay-1.0.0.tgz",
+    "sha256": "e16957135ba3d04d97e6c92bc38d51517921d4b9b94879802211f097cc2b046b",
+    "integrity": "sha512-gIZZ3ngewzHlzPAIN7Em7jsqCbr3K7BOmvgqzu2Dl0LO8MvteCRdZZ731ys0qWrNo4eTocZTBRnIHo4EZLsUVA=="
+  },
+  {
+    "name": "@brajesh31-dev/colossus-lens-loupe",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossus-lens-loupe-1.0.0.tgz",
+    "sha256": "78652ef642f53b81d58333dc5926764a6af55ccd525cd5afa20efe7ad9882342",
+    "integrity": "sha512-vCsmBHxd1BsqJNCUMmAlkV2ztc6KoWoIjvWuVmJVmOpWPMpK8wBcgaUJPBWMSBdbps7D6+7SqxAztYyUQT35mw=="
+  },
+  {
+    "name": "@brajesh31-dev/colossuskit-ui",
+    "version": "1.0.0",
+    "repo": "colossuskit-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/colossuskit-ui/releases/download/v1.0.0/brajesh31-dev-colossuskit-ui-1.0.0.tgz",
+    "sha256": "fc0dbefb414b90864d9924dd584f726efb65a6cedbc93bde0e1f5a0de00d26e8",
+    "integrity": "sha512-VET9yeibrz+Bpz3u81fOImO4SsX2cO9xbx0YXgTncbwxU8xjXuDHc/8khXY/ox6rnZGa57hafMgoV1Il8P/ZBg=="
+  }
+]
