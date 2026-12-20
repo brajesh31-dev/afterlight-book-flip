@@ -1,0 +1,62 @@
+name: Stage verified ColossusKit v1.0.0 packages on npm
+on:
+  push:
+    branches: [main]
+    paths: ['.github/npm-stage-colossuskit.json']
+permissions:
+  contents: read
+concurrency:
+  group: npm-staging-migration
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.repository == 'brajesh31-dev/afterlight-book-flip' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Verify the official queue, archives, and existing registry versions
+        run: |
+          set -euo pipefail
+          q=.github/npm-stage-colossuskit.json
+          jq -e 'length == 32 and ([.[].name]|unique|length)==32 and all(.[]; .repo=="colossuskit-ui" and .tag=="v1.0.0" and .version=="1.0.0" and (.name | test("^@brajesh31-dev/(colossus-[a-z0-9-]+|colossuskit-ui)$")) and (.integrity | test("^sha512-[a-zA-Z0-9+/=]+$")))' "$q"
+          python3 - "$q" <<'PY'
+          import concurrent.futures, json, sys, urllib.request, urllib.error, urllib.parse
+          def check(p):
+              u=f"https://registry.npmjs.org/{urllib.parse.quote(p['name'],safe='@')}/{p['version']}"
+              try:
+                  with urllib.request.urlopen(u,timeout=20) as r:m=json.load(r)
+                  assert m['dist']['integrity']==p['integrity'], 'Different published bytes: '+p['name']
+              except urllib.error.HTTPError as e:
+                  if e.code!=404: raise
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as e:
+              list(e.map(check,json.load(open(sys.argv[1]))))
+          PY
+          npm install --global npm@11.21.3 --registry=https://registry.npmjs.org --ignore-scripts
+          python3 scripts/npm-stage-migration.py prepare "$q" "$RUNNER_TEMP/colossuskit-npm"
+          jq -e 'length==32 and all(.[]; .state=="ready" or .state=="already_public")' "$RUNNER_TEMP/colossuskit-npm/prepared.json"
+      - name: Stage exact versions only; never approve or publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_BOOK_FLIP_TEMP }}
+        run: |
+          set -euo pipefail
+          test -n "$NODE_AUTH_TOKEN" || { echo 'Stage-only authentication unavailable'; exit 1; }
+          umask 077
+          cfg="$(mktemp "$RUNNER_TEMP/colossuskit-stage.XXXXXX")"
+          trap 'rm -f -- "$cfg"' EXIT
+          printf '%s\n' '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > "$cfg"
+          export NPM_CONFIG_USERCONFIG="$cfg"
+          python3 scripts/npm-stage-migration.py stage .github/npm-stage-colossuskit.json "$RUNNER_TEMP/colossuskit-npm"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: colossuskit-v1.0.0-npm-stage-receipt
+          path: |
+            ${{ runner.temp }}/colossuskit-npm/prepared.json
+            ${{ runner.temp }}/colossuskit-npm/stage-results.json
+          if-no-files-found: ignore
