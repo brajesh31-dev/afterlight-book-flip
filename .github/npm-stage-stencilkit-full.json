@@ -1,0 +1,242 @@
+[
+  {
+    "name": "@brajesh31-dev/stencilkit-ui",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-ui-1.1.0.tgz",
+    "sha256": "6f37a45bf9e9d2ea869dbae8ea9464d871da3b207d24701ad0a2195aa4e91876"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-on-air",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-on-air-1.1.0.tgz",
+    "sha256": "9192c2fe6554028061fa4c5046faff95d95911c7cb36d53c8ecd7be7516358d0"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-cue-light",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-cue-light-1.1.0.tgz",
+    "sha256": "85a6f48ae88d35404723d53e3c41cc8123fe442d8a551efb22cddd02b9f32302"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-patch-bay",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-patch-bay-1.1.0.tgz",
+    "sha256": "bdfcdb747d462ddd16da4f1514f5d392ce9354e987c36bf30adc847dc6bfdf1c"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-take-slate",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-take-slate-1.1.0.tgz",
+    "sha256": "ccf4a5d7a561244b044b1e266e506d6df298b1ebf00b5d07d47b977279d94523"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-signal-sweep",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-signal-sweep-1.1.0.tgz",
+    "sha256": "5323fc7ec8d68a7cfa1d1fc53dbb49aaf3fc9b61d6c09283332197fa7ae5920e"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-splice-mark",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-splice-mark-1.1.0.tgz",
+    "sha256": "1aa3aaaa2da75c2069693dfe27542534b74a2a3c56bbd5f99aaf8dbdc1955fb9"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-monitor-mix",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-monitor-mix-1.1.0.tgz",
+    "sha256": "1cf632323c65c742ac04202cb1dfa87579c1e504ed5648566a94009632962200"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-needle-gauge",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-needle-gauge-1.1.0.tgz",
+    "sha256": "2afc0740a30514e15074924fe0e942c00504fd6e88ba865c9a1a7132977a6c30"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-booth-latch",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-booth-latch-1.1.0.tgz",
+    "sha256": "4b57e0838de0c42e4c4597407b2f4fbcc3878712de388061a138d7ee761aba95"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-recording-armer",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-recording-armer-1.1.0.tgz",
+    "sha256": "b48b97235a83e0abe75f4433596c3fcdb8c6b9bea94900f5cd7c9a70577332c4"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-channel-strip",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-channel-strip-1.1.0.tgz",
+    "sha256": "03b758062e91ebe4c2578ca6042c0707b490b621db329326f5b7173d8b2e6645"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-tape-speed",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-tape-speed-1.1.0.tgz",
+    "sha256": "23a8db8180fd04d36d9c667c46af031537d66d6e132c83ad8991be4f4f2164da"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-dubbing-pair",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-dubbing-pair-1.1.0.tgz",
+    "sha256": "b51bd3a2bc5c2a7a7efcab8d41815bc299ddfab456d93071414264a00e420999"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-cartridge-cradle",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-cartridge-cradle-1.1.0.tgz",
+    "sha256": "533f5c5fa4229368355554ff21ad9a2227a75844c9fc7c653833d9610ef57a1b"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-line-check",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-line-check-1.1.0.tgz",
+    "sha256": "7d8f5fd6ea1a055112d57386f8859322fdabd194d05099434e5a42ede9401e1d"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-dead-air-timer",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-dead-air-timer-1.1.0.tgz",
+    "sha256": "bb0eee6e97ff4e82943f7b329e73c2203bf71ce08e192a989232cd0caeb90f47"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-broadcast-slate",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-broadcast-slate-1.1.0.tgz",
+    "sha256": "cf44326821fbcd6052bd5a1e30dd66fb9dd451dcba3d97a466152a462cabb523"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-assignee",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-assignee-1.1.0.tgz",
+    "sha256": "c924b405d8b62b0be9652cdf13b5daa25144eb6a2b469ebe60cd6b7b5e6f0a7d"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-password",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-password-1.1.0.tgz",
+    "sha256": "007f2d2d540c41d1a438947e328e0b4800fbf927aa60422ee5047b0b903af76c"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-save",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-save-1.1.0.tgz",
+    "sha256": "8815b2d939a479a5e018d61caa4eac698b9c2f3c378e5c0d409f07f5c19e9f3b"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-scratch",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-scratch-1.1.0.tgz",
+    "sha256": "40290ea204aa60ac873d2e60fa220f00d9a8722fa38732e3163a69879e875016"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-mute",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-mute-1.1.0.tgz",
+    "sha256": "b034b2f6ef1febf1bd748c806c4943d173c7757ed9f4ef2a85b6fe750214bb4e"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-undo",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-undo-1.1.0.tgz",
+    "sha256": "cf181527e083d44ca04044c600da1eed9646f2e7d57112da47d69be1bb413b82"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-copy",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-copy-1.1.0.tgz",
+    "sha256": "02792d9270ce888a650d85b0e77ccac5f25b512d0d74612a1e15fd686ff6ca03"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-voice",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-voice-1.1.0.tgz",
+    "sha256": "ab1380c4781719773115fe55a0dc8e0c3e12e5fd209d38ade932a45aebe2cf7e"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-queue",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-queue-1.1.0.tgz",
+    "sha256": "e55a233ef87fd25b660a14b82e49d95a1608fca9eb58484b4d24bc15145f93d8"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-avatar",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-avatar-1.1.0.tgz",
+    "sha256": "20a10db4ffcc6fcd6e2a80f24c9594e51b2af411070eabb7ada74216161fefd7"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-rating",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-rating-1.1.0.tgz",
+    "sha256": "646291be7cb7c497233e00d31a0e995a2714aa9b44213740e753f44e49947551"
+  },
+  {
+    "name": "@brajesh31-dev/stencilkit-theme",
+    "version": "1.1.0",
+    "repo": "stencilkit-ui",
+    "tag": "v1.1.0",
+    "url": "https://github.com/brajesh31-dev/stencilkit-ui/releases/download/v1.1.0/brajesh31-dev-stencilkit-theme-1.1.0.tgz",
+    "sha256": "fbf123beb3b20fec915ce1b680a8b4791f4b07d4ac2bf9aee0a648f0f7f47557"
+  }
+]
