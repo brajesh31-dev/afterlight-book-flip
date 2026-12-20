@@ -1,0 +1,56 @@
+[
+  {
+    "name": "@brajesh31-dev/chase-register-chase",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-register-chase-1.0.0.tgz",
+    "sha256": "2f2ee16929533784f85ed8647f6e49e002c87bd9fb840bcc68af730a429054f8",
+    "integrity": "sha512-qfazk1CjL3Dd38Wo7pHBZ6UvoS37hDQm/M4K8u0P6RM12Z3L3K7sIRgq+g4uMZISlEx/yGUTLi/SBpY2c010GA=="
+  },
+  {
+    "name": "@brajesh31-dev/chase-ink-knife",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-ink-knife-1.0.0.tgz",
+    "sha256": "5de0a7998e17587902ddf888734e6614d4c8a2440d60c6233fb773267648d49a",
+    "integrity": "sha512-P/y9kaEh8uDRzl02XAhAvpJp3nq5hskMuEpiDJS0tVyctzsNhPYHYSofXZm8qzSBcrjhqx0rJCAVSxbyJH9N2g=="
+  },
+  {
+    "name": "@brajesh31-dev/chase-feed-gauge",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-feed-gauge-1.0.0.tgz",
+    "sha256": "d7601ae471a818de35af4cad23484af44b6e026954297e89b3bdb619d907ce6a",
+    "integrity": "sha512-9+TGkrmVl6wnleLqKi0doH6Aj7ac4prku6Mue0p+B2c+ZgoLkzdWg9D4Vwa3nB5x9LQpLEIQzkOKlq1FDjWvqA=="
+  },
+  {
+    "name": "@brajesh31-dev/chase-frisket-fold",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-frisket-fold-1.0.0.tgz",
+    "sha256": "b43eaac24d72f71bf15ca32a7eda8febd720acc79674c0bba22efa1e88eb209a",
+    "integrity": "sha512-tT79467lIYO3dyo+tDuGWtS4YS0+6SKbB9pD/udqGZ65kMuSBNkWnDOieBRrOUecj9+O5xQcDuEFaLdD2xbuZA=="
+  },
+  {
+    "name": "@brajesh31-dev/chase-proof-flip",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-proof-flip-1.0.0.tgz",
+    "sha256": "6f7a7f84ad5233a32521b7be9efb44bdbc9e8e117bcfa5cc73958f365ed23dca",
+    "integrity": "sha512-Px8Mnw0/nWlriG7OHvWtbhLt8RZpjDiLbiMfE6Bhzi7gSqSPeFUkR6cEq9QnYrjWoEEcBrNO48epaLXSwe005w=="
+  },
+  {
+    "name": "@brajesh31-dev/chase-quoin-ui",
+    "version": "1.0.0",
+    "repo": "chase-quoin-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/chase-quoin-ui/releases/download/v1.0.0/brajesh31-dev-chase-quoin-ui-1.0.0.tgz",
+    "sha256": "d124dfaa8838deb4e366166fd0ddc98143d0fc12008e0c2ccbcd373bf88340e8",
+    "integrity": "sha512-TENLIswTzGJ2bNHkgYgmIHhKPOQQZqIOiNbyWj91eHQaVS0EEbQIt95BIjzgHcAH5fY4+t/r3qQuVUId0r4nWQ=="
+  }
+]
