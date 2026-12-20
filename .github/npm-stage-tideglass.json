@@ -1,0 +1,74 @@
+[
+  {
+    "name": "@brajesh31-dev/tideglass-tide-wheel",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-tide-wheel-1.0.0.tgz",
+    "sha256": "b897fa73ac467c1c19c4a7a638d6616d33b72eaa44b3eff0621117eb8e07b46e",
+    "integrity": "sha512-d/0bvijPN0CrAlUOle5YvzvZ3mCQc3KDFtnS1wMnOymwBL40OGZYwOE5p0roe29wGxUfeuWArcgV2YaK3ZDr2A=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-sounding-rule",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-sounding-rule-1.0.0.tgz",
+    "sha256": "49e3020cd1513c651dee98ab13878a30b400cce9fc731df1d218b80e72ac4810",
+    "integrity": "sha512-ZEOIVbfWlUbSoTzFBQ6nDHivHBlFOEtOTVoQ6LJ9jLWW1ieTcLdyHZfkS38QvS28zcd2sORrSjOoR+BC919Ljw=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-beacon-shutter",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-beacon-shutter-1.0.0.tgz",
+    "sha256": "96212c540e62725819c1960a2dc090fee22df7763c269082a100b7d088b5d296",
+    "integrity": "sha512-p14QVyUX/idE2O+s0ZcOsjzfMKNxavduy0nMTEzCeWUqXDlzfb/MOrBWme08oQpb5+HHKvo5J86VYUq5o2si4A=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-sample-carousel",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-sample-carousel-1.0.0.tgz",
+    "sha256": "34533ac928bc87cfc3b13be7e82de0d66aaa8f541263a25075af3f9f62a9de23",
+    "integrity": "sha512-54llN1xvzTKzlcxEJlUzmPyyc6USP0fbyZFZnf7fSHic2g99DRdbArqk2pqjjnn7gk071eHjwvwcW3WDLNAi/Q=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-wind-vane",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-wind-vane-1.0.0.tgz",
+    "sha256": "2826bf56fca1676a038e034c33d95cff0628b126e2deb606727f0b2b27f44e68",
+    "integrity": "sha512-oyglhP4pNmUpccNe7O5l8kNAP1dU0mxXpsXyNy2h/vJ2VDI0Lx60+sj//RaayqYB+bpu364uH4WF330DrVjU3w=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-chart-fold",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-chart-fold-1.0.0.tgz",
+    "sha256": "aed00574970546ae7ac2118374527188cc5ab8e8ef42ca717ab7443d386f1d07",
+    "integrity": "sha512-hukwHntywYk1u7jIHUOxoEy8H3uuHtEi7PBhWnbTVB9MX1YU9ipOk8BIBlicTroHebnu1T8FzcW/FSgJmG6Ygw=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-observation-stamp",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-observation-stamp-1.0.0.tgz",
+    "sha256": "f78ba64882ea9da45fc814bca14ad5a75f21203e5aa6f43367567e324a24e7f0",
+    "integrity": "sha512-5DBmcIiuRflKjfhuvI9GcValY0RPTw8udc1l4N5wB39+4WYLhwQvCM05DUFjG/Dr7vxWFz9BMGQJRN1QW6FI/A=="
+  },
+  {
+    "name": "@brajesh31-dev/tideglass-observatory-ui",
+    "version": "1.0.0",
+    "repo": "tideglass-observatory-ui",
+    "tag": "v1.0.0",
+    "url": "https://github.com/brajesh31-dev/tideglass-observatory-ui/releases/download/v1.0.0/brajesh31-dev-tideglass-observatory-ui-1.0.0.tgz",
+    "sha256": "16c71ddd4ed992cfcb641aa7adac741a2df8d48ea2d14afb87a7f664b56698ae",
+    "integrity": "sha512-YL5E06rxxZFsAVXfhH+Q6LZIQLVPk4nt90qz/+JXHbJtKJ6eh2HvZfpa8QyP+YGHzz0Iz5RPZmMS+MC6WwQrkg=="
+  }
+]
